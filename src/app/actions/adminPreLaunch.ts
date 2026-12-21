@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import {
@@ -459,7 +460,7 @@ export async function getPreLaunchDeskData() {
     };
   } catch (error: any) {
     console.error("getPreLaunchDeskData error:", error);
-    return { success: false as const, error: error?.message || "Failed to fetch pre-launch data" };
+    return { success: false as const, error: sanitizeErrorMessage(error, "Failed to fetch pre-launch data") };
   }
 }
 
@@ -488,7 +489,7 @@ export async function adjustAccountCreditsAdmin(data: {
     revalidatePath("/admin/members");
     return { success: true, newBalance: result.newBalance };
   } catch (err: any) {
-    return { success: false, error: err?.message || "Failed to adjust credits" };
+    return { success: false, error: sanitizeErrorMessage(err, "Failed to adjust credits") };
   }
 }
 
@@ -524,6 +525,6 @@ export async function saveGazetteTopics(data: { pinned: string; blocked: string[
 
     return { success: true };
   } catch (err: any) {
-    return { success: false, error: err.message || "Failed to save topics" };
+    return { success: false, error: sanitizeErrorMessage(err, "Failed to save topics") };
   }
 }

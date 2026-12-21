@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import { member, person, creditBatch, circlePost, circleReply, circleSavedPost, booking, event, eventCategory, partner, partnerPerk, perkCodePool, perkReveal, eventWaitlist, auditLog, emailLog } from "@/db/schema";
@@ -427,7 +428,7 @@ export async function getAccountData(targetMemberId?: string) {
     };
   } catch (error: any) {
     console.error("getAccountData error:", error);
-    return { success: false, error: error?.message || "ACCOUNT_LOAD_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "ACCOUNT_LOAD_FAILED") };
   }
 }
 
@@ -525,7 +526,7 @@ export async function pauseMembership(months: number = 1) {
       
     return { success: true, pausedUntil };
   } catch (e: any) {
-    return { success: false, error: e?.message || "PAUSE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "PAUSE_FAILED") };
   }
 }
 
@@ -573,7 +574,7 @@ export async function resumeMembership() {
 
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "RESUME_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "RESUME_FAILED") };
   }
 }
 
@@ -641,7 +642,7 @@ export async function updatePersonDetails(rawData: { firstName: string; lastName
     return { success: true };
   } catch (e: any) {
     console.error("updatePersonDetails error:", e);
-    return { success: false, error: e?.message || "UPDATE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "UPDATE_FAILED") };
   }
 }
 
@@ -675,7 +676,7 @@ export async function cancelMembership() {
       currentPeriodEnd: memberRecord.currentPeriodEnd?.toISOString() ?? null,
     };
   } catch (e: any) {
-    return { success: false, error: e?.message || "CANCEL_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "CANCEL_FAILED") };
   }
 }
 
@@ -718,7 +719,7 @@ export async function reactivateMembership() {
 
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "REACTIVATE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "REACTIVATE_FAILED") };
   }
 }
 
@@ -746,7 +747,7 @@ export async function getStripePortalUrl() {
     return { success: true, url: portalSession.url };
   } catch (e: any) {
     console.error("getStripePortalUrl error:", e);
-    return { success: false, error: e?.message || "PORTAL_CREATION_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "PORTAL_CREATION_FAILED") };
   }
 }
 
@@ -839,7 +840,7 @@ export async function revealPerkCode(rawPerkId: string) {
 
     return { success: true, ...result };
   } catch (error: any) {
-    return { success: false, error: error?.message || "REVEAL_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "REVEAL_FAILED") };
   }
 }
 

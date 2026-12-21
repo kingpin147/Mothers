@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import { event, eventCategory, booking, auditLog, eventWaitlist, member, partner, person, eventChangeLog, eventStage, stage, mediaAsset } from "@/db/schema";
@@ -264,7 +265,7 @@ export async function getPublicEvents() {
     };
   } catch (error: any) {
     console.error("getPublicEvents error:", error);
-    return { success: false, categories: [], events: [], creditBalance: 0, error: error?.message };
+    return { success: false, categories: [], events: [], creditBalance: 0, error: sanitizeErrorMessage(error) };
   }
 }
 
@@ -379,7 +380,7 @@ export async function deleteEvent(rawEventId: string) {
     return { success: true };
   } catch (error: any) {
     console.error("deleteEvent error:", error);
-    return { success: false, error: error?.message || "Failed to archive event" };
+    return { success: false, error: sanitizeErrorMessage(error, "Failed to archive event") };
   }
 }
 
@@ -527,6 +528,6 @@ export async function getPublicEventById(rawId: string) {
       },
     };
   } catch (error: any) {
-    return { success: false, error: error?.message || "FETCH_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "FETCH_FAILED") };
   }
 }

@@ -1247,7 +1247,7 @@ export async function createCommunityEventCheckoutAction(eventId: string) {
     return { success: true, url: checkoutSession.url };
   } catch (err: any) {
     console.error("createCommunityEventCheckoutAction error:", err);
-    return { success: false, error: err?.message || "Failed to create checkout session" };
+    return { success: false, error: sanitizeErrorMessage(err, "Failed to create checkout session") };
   }
 }
 

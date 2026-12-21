@@ -1,3 +1,4 @@
+import { sanitizeErrorMessage } from "@/lib/errors";
 import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { uploadImage, BucketName, BUCKETS } from "@/lib/storage";
@@ -64,7 +65,7 @@ export async function POST(req: NextRequest) {
   } catch (error: any) {
     console.error("Upload error:", error);
     return NextResponse.json(
-      { error: error?.message || "Upload failed" },
+      { error: sanitizeErrorMessage(error, "Upload failed") },
       { status: 500 }
     );
   }

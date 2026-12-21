@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import { person, booking, event } from "@/db/schema";
@@ -85,6 +86,6 @@ export async function createTopUpCheckoutSession(data: {
     return { success: true, url: stripeSession.url };
   } catch (err: any) {
     console.error("createTopUpCheckoutSession error:", err);
-    return { success: false, error: err?.message || "CHECKOUT_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(err, "CHECKOUT_FAILED") };
   }
 }

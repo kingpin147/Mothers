@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import { leadEntry, setting, subscriber } from "@/db/schema";
@@ -86,7 +87,7 @@ export async function subscribeToLetter(rawEmail: string) {
 
     return { success: true, alreadySubscribed: false };
   } catch (e: any) {
-    return { success: false, error: e?.message };
+    return { success: false, error: sanitizeErrorMessage(e) };
   }
 }
 
@@ -131,7 +132,7 @@ export async function subscribeToComingSoon(rawEmail: string, rawName?: string) 
 
     return { success: true, alreadySubscribed: false };
   } catch (e: any) {
-    return { success: false, error: e?.message };
+    return { success: false, error: sanitizeErrorMessage(e) };
   }
 }
 
@@ -189,6 +190,6 @@ export async function submitPartnerApplication(rawData: {
 
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message };
+    return { success: false, error: sanitizeErrorMessage(e) };
   }
 }

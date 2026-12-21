@@ -1,4 +1,5 @@
 "use server";
+import { sanitizeErrorMessage } from "@/lib/errors";
 
 import { db } from "@/db";
 import { community, event, person, booking } from "@/db/schema";
@@ -210,7 +211,7 @@ export async function connectStripeAccountAction() {
     return { success: true, url: accountLink.url, stripeAccountId: accountId };
   } catch (err: any) {
     console.error("connectStripeAccountAction error:", err);
-    return { success: false, error: err?.message || "Failed to create Stripe Connect link" };
+    return { success: false, error: sanitizeErrorMessage(err, "Failed to create Stripe Connect link") };
   }
 }
 
@@ -237,7 +238,7 @@ export async function verifyStripeAccountStatusAction() {
     return { success: true, chargesEnabled: isReady };
   } catch (err: any) {
     console.error("verifyStripeAccountStatusAction error:", err);
-    return { success: false, error: err?.message };
+    return { success: false, error: sanitizeErrorMessage(err) };
   }
 }
 

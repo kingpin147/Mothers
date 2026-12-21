@@ -267,7 +267,7 @@ export async function adjustMemberCredits(rawData: {
     revalidatePath("/admin/pre-launch");
     return { success: true, newBalance: result.newBalance };
   } catch (err: any) {
-    return { success: false, error: err?.message || "Failed to adjust credits" };
+    return { success: false, error: sanitizeErrorMessage(err, "Failed to adjust credits") };
   }
 }
 
@@ -902,7 +902,7 @@ export async function savePartnerPerk(rawData: {
     }
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "SAVE_PERK_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "SAVE_PERK_FAILED") };
   }
 }
 
@@ -918,7 +918,7 @@ export async function uploadPerkCodePool(perkId: string, codes: string[]) {
     }
     return { success: true, count: cleanCodes.length };
   } catch (e: any) {
-    return { success: false, error: e?.message || "UPLOAD_CODES_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "UPLOAD_CODES_FAILED") };
   }
 }
 
@@ -954,7 +954,7 @@ export async function reviewPartnerApplication(data: {
 
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "REVIEW_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "REVIEW_FAILED") };
   }
 }
 
@@ -994,7 +994,7 @@ export async function saveInternalNote(rawData: {
     });
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "SAVE_NOTE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "SAVE_NOTE_FAILED") };
   }
 }
 
@@ -1048,7 +1048,7 @@ export async function createSubscriber(rawData: {
       });
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "SUBSCRIBE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "SUBSCRIBE_FAILED") };
   }
 }
 
@@ -1058,7 +1058,7 @@ export async function deleteSubscriber(id: string) {
     await db.delete(subscriber).where(eq(subscriber.id, id));
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "DELETE_SUBSCRIBER_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "DELETE_SUBSCRIBER_FAILED") };
   }
 }
 
@@ -1135,7 +1135,7 @@ export async function payoutGodmotherReward(referralId: string) {
 
     return { success: true, ...result };
   } catch (e: any) {
-    return { success: false, error: e?.message || "PAYOUT_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "PAYOUT_FAILED") };
   }
 }
 
@@ -1197,7 +1197,7 @@ export async function reseedCanonicalFaqs() {
     revalidatePath("/admin/faq");
     return { success: true, faqs, count: seedValues.length };
   } catch (error: any) {
-    return { success: false, error: error?.message || "RESEED_FAQS_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "RESEED_FAQS_FAILED") };
   }
 }
 
@@ -1267,7 +1267,7 @@ export async function saveFaq(rawData: {
     revalidatePath("/admin/faq");
     return { success: true };
   } catch (error: any) {
-    return { success: false, error: error?.message || "SAVE_FAQ_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "SAVE_FAQ_FAILED") };
   }
 }
 
@@ -1282,7 +1282,7 @@ export async function toggleFaqActive(id: string, active: boolean) {
     revalidatePath("/admin/faq");
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "TOGGLE_FAQ_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "TOGGLE_FAQ_FAILED") };
   }
 }
 
@@ -1294,7 +1294,7 @@ export async function deleteFaq(id: string) {
     revalidatePath("/admin/faq");
     return { success: true };
   } catch (e: any) {
-    return { success: false, error: e?.message || "DELETE_FAQ_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(e, "DELETE_FAQ_FAILED") };
   }
 }
 
@@ -1600,7 +1600,7 @@ export async function saveJournalPost(rawData: {
     return { success: true, id: targetId, notifiedCount };
   } catch (error: any) {
     console.error("Save journal post error:", error);
-    return { success: false, error: error?.message || "SAVE_JOURNAL_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "SAVE_JOURNAL_FAILED") };
   }
 }
 
@@ -1666,7 +1666,7 @@ export async function duplicateJournalPost(id: string): Promise<{ success: boole
 
     return { success: true };
   } catch (error: any) {
-    return { success: false, error: error?.message || "DUPLICATE_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "DUPLICATE_FAILED") };
   }
 }
 
@@ -1712,7 +1712,7 @@ export async function updateJournalPostSlug(id: string, newSlug: string): Promis
 
     return { success: true };
   } catch (error: any) {
-    return { success: false, error: error?.message || "UPDATE_SLUG_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "UPDATE_SLUG_FAILED") };
   }
 }
 
@@ -1761,7 +1761,7 @@ export async function toggleJournalPostStatus(id: string, action: "publish" | "u
 
     return { success: true };
   } catch (error: any) {
-    return { success: false, error: error?.message || "TOGGLE_STATUS_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "TOGGLE_STATUS_FAILED") };
   }
 }
 
@@ -1780,7 +1780,7 @@ export async function deleteJournalPost(id: string): Promise<{ success: boolean;
     revalidatePath("/admin/journal");
     return { success: true };
   } catch (error: any) {
-    return { success: false, error: error?.message || "DELETE_POST_FAILED" };
+    return { success: false, error: sanitizeErrorMessage(error, "DELETE_POST_FAILED") };
   }
 }
 
