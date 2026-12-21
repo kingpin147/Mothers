@@ -234,7 +234,7 @@ export function Navigation() {
                   key={link.href}
                   href={link.href}
                   style={{
-                    color: isActive ? "#7b1f2c" : "var(--color-text, #39292a)",
+                    color: isActive ? "var(--color-accent)" : "var(--color-text, #39292a)",
                     fontSize: "15px",
                     fontWeight: isActive ? 600 : 400,
                     textDecoration: "none",
@@ -253,7 +253,7 @@ export function Navigation() {
               href="/partner-apply"
               style={{
                 fontSize: "14px",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 border: "1px solid rgba(123, 31, 44, 0.45)",
                 borderRadius: "14px",
                 padding: "3px 11px",
@@ -270,7 +270,7 @@ export function Navigation() {
             <Link
               href="/membership"
               style={{
-                color: pathname === "/membership" ? "#7b1f2c" : "var(--color-text, #39292a)",
+                color: pathname === "/membership" ? "var(--color-accent)" : "var(--color-text, #39292a)",
                 fontSize: "15px",
                 fontWeight: pathname === "/membership" ? 600 : 400,
                 textDecoration: "none",
@@ -304,7 +304,7 @@ export function Navigation() {
                   background: "transparent",
                   padding: "3px 4px",
                   cursor: "pointer",
-                  color: lang === "en" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                  color: lang === "en" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                   fontWeight: lang === "en" ? 600 : 400,
                   textDecoration: lang === "en" ? "underline" : "none",
                   fontFamily: "'Lora', Georgia, serif",
@@ -323,7 +323,7 @@ export function Navigation() {
                   background: "transparent",
                   padding: "3px 4px",
                   cursor: "pointer",
-                  color: lang === "es" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                  color: lang === "es" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                   fontWeight: lang === "es" ? 600 : 400,
                   textDecoration: lang === "es" ? "underline" : "none",
                   fontFamily: "'Lora', Georgia, serif",
@@ -342,7 +342,7 @@ export function Navigation() {
                   background: "transparent",
                   padding: "3px 4px",
                   cursor: "pointer",
-                  color: lang === "fr" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                  color: lang === "fr" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                   fontWeight: lang === "fr" ? 600 : 400,
                   textDecoration: lang === "fr" ? "underline" : "none",
                   fontFamily: "'Lora', Georgia, serif",
@@ -365,7 +365,7 @@ export function Navigation() {
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       padding: "6px",
                       textDecoration: "none",
                     }}
@@ -380,7 +380,7 @@ export function Navigation() {
                           position: "absolute",
                           top: "0px",
                           right: "-2px",
-                          background: "#7b1f2c",
+                          background: "var(--color-accent)",
                           color: "#fff",
                           fontSize: "10.5px",
                           fontWeight: 700,
@@ -412,7 +412,7 @@ export function Navigation() {
                       href={accountHref}
                       style={{
                         border: "1px solid #7b1f2c",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         padding: "7px 14px",
                         borderRadius: "4px",
                         fontWeight: 500,
@@ -449,7 +449,7 @@ export function Navigation() {
                 href="/account/login"
                 style={{
                   border: "1px solid #7b1f2c",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   padding: "7px 14px",
                   borderRadius: "4px",
                   fontWeight: 500,
@@ -549,7 +549,7 @@ export function Navigation() {
                     fontFamily: "'Cormorant Garamond', Georgia, serif",
                     fontWeight: isActive ? 600 : 400,
                     fontSize: "25px",
-                    color: isActive ? "#7b1f2c" : "#39292a",
+                    color: isActive ? "var(--color-accent)" : "#39292a",
                     textDecoration: "none",
                   }}
                 >
@@ -557,7 +557,7 @@ export function Navigation() {
                   <svg
                     viewBox="0 0 24 24"
                     fill="none"
-                    stroke={isActive ? "#7b1f2c" : "rgba(57, 41, 42, 0.45)"}
+                    stroke={isActive ? "var(--color-accent)" : "rgba(57, 41, 42, 0.45)"}
                     strokeWidth="1.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -586,7 +586,7 @@ export function Navigation() {
                     alignItems: "center",
                     justifyContent: "center",
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#fdf8f2",
                     borderRadius: "4px",
                     fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -609,7 +609,7 @@ export function Navigation() {
                     justifyContent: "center",
                     border: "1px solid #7b1f2c",
                     backgroundColor: "transparent",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     borderRadius: "4px",
                     fontFamily: "'Cormorant Garamond', Georgia, serif",
                     fontWeight: 600,
@@ -637,7 +637,7 @@ export function Navigation() {
                     alignItems: "center",
                     justifyContent: "center",
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#fdf8f2",
                     borderRadius: "4px",
                     fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -700,7 +700,7 @@ export function Navigation() {
                     border: "none",
                     padding: 0,
                     cursor: "pointer",
-                    color: lang === "en" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                    color: lang === "en" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                     textDecoration: lang === "en" ? "underline" : "none",
                     fontWeight: lang === "en" ? 600 : 400,
                     fontFamily: "'Lora', Georgia, serif",
@@ -718,7 +718,7 @@ export function Navigation() {
                     border: "none",
                     padding: 0,
                     cursor: "pointer",
-                    color: lang === "es" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                    color: lang === "es" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                     textDecoration: lang === "es" ? "underline" : "none",
                     fontWeight: lang === "es" ? 600 : 400,
                     fontFamily: "'Lora', Georgia, serif",
@@ -736,7 +736,7 @@ export function Navigation() {
                     border: "none",
                     padding: 0,
                     cursor: "pointer",
-                    color: lang === "fr" ? "#7b1f2c" : "rgba(57, 41, 42, 0.65)",
+                    color: lang === "fr" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.65)",
                     textDecoration: lang === "fr" ? "underline" : "none",
                     fontWeight: lang === "fr" ? 600 : 400,
                     fontFamily: "'Lora', Georgia, serif",
@@ -831,7 +831,6 @@ export function Navigation() {
                   border: "1px solid rgba(57,41,42,0.3)",
                   backgroundColor: "#ffffff",
                   fontSize: "14px",
-                  outline: "none",
                   transition: "border-color 0.15s ease, box-shadow 0.15s ease",
                 }}
               />
@@ -841,7 +840,7 @@ export function Navigation() {
                 disabled={leadLoading}
                 style={{
                   padding: "10px",
-                  backgroundColor: "#7b1f2c",
+                  backgroundColor: "var(--color-accent)",
                   color: "#fdf8f2",
                   border: "none",
                   borderRadius: "4px",

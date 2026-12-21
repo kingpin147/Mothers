@@ -397,7 +397,7 @@ export default function PartnerPortalPage() {
     return (
       <div style={{ minHeight: "90vh", backgroundColor: "#fdf8f2", padding: "80px 24px" }}>
         <div style={{ maxWidth: "560px", margin: "0 auto", backgroundColor: "#ffffff", border: "1px solid rgba(57, 41, 42, 0.16)", borderRadius: "8px", padding: "40px 36px", textAlign: "center" }}>
-          <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "12px", fontWeight: 600 }}>
+          <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "12px", fontWeight: 600 }}>
             Community Space
           </div>
           <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "36px", fontWeight: 400, color: "#39292a", margin: "0 0 14px", lineHeight: 1.15 }}>
@@ -411,7 +411,7 @@ export default function PartnerPortalPage() {
             <Link
               href="/account/login?callbackUrl=/partner-portal"
               style={{
-                backgroundColor: "#7b1f2c",
+                backgroundColor: "var(--color-accent)",
                 color: "#fdf8f2",
                 padding: "13px 28px",
                 borderRadius: "4px",
@@ -452,7 +452,7 @@ export default function PartnerPortalPage() {
           </div>
 
           <div style={{ marginTop: "28px", paddingTop: "20px", borderTop: "1px solid rgba(57, 41, 42, 0.12)", fontSize: "13.5px", color: "rgba(57, 41, 42, 0.65)" }}>
-            Need to bring your group? <Link href="/partner-apply" style={{ color: "#7b1f2c", fontWeight: 600 }}>Apply here</Link>
+            Need to bring your group? <Link href="/partner-apply" style={{ color: "var(--color-accent)", fontWeight: 600 }}>Apply here</Link>
           </div>
         </div>
       </div>
@@ -516,7 +516,7 @@ export default function PartnerPortalPage() {
                 if (isDemoMode) setIsDemoMode(false);
                 else signOut({ callbackUrl: "/" });
               }}
-              style={{ background: "transparent", border: "none", color: "#7b1f2c", fontSize: "13.5px", cursor: "pointer", textDecoration: "underline" }}
+              style={{ background: "transparent", border: "none", color: "var(--color-accent)", fontSize: "13.5px", cursor: "pointer", textDecoration: "underline" }}
             >
               Sign out
             </button>
@@ -544,7 +544,7 @@ export default function PartnerPortalPage() {
                   background: "transparent",
                   border: "none",
                   borderBottom: isActive ? "2px solid #7b1f2c" : "2px solid transparent",
-                  color: isActive ? "#7b1f2c" : "rgba(57, 41, 42, 0.75)",
+                  color: isActive ? "var(--color-accent)" : "rgba(57, 41, 42, 0.75)",
                   fontFamily: "'Cormorant Garamond', Georgia, serif",
                   fontWeight: 600,
                   fontSize: "16px",
@@ -567,7 +567,7 @@ export default function PartnerPortalPage() {
         {activeTab === "overview" && !selectedEventId && (
           <div>
             <div style={{ marginBottom: "28px" }}>
-              <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", fontWeight: 600, marginBottom: "8px" }}>
+              <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", fontWeight: 600, marginBottom: "8px" }}>
                 {currentCommunity?.name}
               </div>
               <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "clamp(30px, 4vw, 42px)", fontWeight: 400, margin: "0 0 6px", lineHeight: 1.1 }}>
@@ -673,7 +673,7 @@ export default function PartnerPortalPage() {
                   type="button"
                   onClick={() => setActiveTab("new")}
                   style={{
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#ffffff",
                     border: "none",
                     borderRadius: "4px",
@@ -734,7 +734,7 @@ export default function PartnerPortalPage() {
                         >
                           {ev.status === "confirmed" ? "Live" : "In review"}
                         </span>
-                        <span style={{ color: "#7b1f2c", fontSize: "14px" }}>→</span>
+                        <span style={{ color: "var(--color-accent)", fontSize: "14px" }}>→</span>
                       </div>
                     </div>
                   ))}
@@ -757,7 +757,7 @@ export default function PartnerPortalPage() {
                 type="button"
                 onClick={() => setActiveTab("new")}
                 style={{
-                  backgroundColor: "#7b1f2c",
+                  backgroundColor: "var(--color-accent)",
                   color: "#ffffff",
                   border: "none",
                   borderRadius: "4px",
@@ -789,7 +789,7 @@ export default function PartnerPortalPage() {
                     style={{
                       border: isSelected ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.22)",
                       backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
-                      color: isSelected ? "#7b1f2c" : "#39292a",
+                      color: isSelected ? "var(--color-accent)" : "#39292a",
                       padding: "6px 14px",
                       borderRadius: "16px",
                       fontSize: "13.5px",
@@ -828,7 +828,7 @@ export default function PartnerPortalPage() {
                       cursor: "pointer",
                       transition: "border-color 0.15s ease",
                     }}
-                    onMouseEnter={(e) => (e.currentTarget.style.borderColor = "#7b1f2c")}
+                    onMouseEnter={(e) => (e.currentTarget.style.borderColor = "var(--color-accent)")}
                     onMouseLeave={(e) => (e.currentTarget.style.borderColor = "rgba(57, 41, 42, 0.14)")}
                   >
                     <div>
@@ -878,7 +878,7 @@ export default function PartnerPortalPage() {
           <div>
             <button
               onClick={() => setSelectedEventId(null)}
-              style={{ background: "transparent", border: "none", color: "#7b1f2c", fontSize: "14px", fontWeight: 600, cursor: "pointer", marginBottom: "16px", display: "inline-flex", alignItems: "center", gap: "6px" }}
+              style={{ background: "transparent", border: "none", color: "var(--color-accent)", fontSize: "14px", fontWeight: 600, cursor: "pointer", marginBottom: "16px", display: "inline-flex", alignItems: "center", gap: "6px" }}
             >
               ← Back to events
             </button>
@@ -1015,7 +1015,7 @@ export default function PartnerPortalPage() {
                   onClick={handleSendMessage}
                   disabled={!broadcastMessage.trim()}
                   style={{
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#ffffff",
                     border: "none",
                     borderRadius: "4px",
@@ -1402,7 +1402,7 @@ export default function PartnerPortalPage() {
                   type="submit"
                   disabled={submitting}
                   style={{
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#ffffff",
                     border: "none",
                     borderRadius: "4px",
@@ -1661,7 +1661,7 @@ export default function PartnerPortalPage() {
                 <button
                   type="submit"
                   style={{
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#ffffff",
                     border: "none",
                     borderRadius: "4px",

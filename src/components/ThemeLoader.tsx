@@ -32,13 +32,13 @@ export default function ThemeLoader({
           cx="20"
           cy="20"
           r="16"
-          stroke="#7b1f2c"
+          stroke="var(--color-accent)"
           strokeWidth="3"
           strokeOpacity="0.18"
         />
         <path
           d="M36 20C36 11.1634 28.8366 4 20 4"
-          stroke="#7b1f2c"
+          stroke="var(--color-accent)"
           strokeWidth="3.5"
           strokeLinecap="round"
         />
@@ -49,7 +49,7 @@ export default function ThemeLoader({
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontWeight: 500,
             fontSize,
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             letterSpacing: "0.04em",
           }}
         >

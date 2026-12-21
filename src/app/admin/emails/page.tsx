@@ -5,7 +5,7 @@ import Link from "next/link";
 import { BackArrow } from "@/components/Icons";
 import { evaluateConditionals, interpolateVariables } from "@/lib/email-parser";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 
 interface EmailTemplateDef {
   baseName: string;
@@ -297,7 +297,6 @@ export default function AdminEmailsPage() {
                 backgroundColor: "#fffdfa",
                 border: "1px solid rgba(57,41,42,0.22)",
                 borderRadius: "6px",
-                outline: "none",
                 marginBottom: "4px",
               }}
             />

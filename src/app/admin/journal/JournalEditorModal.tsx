@@ -5,7 +5,7 @@ import Image from "next/image";
 import { JOURNAL_CATEGORIES, getCategoryLabel } from "@/lib/journalCategories";
 import { saveJournalPost, deleteJournalPost } from "@/app/actions/adminCms";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const GREEN = "#3f6604";
 const AMBER = "#a8752c";
 const GREY = "rgba(57, 41, 42, 0.55)";

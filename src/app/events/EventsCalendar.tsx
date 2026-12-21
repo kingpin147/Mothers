@@ -488,7 +488,6 @@ const modalInputStyle: React.CSSProperties = {
   borderRadius: "5px",
   boxSizing: "border-box",
   width: "100%",
-  outline: "none",
 };
 
 // ─── SignedOutMemberModal (State 13: Signed out — pressed the member button) ──
@@ -544,8 +543,8 @@ export function SignedOutMemberModal({
         </button>
 
         {/* Arrow into bracket icon */}
-        <div style={{ color: "#7b1f2c", marginBottom: "16px" }}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" width="34" height="34" style={{ margin: "0 auto", display: "block" }}>
+        <div style={{ color: "var(--color-accent)", marginBottom: "16px" }}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" width="34" height="34" style={{ margin: "0 auto", display: "block" }}>
             <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
             <polyline points="10 17 15 12 10 7" />
             <line x1="15" y1="12" x2="3" y2="12" />
@@ -568,7 +567,7 @@ export function SignedOutMemberModal({
               window.location.href = `/account/login?callbackUrl=${encodeURIComponent(targetCallback)}`;
             }}
             style={{
-              border: "1px solid #7b1f2c", backgroundColor: "#7b1f2c", color: "#fdfaf5",
+              border: "1px solid #7b1f2c", backgroundColor: "var(--color-accent)", color: "#fdfaf5",
               padding: "10px 24px", borderRadius: "4px", fontFamily: "var(--font-heading)",
               fontWeight: 600, fontSize: "14.5px", cursor: "pointer",
             }}
@@ -577,7 +576,7 @@ export function SignedOutMemberModal({
           </button>
           <Link
             href={`/account/login?create=1&callbackUrl=${encodeURIComponent(targetCallback)}`}
-            style={{ fontSize: "14px", color: "#7b1f2c", textDecoration: "underline", marginLeft: "8px" }}
+            style={{ fontSize: "14px", color: "var(--color-accent)", textDecoration: "underline", marginLeft: "8px" }}
           >
             {lang === "en" ? "New here? Open a free account" : "¿Nueva aquí? Abre una cuenta gratuita"}
           </Link>
@@ -649,8 +648,8 @@ export function AdminBookingNoticeModal({
         </button>
 
         {/* Shield / Admin Icon */}
-        <div style={{ color: "#7b1f2c", marginBottom: "16px" }}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" width="36" height="36" style={{ margin: "0 auto", display: "block" }}>
+        <div style={{ color: "var(--color-accent)", marginBottom: "16px" }}>
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" width="36" height="36" style={{ margin: "0 auto", display: "block" }}>
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
           </svg>
         </div>
@@ -676,7 +675,7 @@ export function AdminBookingNoticeModal({
             onClick={handleSwitchAccount}
             style={{
               width: "100%",
-              border: "1px solid #7b1f2c", backgroundColor: "#7b1f2c", color: "#fdfaf5",
+              border: "1px solid #7b1f2c", backgroundColor: "var(--color-accent)", color: "#fdfaf5",
               padding: "11px 24px", borderRadius: "4px", fontFamily: "var(--font-heading)",
               fontWeight: 600, fontSize: "15px", cursor: "pointer",
             }}
@@ -780,7 +779,7 @@ export function WaitlistModal({
           type="button"
           onClick={onClose}
           style={{
-            border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c",
+            border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)",
             padding: "10px 28px", borderRadius: "4px", fontFamily: "var(--font-heading)",
             fontWeight: 600, fontSize: "14.5px", cursor: "pointer",
           }}
@@ -874,7 +873,7 @@ export function TopUpModal({
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="16" height="16"><path d="M18 6 6 18M6 6l12 12" /></svg>
         </button>
 
-        <div style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "8px" }}>
+        <div style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: "11px", letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "8px" }}>
           {lang === "en" ? "ADD CREDITS & BOOK" : "AÑADIR CRÉDITOS Y RESERVAR"}
         </div>
         <p style={{ fontSize: "14.5px", lineHeight: "1.6", color: "rgba(57,41,42,0.8)", margin: "0 0 18px" }}>
@@ -910,7 +909,7 @@ export function TopUpModal({
             <span style={{ fontSize: "13.5px", color: "rgba(57,41,42,0.7)" }}>
               {lang === "en" ? `Add ${shortfall} ${shortfall === 1 ? "credit" : "credits"} — €2 each` : `Añadir ${shortfall} ${shortfall === 1 ? "crédito" : "créditos"} — 2€ cada uno`}
             </span>
-            <span style={{ fontFamily: "var(--font-heading)", fontSize: "14.5px", color: "#7b1f2c", fontWeight: 600 }}>
+            <span style={{ fontFamily: "var(--font-heading)", fontSize: "14.5px", color: "var(--color-accent)", fontWeight: 600 }}>
               &euro;{shortfall * 2}
             </span>
           </div>
@@ -929,7 +928,7 @@ export function TopUpModal({
                   <Link
                     href="/membership"
                     style={{
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       fontWeight: 600,
                       textDecoration: "underline",
                       fontSize: "13.5px",
@@ -961,7 +960,7 @@ export function TopUpModal({
             onClick={handleTopUp}
             disabled={loading}
             style={{
-              border: "1px solid #7b1f2c", color: "#7b1f2c", backgroundColor: "transparent",
+              border: "1px solid #7b1f2c", color: "var(--color-accent)", backgroundColor: "transparent",
               padding: "10px 24px", borderRadius: "4px", fontFamily: "var(--font-heading)",
               fontWeight: 600, fontSize: "14.5px", cursor: loading ? "not-allowed" : "pointer",
               opacity: loading ? 0.6 : 1,
@@ -1046,7 +1045,7 @@ export function BookingSuccessModal({
             style={{
               display: "inline-flex", alignItems: "center", justifyContent: "center",
               width: "44px", height: "44px", borderRadius: "50%",
-              background: "#fbf3e4", color: "#7b1f2c", marginBottom: "16px",
+              background: "#fbf3e4", color: "var(--color-accent)", marginBottom: "16px",
             }}
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" width="22" height="22">
@@ -1076,7 +1075,7 @@ export function BookingSuccessModal({
             type="button"
             onClick={onClose}
             style={{
-              border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c",
+              border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)",
               padding: "10px 28px", borderRadius: "4px", fontFamily: "var(--font-heading)",
               fontWeight: 600, fontSize: "14.5px", cursor: "pointer",
             }}
@@ -1179,7 +1178,7 @@ export function BookingSuccessModal({
             type="button"
             onClick={onClose}
             style={{
-              border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c",
+              border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)",
               padding: "10px 28px", borderRadius: "4px", fontFamily: "var(--font-heading)",
               fontWeight: 600, fontSize: "14.5px", cursor: "pointer",
             }}
@@ -1287,7 +1286,7 @@ export function BookingSuccessModal({
           type="button"
           onClick={onClose}
           style={{
-            border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c",
+            border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)",
             padding: "10px 28px", borderRadius: "4px", fontFamily: "var(--font-heading)",
             fontWeight: 600, fontSize: "14.5px", cursor: "pointer",
           }}
@@ -1520,7 +1519,7 @@ function EventCard({
                   fontSize: "11px",
                   letterSpacing: "0.04em",
                   color: "#fdfaf5",
-                  background: "#7b1f2c",
+                  background: "var(--color-accent)",
                   border: "1px solid #7b1f2c",
                   borderRadius: "10px",
                   padding: "3px 9px",
@@ -1573,7 +1572,7 @@ function EventCard({
                   letterSpacing: "0.04em",
                   color: "#fdfaf5",
                   border: "1px solid #7b1f2c",
-                  background: "#7b1f2c",
+                  background: "var(--color-accent)",
                   borderRadius: "10px",
                   padding: "3px 9px",
                   whiteSpace: "nowrap",
@@ -1590,7 +1589,7 @@ function EventCard({
                   letterSpacing: "0.04em",
                   color: "#fdfaf5",
                   border: "1px solid #7b1f2c",
-                  background: "#7b1f2c",
+                  background: "var(--color-accent)",
                   borderRadius: "10px",
                   padding: "3px 9px",
                   whiteSpace: "nowrap",
@@ -1618,7 +1617,7 @@ function EventCard({
           style={{
             fontSize: "11.5px",
             letterSpacing: "0.03em",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             border: "1px solid rgba(123,31,44,0.3)",
             borderRadius: "12px",
             padding: "3px 11px",
@@ -1715,8 +1714,8 @@ function EventCard({
                   transition: "color 0.15s ease, text-decoration-color 0.15s ease",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.color = "#7b1f2c";
-                  e.currentTarget.style.textDecorationColor = "#7b1f2c";
+                  e.currentTarget.style.color = "var(--color-accent)";
+                  e.currentTarget.style.textDecorationColor = "var(--color-accent)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.color = "inherit";
@@ -1800,7 +1799,7 @@ function EventCard({
           padding: "0",
           fontFamily: "inherit",
           fontSize: "13px",
-          color: "#7b1f2c",
+          color: "var(--color-accent)",
           textDecoration: "none",
           display: "inline-flex",
           alignItems: "center",
@@ -1809,7 +1808,7 @@ function EventCard({
           cursor: "pointer",
         }}
         onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.color = "#5d1721")}
-        onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "#7b1f2c")}
+        onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = "var(--color-accent)")}
       >
         <span style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>
           {tStr("Details", lang)}
@@ -1951,7 +1950,7 @@ function EventCard({
               disabled
               style={{
                 border: "1px solid #7b1f2c",
-                backgroundColor: "#7b1f2c",
+                backgroundColor: "var(--color-accent)",
                 color: "#f8efe2",
                 padding: "8px 18px",
                 borderRadius: "4px",
@@ -1988,7 +1987,7 @@ function EventCard({
               style={{
                 border: "1px solid #7b1f2c",
                 backgroundColor: "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 padding: "8px 16px",
                 borderRadius: "4px",
                 fontFamily: "var(--font-heading)",
@@ -2032,7 +2031,7 @@ function EventCard({
               style={{
                 border: "1px solid #7b1f2c",
                 backgroundColor: "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 padding: "8px 16px",
                 borderRadius: "4px",
                 fontFamily: "var(--font-heading)",
@@ -2054,7 +2053,7 @@ function EventCard({
                 disabled={isBooking}
                 style={{
                   border: "1px solid #7b1f2c",
-                  backgroundColor: "#7b1f2c",
+                  backgroundColor: "var(--color-accent)",
                   color: "#f8efe2",
                   padding: "8px 22px",
                   borderRadius: "4px",
@@ -2066,7 +2065,7 @@ function EventCard({
                   transition: "background-color 0.15s ease",
                 }}
                 onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.backgroundColor = "#621823")}
-                onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.backgroundColor = "#7b1f2c")}
+                onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.backgroundColor = "var(--color-accent)")}
               >
                 {isBooking
                   ? (lang === "fr" ? "Réservation..." : lang === "es" ? "Reservando..." : "Booking...")
@@ -2456,7 +2455,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
     <div style={{ backgroundColor: "#fdf8f2", minHeight: "100vh", fontFamily: "'Lora', Georgia, serif", color: "#39292a" }}>
       {/* ─── HERO HEADER ─── */}
       <section style={{ maxWidth: "800px", margin: "0 auto", padding: "clamp(40px, 6vw, 76px) clamp(20px, 5vw, 64px) clamp(20px, 3vw, 30px)", textAlign: "center" }}>
-        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "14px" }}>
+        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "14px" }}>
           {tStr("Calendar", lang).toUpperCase()}
         </div>
         <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(32px, 4.6vw, 54px)", lineHeight: 1.08, margin: "0 0 16px", textWrap: "pretty" }}>
@@ -2505,7 +2504,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   fontSize: "10.5px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: activeCategory !== "all" ? "#7b1f2c" : "rgba(57, 41, 42, 0.66)",
+                  color: activeCategory !== "all" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.66)",
                   display: "block",
                   marginBottom: "2px",
                 }}
@@ -2580,7 +2579,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                           fontFamily: "'Cormorant Garamond', Georgia, serif",
                           fontSize: "16.5px",
                           fontWeight: isSelected ? 600 : 400,
-                          color: isSelected ? "#7b1f2c" : "#39292a",
+                          color: isSelected ? "var(--color-accent)" : "#39292a",
                           backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
                           cursor: "pointer",
                           transition: "background-color 0.15s ease",
@@ -2597,7 +2596,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                       >
                         <span>{o.label}</span>
                         {isSelected && (
-                          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
                             <path d="m5 12 5 5L20 7" />
                           </svg>
                         )}
@@ -2628,7 +2627,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   fontSize: "10.5px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: activeDateFilter !== "all" ? "#7b1f2c" : "rgba(57, 41, 42, 0.66)",
+                  color: activeDateFilter !== "all" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.66)",
                   display: "block",
                   marginBottom: "2px",
                 }}
@@ -2703,7 +2702,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                           fontFamily: "'Cormorant Garamond', Georgia, serif",
                           fontSize: "16.5px",
                           fontWeight: isSelected ? 600 : 400,
-                          color: isSelected ? "#7b1f2c" : "#39292a",
+                          color: isSelected ? "var(--color-accent)" : "#39292a",
                           backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
                           cursor: "pointer",
                           transition: "background-color 0.15s ease",
@@ -2720,7 +2719,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                       >
                         <span>{o.label}</span>
                         {isSelected && (
-                          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
                             <path d="m5 12 5 5L20 7" />
                           </svg>
                         )}
@@ -2751,7 +2750,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   fontSize: "10.5px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: selectedStages.length > 0 ? "#7b1f2c" : "rgba(57, 41, 42, 0.66)",
+                  color: selectedStages.length > 0 ? "var(--color-accent)" : "rgba(57, 41, 42, 0.66)",
                   display: "block",
                   marginBottom: "2px",
                 }}
@@ -2853,8 +2852,8 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                             width: "17px",
                             height: "17px",
                             borderRadius: "4px",
-                            border: `1px solid ${isAll ? "#7b1f2c" : "rgba(57, 41, 42, 0.35)"}`,
-                            backgroundColor: isAll ? "#7b1f2c" : "#ffffff",
+                            border: `1px solid ${isAll ? "var(--color-accent)" : "rgba(57, 41, 42, 0.35)"}`,
+                            backgroundColor: isAll ? "var(--color-accent)" : "#ffffff",
                             display: "flex",
                             alignItems: "center",
                             justifyContent: "center",
@@ -2913,8 +2912,8 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                             width: "17px",
                             height: "17px",
                             borderRadius: "4px",
-                            border: `1px solid ${isSelected ? "#7b1f2c" : "rgba(57, 41, 42, 0.35)"}`,
-                            backgroundColor: isSelected ? "#7b1f2c" : "#ffffff",
+                            border: `1px solid ${isSelected ? "var(--color-accent)" : "rgba(57, 41, 42, 0.35)"}`,
+                            backgroundColor: isSelected ? "var(--color-accent)" : "#ffffff",
                             display: "flex",
                             alignItems: "center",
                             justifyContent: "center",
@@ -2955,7 +2954,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   fontSize: "10.5px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: activeAudience !== "all" ? "#7b1f2c" : "rgba(57, 41, 42, 0.66)",
+                  color: activeAudience !== "all" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.66)",
                   display: "block",
                   marginBottom: "2px",
                 }}
@@ -3030,7 +3029,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                           fontFamily: "'Cormorant Garamond', Georgia, serif",
                           fontSize: "16.5px",
                           fontWeight: isSelected ? 600 : 400,
-                          color: isSelected ? "#7b1f2c" : "#39292a",
+                          color: isSelected ? "var(--color-accent)" : "#39292a",
                           backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
                           cursor: "pointer",
                           transition: "background-color 0.15s ease",
@@ -3047,7 +3046,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                       >
                         <span>{o.label}</span>
                         {isSelected && (
-                          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
                             <path d="m5 12 5 5L20 7" />
                           </svg>
                         )}
@@ -3080,7 +3079,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   fontSize: "10.5px",
                   letterSpacing: "0.12em",
                   textTransform: "uppercase",
-                  color: activeStatus !== "all" ? "#7b1f2c" : "rgba(57, 41, 42, 0.66)",
+                  color: activeStatus !== "all" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.66)",
                   display: "block",
                   marginBottom: "2px",
                 }}
@@ -3155,7 +3154,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                           fontFamily: "'Cormorant Garamond', Georgia, serif",
                           fontSize: "16.5px",
                           fontWeight: isSelected ? 600 : 400,
-                          color: isSelected ? "#7b1f2c" : "#39292a",
+                          color: isSelected ? "var(--color-accent)" : "#39292a",
                           backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
                           cursor: "pointer",
                           transition: "background-color 0.15s ease",
@@ -3172,7 +3171,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                       >
                         <span>{o.label}</span>
                         {isSelected && (
-                          <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" width="15" height="15">
                             <path d="m5 12 5 5L20 7" />
                           </svg>
                         )}
@@ -3241,7 +3240,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   padding: "4px 0",
                   fontFamily: "'Lora', Georgia, serif",
                   fontSize: "13.5px",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   textDecoration: "underline",
                   textUnderlineOffset: "3px",
                   cursor: "pointer",
@@ -3291,7 +3290,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                 onClick={clearAllFilters}
                 style={{
                   border: "1px solid #7b1f2c",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   background: "transparent",
                   padding: "8px 18px",
                   borderRadius: "4px",
@@ -3444,7 +3443,7 @@ export function EventsCalendar({ events, categories, creditBalance = 0 }: Props)
                   onClick={() => setBookingError(null)}
                   style={{
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#fdfaf5",
                     padding: "10px 24px",
                     borderRadius: "4px",

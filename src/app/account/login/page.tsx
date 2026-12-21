@@ -20,7 +20,6 @@ const baseInputStyle: React.CSSProperties = {
   border: "1px solid rgba(57, 41, 42, 0.22)",
   borderRadius: "5px",
   boxSizing: "border-box",
-  outline: "none",
   transition: "border-color 0.15s ease, box-shadow 0.15s ease",
 };
 
@@ -655,7 +654,7 @@ function LoginForm() {
                     color: "#39292a",
                   }}
                 >
-                  <div style={{ fontWeight: 600, color: "#7b1f2c", marginBottom: "4px" }}>
+                  <div style={{ fontWeight: 600, color: "var(--color-accent)", marginBottom: "4px" }}>
                     {lang === "fr"
                       ? "Vous êtes actuellement connectée en tant qu'administratrice"
                       : lang === "es"
@@ -695,7 +694,7 @@ function LoginForm() {
                       style={{
                         background: "none",
                         border: "none",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         fontSize: "12.5px",
                         textDecoration: "underline",
                         cursor: "pointer",
@@ -788,7 +787,7 @@ function LoginForm() {
                       href="/account/forgot-password"
                       style={{
                         fontSize: "12.5px",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         textDecoration: "none",
                         fontFamily: "var(--font-body)",
                       }}
@@ -879,7 +878,7 @@ function LoginForm() {
                     padding: "13px 24px",
                     marginTop: "6px",
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#f8efe2",
                     fontFamily: "var(--font-heading)",
                     fontWeight: 600,
@@ -896,8 +895,8 @@ function LoginForm() {
                     }
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "#7b1f2c";
-                    (e.currentTarget as HTMLButtonElement).style.borderColor = "#7b1f2c";
+                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "var(--color-accent)";
+                    (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--color-accent)";
                   }}
                 >
                   {loading
@@ -1155,7 +1154,7 @@ function LoginForm() {
                     style={{
                       width: "16px",
                       height: "16px",
-                      accentColor: "#7b1f2c",
+                      accentColor: "var(--color-accent)",
                       marginTop: "2px",
                       cursor: "pointer",
                     }}
@@ -1176,7 +1175,7 @@ function LoginForm() {
                     padding: "13px 24px",
                     marginTop: "6px",
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#f8efe2",
                     fontFamily: "var(--font-heading)",
                     fontWeight: 600,
@@ -1193,8 +1192,8 @@ function LoginForm() {
                     }
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "#7b1f2c";
-                    (e.currentTarget as HTMLButtonElement).style.borderColor = "#7b1f2c";
+                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "var(--color-accent)";
+                    (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--color-accent)";
                   }}
                 >
                   {loading
@@ -1229,7 +1228,7 @@ function LoginForm() {
                       padding: 0,
                       fontFamily: "var(--font-body)",
                       fontSize: "14px",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       textDecoration: "underline",
                       cursor: "pointer",
                     }}
@@ -1248,7 +1247,7 @@ function LoginForm() {
                   fontSize: "12px",
                   letterSpacing: "0.14em",
                   textTransform: "uppercase",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   marginBottom: "8px",
                 }}
               >
@@ -1365,7 +1364,7 @@ function LoginForm() {
                     padding: "13px 24px",
                     marginTop: "6px",
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#f8efe2",
                     fontFamily: "var(--font-heading)",
                     fontWeight: 600,
@@ -1383,8 +1382,8 @@ function LoginForm() {
                     }
                   }}
                   onMouseLeave={(e) => {
-                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "#7b1f2c";
-                    (e.currentTarget as HTMLButtonElement).style.borderColor = "#7b1f2c";
+                    (e.currentTarget as HTMLButtonElement).style.backgroundColor = "var(--color-accent)";
+                    (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--color-accent)";
                   }}
                 >
                   {loading
@@ -1420,7 +1419,7 @@ function LoginForm() {
                       padding: 0,
                       fontFamily: "var(--font-body)",
                       fontSize: "13.5px",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       textDecoration: "underline",
                       cursor: "pointer",
                     }}
@@ -1438,7 +1437,7 @@ function LoginForm() {
                       padding: 0,
                       fontFamily: "var(--font-body)",
                       fontSize: "13.5px",
-                      color: resendCooldown > 0 ? "rgba(57,41,42,0.5)" : "#7b1f2c",
+                      color: resendCooldown > 0 ? "rgba(57,41,42,0.5)" : "var(--color-accent)",
                       textDecoration: resendCooldown > 0 ? "none" : "underline",
                       cursor: resendCooldown > 0 ? "default" : "pointer",
                     }}

@@ -183,7 +183,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
     <div style={{ padding: "32px 40px", maxWidth: "1200px", margin: "0 auto", fontFamily: "'Lora', Georgia, serif" }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "24px", flexWrap: "wrap", gap: "12px" }}>
         <div>
-          <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "4px" }}>
+          <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "4px" }}>
             Moderation & Publications
           </div>
           <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "32px", fontWeight: 400, margin: 0 }}>
@@ -230,7 +230,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
             background: "none",
             border: "none",
             borderBottom: activeTab === "reports" ? "2px solid #7b1f2c" : "2px solid transparent",
-            color: activeTab === "reports" ? "#7b1f2c" : "rgba(57,41,42,0.65)",
+            color: activeTab === "reports" ? "var(--color-accent)" : "rgba(57,41,42,0.65)",
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontWeight: 600,
             fontSize: "17px",
@@ -247,7 +247,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
             background: "none",
             border: "none",
             borderBottom: activeTab === "publications" ? "2px solid #7b1f2c" : "2px solid transparent",
-            color: activeTab === "publications" ? "#7b1f2c" : "rgba(57,41,42,0.65)",
+            color: activeTab === "publications" ? "var(--color-accent)" : "rgba(57,41,42,0.65)",
             fontFamily: "'Cormorant Garamond', Georgia, serif",
             fontWeight: 600,
             fontSize: "17px",
@@ -375,7 +375,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
                           onClick={() => handleDeletePost(r.post!.id, r.id)}
                           style={{
                             backgroundColor: "transparent",
-                            color: "#7b1f2c",
+                            color: "var(--color-accent)",
                             border: "1px solid #7b1f2c",
                             borderRadius: "4px",
                             padding: "8px 16px",
@@ -486,7 +486,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
                           <div style={{ display: "flex", gap: "10px", alignItems: "center", fontSize: "12.5px", color: "rgba(57,41,42,0.65)", marginBottom: "4px" }}>
                             <span><strong>{p.author}</strong> ({p.authorEmail})</span>
                             <span>·</span>
-                            <span style={{ textTransform: "capitalize", color: "#7b1f2c", fontWeight: 600 }}>{p.topic}</span>
+                            <span style={{ textTransform: "capitalize", color: "var(--color-accent)", fontWeight: 600 }}>{p.topic}</span>
                             <span>·</span>
                             <span>{new Date(p.createdAt).toLocaleDateString()}</span>
                             <span>·</span>
@@ -503,7 +503,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
                           disabled={loadingId === p.id}
                           style={{
                             backgroundColor: "transparent",
-                            color: "#7b1f2c",
+                            color: "var(--color-accent)",
                             border: "1px solid #7b1f2c",
                             borderRadius: "4px",
                             padding: "6px 14px",
@@ -566,7 +566,7 @@ export function ReportsAdminClient({ initialReports }: { initialReports: ReportI
                           disabled={loadingId === r.id}
                           style={{
                             backgroundColor: "transparent",
-                            color: "#7b1f2c",
+                            color: "var(--color-accent)",
                             border: "1px solid #7b1f2c",
                             borderRadius: "4px",
                             padding: "6px 14px",

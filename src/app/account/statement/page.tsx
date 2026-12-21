@@ -64,7 +64,7 @@ function ActivityStatementContent() {
   if (status === "loading" || loading) {
     return (
       <div style={{ minHeight: "70vh", display: "flex", alignItems: "center", justifyContent: "center", backgroundColor: "#FEFDF9" }}>
-        <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "18px", color: "#7b1f2c" }}>Loading statement...</p>
+        <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "18px", color: "var(--color-accent)" }}>Loading statement...</p>
       </div>
     );
   }
@@ -73,7 +73,7 @@ function ActivityStatementContent() {
     return (
       <div style={{ minHeight: "70vh", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: "16px" }}>
         <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "18px" }}>Unable to load statement</p>
-        <Link href={memberIdParam ? `/admin/members/${memberIdParam}` : "/account"} style={{ color: "#7b1f2c", textDecoration: "underline" }}>
+        <Link href={memberIdParam ? `/admin/members/${memberIdParam}` : "/account"} style={{ color: "var(--color-accent)", textDecoration: "underline" }}>
           {memberIdParam ? "Return to Member Record" : "Return to Account"}
         </Link>
       </div>
@@ -104,7 +104,7 @@ function ActivityStatementContent() {
           <Link href={memberIdParam ? `/admin/members/${memberIdParam}` : "/account"} style={{ color: "rgba(57,41,42,0.6)", fontSize: "14px", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
             <BackArrow /> {memberIdParam ? (lang === "en" ? "Back to Member Record" : "Volver a Ficha Socia") : (lang === "en" ? "Back to Member Account" : "Volver a Mi Cuenta")}
           </Link>
-          <button type="button" onClick={handlePrint} style={{ border: "1px solid #7b1f2c", backgroundColor: "#7b1f2c", color: "#f8efe2", padding: "8px 18px", borderRadius: "4px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>
+          <button type="button" onClick={handlePrint} style={{ border: "1px solid #7b1f2c", backgroundColor: "var(--color-accent)", color: "#f8efe2", padding: "8px 18px", borderRadius: "4px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>
             {lang === "en" ? "Print / Download PDF" : "Imprimir / Guardar PDF"}
           </button>
         </div>
@@ -114,7 +114,7 @@ function ActivityStatementContent() {
           {/* Header */}
           <div style={{ borderBottom: "1px solid rgba(57,41,42,0.12)", paddingBottom: "22px", marginBottom: "28px", display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
             <div>
-              <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "6px" }}>
+              <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "6px" }}>
                 The Mothers · Barcelona
               </div>
               <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "clamp(22px, 4vw, 30px)", fontWeight: 400, margin: "0 0 4px" }}>
@@ -139,7 +139,7 @@ function ActivityStatementContent() {
             {[
               { label: lang === "en" ? "CREDITS SINCE JOINING" : "CRÉDITOS DESDE EL INICIO", value: `+${totalGranted}`, color: "#568b05" },
               { label: lang === "en" ? "CREDITS TO SPEND" : "CRÉDITOS PARA USAR", value: `${credits?.available ?? 0}`, color: "#39292a" },
-              { label: lang === "en" ? "USED IN EVENTS" : "USADOS EN EVENTOS", value: `${totalSpent}`, color: "#7b1f2c" },
+              { label: lang === "en" ? "USED IN EVENTS" : "USADOS EN EVENTOS", value: `${totalSpent}`, color: "var(--color-accent)" },
             ].map((stat) => (
               <div key={stat.label} style={{ backgroundColor: "#fdf9f2", border: "1px solid rgba(57,41,42,0.1)", borderRadius: "6px", padding: "14px 16px", textAlign: "center" }}>
                 <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "28px", fontWeight: 600, color: stat.color }}>{stat.value}</div>
@@ -180,7 +180,7 @@ function ActivityStatementContent() {
                           {entry.type && entry.reason && ` · ${entry.type}`}
                         </div>
                       </div>
-                      <span style={{ fontWeight: 700, fontSize: "14px", color: entry.amount > 0 ? "#568b05" : "#7b1f2c", whiteSpace: "nowrap" }}>
+                      <span style={{ fontWeight: 700, fontSize: "14px", color: entry.amount > 0 ? "#568b05" : "var(--color-accent)", whiteSpace: "nowrap" }}>
                         {entry.amount > 0 ? `+${entry.amount}` : `${entry.amount}`} {lang === "en" ? "credits" : "créditos"}
                       </span>
                     </div>
@@ -205,7 +205,7 @@ export default function ActivityStatementPage() {
     <Suspense
       fallback={
         <div style={{ minHeight: "70vh", display: "flex", alignItems: "center", justifyContent: "center", backgroundColor: "#FEFDF9" }}>
-          <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "18px", color: "#7b1f2c" }}>Loading statement...</p>
+          <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "18px", color: "var(--color-accent)" }}>Loading statement...</p>
         </div>
       }
     >

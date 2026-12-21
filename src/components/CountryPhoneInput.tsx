@@ -125,10 +125,9 @@ export default function CountryPhoneInput({
             whiteSpace: "nowrap",
             boxSizing: "border-box",
             transition: "border-color 0.15s ease",
-            outline: "none",
           }}
           onFocus={(e) => {
-            if (!disabled) e.currentTarget.style.borderColor = "#7b1f2c";
+            if (!disabled) e.currentTarget.style.borderColor = "var(--color-accent)";
           }}
           onBlur={(e) => {
             if (!disabled) e.currentTarget.style.borderColor = "rgba(57,41,42,0.25)";
@@ -190,11 +189,10 @@ export default function CountryPhoneInput({
                   fontFamily: "'Lora', Georgia, serif",
                   border: "1px solid rgba(57,41,42,0.2)",
                   borderRadius: "4px",
-                  outline: "none",
                   color: "#39292a",
                 }}
                 onFocus={(e) => {
-                  e.target.style.borderColor = "#7b1f2c";
+                  e.target.style.borderColor = "var(--color-accent)";
                 }}
                 onBlur={(e) => {
                   e.target.style.borderColor = "rgba(57,41,42,0.2)";
@@ -242,7 +240,7 @@ export default function CountryPhoneInput({
                         textAlign: "left",
                         fontFamily: "'Lora', Georgia, serif",
                         fontSize: "13.5px",
-                        color: isSelected ? "#7b1f2c" : "#39292a",
+                        color: isSelected ? "var(--color-accent)" : "#39292a",
                         transition: "background-color 0.1s ease",
                       }}
                       onMouseEnter={(e) => {
@@ -260,7 +258,7 @@ export default function CountryPhoneInput({
                         style={{
                           fontSize: "12.5px",
                           fontWeight: 500,
-                          color: isSelected ? "#7b1f2c" : "rgba(57,41,42,0.55)",
+                          color: isSelected ? "var(--color-accent)" : "rgba(57,41,42,0.55)",
                           marginLeft: "8px",
                           flexShrink: 0,
                         }}
@@ -297,12 +295,11 @@ export default function CountryPhoneInput({
           background: disabled ? "rgba(57,41,42,0.05)" : "#fff",
           border: "1px solid rgba(57,41,42,0.25)",
           borderRadius: "5px",
-          outline: "none",
           transition: "border-color 0.15s ease",
           cursor: disabled ? "not-allowed" : "text",
         }}
         onFocus={(e) => {
-          if (!disabled) e.currentTarget.style.borderColor = "#7b1f2c";
+          if (!disabled) e.currentTarget.style.borderColor = "var(--color-accent)";
         }}
         onBlur={(e) => {
           if (!disabled) e.currentTarget.style.borderColor = "rgba(57,41,42,0.25)";

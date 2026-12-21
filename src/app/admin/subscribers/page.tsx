@@ -107,8 +107,8 @@ export default function AdminSubscribersPage() {
         
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "16px", marginBottom: "24px" }}>
           <div>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "6px" }}>
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Back to Dashboard</Link>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "6px" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Back to Dashboard</Link>
             </div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(28px, 3.8vw, 38px)", lineHeight: 1.1, margin: "0 0 6px" }}>
               The Letter & Subscribers
@@ -129,7 +129,7 @@ export default function AdminSubscribersPage() {
             <button
               type="button"
               onClick={() => { setShowAddModal(true); setModalError(""); }}
-              style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               + Add Subscriber
             </button>
@@ -142,21 +142,21 @@ export default function AdminSubscribersPage() {
             <button
               type="button"
               onClick={() => setListType("letter")}
-              style={{ border: listType === "letter" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "letter" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "letter" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: listType === "letter" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "letter" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "letter" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               The Letter {listType === "letter" ? `(${subscribers.length})` : ""}
             </button>
             <button
               type="button"
               onClick={() => setListType("waitlist")}
-              style={{ border: listType === "waitlist" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "waitlist" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "waitlist" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: listType === "waitlist" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "waitlist" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "waitlist" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               Waitlist Subscribers {listType === "waitlist" ? `(${subscribers.length})` : ""}
             </button>
             <button
               type="button"
               onClick={() => setListType("all")}
-              style={{ border: listType === "all" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "all" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "all" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: listType === "all" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: listType === "all" ? "rgba(123,31,44,0.08)" : "#fff", color: listType === "all" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               All Subscribers {listType === "all" ? `(${subscribers.length})` : ""}
             </button>
@@ -190,9 +190,9 @@ export default function AdminSubscribersPage() {
             filteredSubscribers.map((s) => (
               <div key={s.id} style={{ display: "grid", gridTemplateColumns: "1.4fr 2fr 1fr 1.2fr 1fr 0.6fr", gap: "12px", padding: "14px 18px", borderBottom: "1px solid rgba(57,41,42,0.08)", alignItems: "center", fontSize: "13px" }}>
                 <div style={{ fontWeight: 600, fontFamily: "'Cormorant Garamond', serif", fontSize: "15px" }}>{s.name || "—"}</div>
-                <div style={{ color: "#7b1f2c", wordBreak: "break-all" }}>{s.email}</div>
+                <div style={{ color: "var(--color-accent)", wordBreak: "break-all" }}>{s.email}</div>
                 <div>
-                  <span style={{ fontSize: "11px", background: "rgba(123,31,44,0.08)", color: "#7b1f2c", padding: "2px 7px", borderRadius: "3px", textTransform: "uppercase", letterSpacing: "0.05em", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600 }}>
+                  <span style={{ fontSize: "11px", background: "rgba(123,31,44,0.08)", color: "var(--color-accent)", padding: "2px 7px", borderRadius: "3px", textTransform: "uppercase", letterSpacing: "0.05em", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600 }}>
                     {s.source || "web"}
                   </span>
                   {listType === "all" && (
@@ -226,7 +226,7 @@ export default function AdminSubscribersPage() {
         {showAddModal && (
           <div style={{ position: "fixed", inset: 0, background: "rgba(57,41,42,0.45)", backdropFilter: "blur(4px)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 1000, padding: "20px" }}>
             <div style={{ background: "#fffdfa", border: "1px solid rgba(57,41,42,0.2)", borderRadius: "8px", maxWidth: "460px", width: "100%", padding: "24px", boxSizing: "border-box" }}>
-              <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "22px", margin: "0 0 12px", color: "#7b1f2c" }}>
+              <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "22px", margin: "0 0 12px", color: "var(--color-accent)" }}>
                 Add to {listType === "waitlist" ? "Waitlist" : "The Letter"}
               </h2>
               {modalError && (
@@ -277,7 +277,7 @@ export default function AdminSubscribersPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "8px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+                    style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "8px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
                   >
                     {isSubmitting ? "Adding..." : "Add Subscriber"}
                   </button>

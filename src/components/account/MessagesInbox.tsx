@@ -259,7 +259,6 @@ export default function MessagesInbox({
                     backgroundColor: isSelected ? "#f5ede3" : "transparent",
                     cursor: "pointer",
                     border: "none",
-                    outline: "none",
                     display: "flex",
                     gap: "12px",
                     alignItems: "flex-start",
@@ -271,8 +270,8 @@ export default function MessagesInbox({
                       width: "40px",
                       height: "40px",
                       borderRadius: "50%",
-                      backgroundColor: isSelected ? "#7b1f2c" : "rgba(123, 31, 44, 0.12)",
-                      color: isSelected ? "#ffffff" : "#7b1f2c",
+                      backgroundColor: isSelected ? "var(--color-accent)" : "rgba(123, 31, 44, 0.12)",
+                      color: isSelected ? "#ffffff" : "var(--color-accent)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -307,7 +306,7 @@ export default function MessagesInbox({
                       {c.unreadCount > 0 && (
                         <span
                           style={{
-                            background: "#7b1f2c",
+                            background: "var(--color-accent)",
                             color: "#ffffff",
                             fontSize: "11px",
                             fontWeight: 700,
@@ -377,7 +376,7 @@ export default function MessagesInbox({
                         padding: "2px 6px",
                         borderRadius: "8px",
                         border: "1px solid rgba(123, 31, 44, 0.3)",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         fontWeight: 600,
                       }}
                     >
@@ -487,7 +486,7 @@ export default function MessagesInbox({
                       style={{
                         padding: "10px 15px",
                         borderRadius: m.isFromMe ? "14px 14px 2px 14px" : "14px 14px 14px 2px",
-                        backgroundColor: m.isFromMe ? "#7b1f2c" : "#ffffff",
+                        backgroundColor: m.isFromMe ? "var(--color-accent)" : "#ffffff",
                         color: m.isFromMe ? "#ffffff" : "#39292a",
                         border: m.isFromMe ? "none" : "1px solid rgba(57, 41, 42, 0.12)",
                         fontSize: "14px",
@@ -562,7 +561,6 @@ export default function MessagesInbox({
                       fontSize: "14px",
                       color: "#39292a",
                       resize: "none",
-                      outline: "none",
                     }}
                   />
                   <div
@@ -580,7 +578,7 @@ export default function MessagesInbox({
                       disabled={sending || !inputText.trim()}
                       style={{
                         border: "none",
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#ffffff",
                         padding: "8px 20px",
                         borderRadius: "4px",
@@ -642,7 +640,7 @@ export default function MessagesInbox({
                 fontFamily: "'Cormorant Garamond', serif",
                 fontSize: "22px",
                 margin: "0 0 8px",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
               }}
             >
               Report Conversation

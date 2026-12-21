@@ -93,7 +93,7 @@ export function Footer() {
                 fontSize: "12.5px",
                 letterSpacing: "0.16em",
                 textTransform: "uppercase",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 marginBottom: "8px",
               }}
             >
@@ -156,7 +156,6 @@ export function Footer() {
                       fontFamily: "'Lora', Georgia, serif",
                       fontSize: "14px",
                       color: "#39292a",
-                      outline: "none",
                       boxSizing: "border-box",
                       transition: "border-color 0.15s ease, box-shadow 0.15s ease",
                     }}
@@ -167,7 +166,7 @@ export function Footer() {
                     style={{
                       border: "1px solid #7b1f2c",
                       backgroundColor: "transparent",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       borderRadius: "4px",
                       padding: "11px 22px",
                       fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -430,8 +429,8 @@ export function Footer() {
                   transition: "all 0.15s ease",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = "#7b1f2c";
-                  e.currentTarget.style.color = "#7b1f2c";
+                  e.currentTarget.style.borderColor = "var(--color-accent)";
+                  e.currentTarget.style.color = "var(--color-accent)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = "rgba(57, 41, 42, 0.25)";

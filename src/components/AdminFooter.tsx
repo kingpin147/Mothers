@@ -44,7 +44,7 @@ export function AdminFooter() {
 
   const linkStyle = (isActive: boolean): React.CSSProperties => ({
     fontSize: "13.5px",
-    color: isActive ? "rgba(57, 41, 42, 0.5)" : "#7b1f2c",
+    color: isActive ? "rgba(57, 41, 42, 0.5)" : "var(--color-accent)",
     textDecoration: "none",
     transition: "color 0.15s ease",
     fontWeight: isActive ? 600 : 400,
@@ -131,7 +131,7 @@ export function AdminFooter() {
                 href={item.href}
                 style={{
                   fontSize: "13.5px",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   textDecoration: "none",
                 }}
               >
@@ -170,7 +170,7 @@ export function AdminFooter() {
               href="mailto:hello@themothers.cc"
               style={{
                 fontSize: "13.5px",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 textDecoration: "none",
               }}
             >

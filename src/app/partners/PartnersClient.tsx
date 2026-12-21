@@ -224,7 +224,7 @@ export default function PartnersClient({ initialPartners }: { initialPartners: a
                         fontSize: "10.5px",
                         letterSpacing: "0.06em",
                         textTransform: "uppercase",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         backgroundColor: "rgba(123, 31, 44, 0.08)",
                         borderRadius: "10px",
                         padding: "3px 8px",

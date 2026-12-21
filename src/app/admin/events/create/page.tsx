@@ -167,9 +167,9 @@ export default function AdminCreateEventPage() {
   };
 
   const chip = (on: boolean) => ({
-    border: on ? '#7b1f2c' : 'rgba(57,41,42,0.25)',
+    border: on ? 'var(--color-accent)' : 'rgba(57,41,42,0.25)',
     bg: 'transparent',
-    color: on ? '#7b1f2c' : '#39292a'
+    color: on ? 'var(--color-accent)' : '#39292a'
   });
 
   const costBorder = freeEvent ? 'rgba(57,41,42,0.16)' : 'rgba(123,31,44,0.4)';
@@ -396,7 +396,7 @@ export default function AdminCreateEventPage() {
         
         <div style={{ padding: "clamp(22px,3vw,30px) clamp(22px,3vw,32px) 18px", borderBottom: "1px solid rgba(57,41,42,0.14)", display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "18px" }}>
           <div>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11.5px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "8px" }}>New event</div>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11.5px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "8px" }}>New event</div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(26px,3.2vw,33px)", lineHeight: 1.15, margin: "0 0 7px" }}>Put something in the calendar</h1>
             <p style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.7)", margin: 0, maxWidth: "62ch", textWrap: "pretty" }}>Nothing is published until you say so, and nothing is pre-filled that only you can know.</p>
           </div>
@@ -410,12 +410,12 @@ export default function AdminCreateEventPage() {
             <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(57,41,42,0.5)", marginBottom: "14px" }}>The event</div>
             <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
               <div>
-                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", marginBottom: "8px" }}>Title <span style={{ color: "#7b1f2c" }}>*</span></label>
+                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", marginBottom: "8px" }}>Title <span style={{ color: "var(--color-accent)" }}>*</span></label>
                 <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
                   <div>
                     <div style={{ display: "flex", alignItems: "center", gap: "6px", marginBottom: "4px" }}>
-                      <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.06em", background: "#7b1f2c", color: "#fff", padding: "2px 6px", borderRadius: "3px" }}>EN</span>
-                      <span style={{ fontSize: "12px", fontWeight: 600, color: "rgba(57,41,42,0.85)" }}>English (Main) <span style={{ color: "#7b1f2c" }}>*</span></span>
+                      <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.06em", background: "var(--color-accent)", color: "#fff", padding: "2px 6px", borderRadius: "3px" }}>EN</span>
+                      <span style={{ fontSize: "12px", fontWeight: 600, color: "rgba(57,41,42,0.85)" }}>English (Main) <span style={{ color: "var(--color-accent)" }}>*</span></span>
                     </div>
                     <input type="text" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Morning stroll & flat whites" style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "11px 13px", fontFamily: "'Lora', Georgia, serif", fontSize: "14.5px", color: "#39292a", background: "#fff" }} />
                   </div>
@@ -439,7 +439,7 @@ export default function AdminCreateEventPage() {
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "14px" }}>
                 <div>
-                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Category <span style={{ color: "#7b1f2c" }}>*</span></label>
+                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Category <span style={{ color: "var(--color-accent)" }}>*</span></label>
                   <select value={category} onChange={(e) => setCategory(e.target.value)} style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "11px 12px", fontFamily: "'Lora', Georgia, serif", fontSize: "14.5px", color: "#39292a", background: "#fff" }}>
                     <option value="cat-easy">Easy connection</option>
                     <option value="cat-baby">Play date</option>
@@ -450,7 +450,7 @@ export default function AdminCreateEventPage() {
                   <div style={{ fontSize: "12px", lineHeight: 1.5, color: "rgba(57,41,42,0.6)", marginTop: "6px" }}>A label for members and a filter for you. It carries no price.</div>
                 </div>
                 <div>
-                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Neighbourhood <span style={{ color: "#7b1f2c" }}>*</span></label>
+                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Neighbourhood <span style={{ color: "var(--color-accent)" }}>*</span></label>
                   <select value={neighbourhood} onChange={(e) => setNeighbourhood(e.target.value)} style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "11px 12px", fontFamily: "'Lora', Georgia, serif", fontSize: "14.5px", color: "#39292a", background: "#fff" }}>
                     <option>To be confirmed</option>
                     <option>Ciutat Vella</option>
@@ -477,7 +477,7 @@ export default function AdminCreateEventPage() {
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 240px), 1fr))", gap: "14px" }}>
                 <div>
                   <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>
-                    Venue, publicly {isTbc ? <span style={{ fontWeight: 400, color: "rgba(57,41,42,0.6)" }}>— optional for now</span> : <span style={{ color: "#7b1f2c" }}>*</span>}
+                    Venue, publicly {isTbc ? <span style={{ fontWeight: 400, color: "rgba(57,41,42,0.6)" }}>— optional for now</span> : <span style={{ color: "var(--color-accent)" }}>*</span>}
                   </label>
                   <input
                     type="text"
@@ -499,7 +499,7 @@ export default function AdminCreateEventPage() {
                 </div>
                 <div>
                   <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>
-                    Exact meeting point {isTbc ? <span style={{ fontWeight: 400, color: "rgba(57,41,42,0.6)" }}>— optional for now</span> : <span style={{ color: "#7b1f2c" }}>*</span>}
+                    Exact meeting point {isTbc ? <span style={{ fontWeight: 400, color: "rgba(57,41,42,0.6)" }}>— optional for now</span> : <span style={{ color: "var(--color-accent)" }}>*</span>}
                   </label>
                   <input
                     type="text"
@@ -595,12 +595,12 @@ export default function AdminCreateEventPage() {
             <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(57,41,42,0.5)", marginBottom: "14px" }}>When</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", gap: "14px" }}>
               <div>
-                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Starts <span style={{ color: "#7b1f2c" }}>*</span></label>
+                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Starts <span style={{ color: "var(--color-accent)" }}>*</span></label>
                 <input type="datetime-local" value={startsAt} onChange={(e) => handleStartsAtChange(e.target.value)} style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "10px 13px", fontFamily: "'Lora', Georgia, serif", fontSize: "14.5px", color: "#39292a", background: "#fff" }} />
                 <div style={{ fontSize: "12px", lineHeight: 1.5, color: "rgba(57,41,42,0.6)", marginTop: "6px" }}>Pick a date and the T-schedule counts back from it.</div>
               </div>
               <div>
-                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Ends <span style={{ color: "#7b1f2c" }}>*</span></label>
+                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Ends <span style={{ color: "var(--color-accent)" }}>*</span></label>
                 <input type="datetime-local" value={endsAt} onChange={(e) => setEndsAt(e.target.value)} style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "10px 13px", fontFamily: "'Lora', Georgia, serif", fontSize: "14.5px", color: "#39292a", background: "#fff" }} />
               </div>
             </div>
@@ -630,7 +630,7 @@ export default function AdminCreateEventPage() {
                     value="child_inclusive" 
                     checked={childcare === "child_inclusive"} 
                     onChange={(e) => setChildcare(e.target.value)} 
-                    style={{ width: "16px", height: "16px", accentColor: "#7b1f2c" }} 
+                    style={{ width: "16px", height: "16px", accentColor: "var(--color-accent)" }} 
                   />
                   <span>Children welcome</span>
                 </label>
@@ -641,7 +641,7 @@ export default function AdminCreateEventPage() {
                     value="adults_only" 
                     checked={childcare === "adults_only"} 
                     onChange={(e) => setChildcare(e.target.value)} 
-                    style={{ width: "16px", height: "16px", accentColor: "#7b1f2c" }} 
+                    style={{ width: "16px", height: "16px", accentColor: "var(--color-accent)" }} 
                   />
                   <span>Mothers only</span>
                 </label>
@@ -653,7 +653,7 @@ export default function AdminCreateEventPage() {
 
             <div style={{ marginTop: "14px" }}>
               <label style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "14px", lineHeight: 1.5, cursor: "pointer" }}>
-                <input type="checkbox" checked={needsHost} onChange={(e) => setNeedsHost(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "#7b1f2c" }} />
+                <input type="checkbox" checked={needsHost} onChange={(e) => setNeedsHost(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "var(--color-accent)" }} />
                 <span>Needs a host — show the host-volunteer prompt on the event page</span>
               </label>
             </div>
@@ -666,7 +666,7 @@ export default function AdminCreateEventPage() {
             <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(57,41,42,0.65)", marginBottom: "14px" }}>Places and cost</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", gap: "14px" }}>
               <div>
-                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Minimum to run <span style={{ color: "#7b1f2c" }}>*</span></label>
+                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Minimum to run <span style={{ color: "var(--color-accent)" }}>*</span></label>
                 <input
                   type="number"
                   value={noMinimum ? "" : minToConfirm}
@@ -692,7 +692,7 @@ export default function AdminCreateEventPage() {
                 </div>
               </div>
                 <div>
-                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Price (credits) <span style={{ color: "#7b1f2c" }}>*</span></label>
+                  <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Price (credits) <span style={{ color: "var(--color-accent)" }}>*</span></label>
                   <input
                     type="number"
                     value={freeEvent ? "" : creditCost}
@@ -706,7 +706,7 @@ export default function AdminCreateEventPage() {
                   <div style={{ fontSize: "12px", lineHeight: 1.5, color: "rgba(57,41,42,0.75)", marginTop: "6px" }}>{costHint}</div>
                 </div>
               <div>
-                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Cancellation window <span style={{ color: "#7b1f2c" }}>*</span></label>
+                <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", marginBottom: "6px" }}>Cancellation window <span style={{ color: "var(--color-accent)" }}>*</span></label>
                 <select
                   value={CANCEL_PRESETS.includes(cancellationWindowHours) && !isCustomCancel ? cancellationWindowHours : "custom"}
                   onChange={(e) => {
@@ -773,7 +773,7 @@ export default function AdminCreateEventPage() {
                     setNoCeiling(e.target.checked);
                     if (e.target.checked) setMemberPlaces("");
                   }}
-                  style={{ width: "17px", height: "17px", accentColor: "#7b1f2c", flexShrink: 0 }}
+                  style={{ width: "17px", height: "17px", accentColor: "var(--color-accent)", flexShrink: 0 }}
                 />
                 <span>No ceiling — open to everyone, no cap on bookings</span>
               </label>
@@ -785,12 +785,12 @@ export default function AdminCreateEventPage() {
                     setNoMinimum(e.target.checked);
                     if (e.target.checked) setMinToConfirm("");
                   }}
-                  style={{ width: "17px", height: "17px", accentColor: "#7b1f2c", flexShrink: 0 }}
+                  style={{ width: "17px", height: "17px", accentColor: "var(--color-accent)", flexShrink: 0 }}
                 />
                 <span>No minimum — runs whatever the numbers</span>
               </label>
               <label style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "14px", lineHeight: 1.5, cursor: "pointer" }}>
-                <input type="checkbox" checked={freeEvent} onChange={(e) => setFreeEvent(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "#7b1f2c", flexShrink: 0 }} />
+                <input type="checkbox" checked={freeEvent} onChange={(e) => setFreeEvent(e.target.checked)} style={{ width: "17px", height: "17px", accentColor: "var(--color-accent)", flexShrink: 0 }} />
                 <span>Free event — 0 credits for everyone (member and non-member)</span>
               </label>
               {isMembershipLive && (
@@ -799,7 +799,7 @@ export default function AdminCreateEventPage() {
                     type="checkbox"
                     checked={planOnly}
                     onChange={(e) => setPlanOnly(e.target.checked)}
-                    style={{ width: "17px", height: "17px", accentColor: "#7b1f2c", flexShrink: 0 }}
+                    style={{ width: "17px", height: "17px", accentColor: "var(--color-accent)", flexShrink: 0 }}
                   />
                   <span>Plan members only <span style={{ fontSize: "12px", color: "rgba(57,41,42,0.6)" }}>(shown only when monthly plan is active)</span></span>
                 </label>
@@ -875,7 +875,7 @@ export default function AdminCreateEventPage() {
                 const preview = formatSchedulePreview(calculateDate(startsAt, schDecision));
                 return (
                   <div style={{ border: preview?.isPast ? "1px solid #dc2626" : "1px solid rgba(57,41,42,0.16)", borderRadius: "5px", padding: "12px 14px", background: preview?.isPast ? "#fef2f2" : "#fff" }}>
-                    <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", marginBottom: "5px", color: preview?.isPast ? "#991b1b" : "#39292a" }}>Decision point <span style={{ color: "#7b1f2c" }}>*</span></div>
+                    <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", marginBottom: "5px", color: preview?.isPast ? "#991b1b" : "#39292a" }}>Decision point <span style={{ color: "var(--color-accent)" }}>*</span></div>
                     <input type="text" value={schDecision} onChange={(e) => setSchDecision(e.target.value)} style={{ width: "100%", boxSizing: "border-box", border: preview?.isPast ? "1px solid #dc2626" : "1px solid rgba(57,41,42,0.2)", borderRadius: "4px", padding: "8px 10px", fontFamily: "'Lora', Georgia, serif", fontSize: "13.5px", color: "#39292a", background: "#fff" }} />
                     <div style={{ fontSize: "11.5px", lineHeight: 1.5, color: "rgba(57,41,42,0.6)", marginTop: "6px" }}>Confirm or cancel by this date</div>
                     {preview && (
@@ -894,12 +894,12 @@ export default function AdminCreateEventPage() {
           {/* DESCRIPTION */}
           <div>
             <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(57,41,42,0.5)", marginBottom: "14px" }}>The words members read</div>
-            <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", marginBottom: "8px" }}>Description <span style={{ color: "#7b1f2c" }}>*</span></label>
+            <label style={{ display: "block", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", marginBottom: "8px" }}>Description <span style={{ color: "var(--color-accent)" }}>*</span></label>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <div>
                 <div style={{ display: "flex", alignItems: "center", gap: "6px", marginBottom: "4px" }}>
-                  <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.06em", background: "#7b1f2c", color: "#fff", padding: "2px 6px", borderRadius: "3px" }}>EN</span>
-                  <span style={{ fontSize: "12px", fontWeight: 600, color: "rgba(57,41,42,0.85)" }}>English Description (Main) <span style={{ color: "#7b1f2c" }}>*</span></span>
+                  <span style={{ fontSize: "11px", fontWeight: 700, letterSpacing: "0.06em", background: "var(--color-accent)", color: "#fff", padding: "2px 6px", borderRadius: "3px" }}>EN</span>
+                  <span style={{ fontSize: "12px", fontWeight: 600, color: "rgba(57,41,42,0.85)" }}>English Description (Main) <span style={{ color: "var(--color-accent)" }}>*</span></span>
                 </div>
                 <RichTextEditor
                   value={description}
@@ -962,7 +962,7 @@ export default function AdminCreateEventPage() {
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-                  <label style={{ border: "1px solid #7b1f2c", color: "#7b1f2c", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: uploadingPhoto ? "wait" : "pointer", background: "transparent" }}>
+                  <label style={{ border: "1px solid #7b1f2c", color: "var(--color-accent)", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: uploadingPhoto ? "wait" : "pointer", background: "transparent" }}>
                     {uploadingPhoto ? "Uploading..." : imageUrl ? "Change photo" : "Upload photo"}
                     <input type="file" accept="image/jpeg,image/png,image/webp" onChange={handlePhotoUpload} disabled={uploadingPhoto} style={{ display: "none" }} />
                   </label>
@@ -985,7 +985,7 @@ export default function AdminCreateEventPage() {
             <button type="button" onClick={() => handleSave("draft")} disabled={!!loadingAction} style={{ border: "1px solid rgba(57,41,42,0.3)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "11px 18px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
               {loadingAction === "draft" ? "Saving..." : "Save as draft"}
             </button>
-            <button type="button" onClick={() => handleSave("published_pending")} disabled={!!loadingAction} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "11px 20px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
+            <button type="button" onClick={() => handleSave("published_pending")} disabled={!!loadingAction} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "11px 20px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
               {loadingAction === "published_pending" ? "Publishing..." : <>Publish to the calendar <ForwardArrow /></>}
             </button>
           </div>
@@ -1000,19 +1000,19 @@ export default function AdminCreateEventPage() {
           
           <div>
             <div style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.7)", textWrap: "pretty" }}>
-              <strong style={{ fontWeight: 600, color: "#39292a" }}>The public calendar</strong> — <span style={{ color: "#7b1f2c" }}>Events</span> shows it under its category, in its month, with its credit cost and the to be confirmed line if it has a minimum.
+              <strong style={{ fontWeight: 600, color: "#39292a" }}>The public calendar</strong> — <span style={{ color: "var(--color-accent)" }}>Events</span> shows it under its category, in its month, with its credit cost and the to be confirmed line if it has a minimum.
             </div>
           </div>
 
           <div>
             <div style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.7)", textWrap: "pretty" }}>
-              <strong style={{ fontWeight: 600, color: "#39292a" }}>The admin calendar</strong> — <span style={{ color: "#7b1f2c" }}>Admin Events</span> lists it with live booked-against-minimum counts as members book.
+              <strong style={{ fontWeight: 600, color: "#39292a" }}>The admin calendar</strong> — <span style={{ color: "var(--color-accent)" }}>Admin Events</span> lists it with live booked-against-minimum counts as members book.
             </div>
           </div>
 
           <div>
             <div style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.7)", textWrap: "pretty" }}>
-              <strong style={{ fontWeight: 600, color: "#39292a" }}>The dashboard</strong> — it enters the T-10 and T-7 queues on <span style={{ color: "#7b1f2c" }}>the dashboard</span> by date, and This week when it is within seven days.
+              <strong style={{ fontWeight: 600, color: "#39292a" }}>The dashboard</strong> — it enters the T-10 and T-7 queues on <span style={{ color: "var(--color-accent)" }}>the dashboard</span> by date, and This week when it is within seven days.
             </div>
           </div>
 

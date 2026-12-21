@@ -248,7 +248,7 @@ export function HostClient({
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "10px",
           }}
         >
@@ -320,7 +320,7 @@ export function HostClient({
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "10px",
           }}
         >
@@ -410,14 +410,14 @@ export function HostClient({
                 {isEn ? (
                   <>
                     Please{" "}
-                    <Link href="/account/login?next=/host" style={{ color: "#7b1f2c", textDecoration: "underline", fontWeight: 500 }}>
+                    <Link href="/account/login?next=/host" style={{ color: "var(--color-accent)", textDecoration: "underline", fontWeight: 500 }}>
                       log in
                     </Link>{" "}
                     to check your eligibility and request to host.
                   </>
                 ) : (
                   <>
-                    <Link href="/account/login?next=/host" style={{ color: "#7b1f2c", textDecoration: "underline", fontWeight: 500 }}>
+                    <Link href="/account/login?next=/host" style={{ color: "var(--color-accent)", textDecoration: "underline", fontWeight: 500 }}>
                       Inicia sesión
                     </Link>{" "}
                     para comprobar tu estado y solicitar ser anfitriona.
@@ -457,7 +457,7 @@ export function HostClient({
           )}
 
           {errorMsg && (
-            <div style={{ padding: "12px 14px", backgroundColor: "rgba(123, 31, 44, 0.1)", border: "1px solid #7b1f2c", borderRadius: "4px", fontSize: "13.5px", color: "#7b1f2c", marginBottom: "14px" }}>
+            <div style={{ padding: "12px 14px", backgroundColor: "rgba(123, 31, 44, 0.1)", border: "1px solid #7b1f2c", borderRadius: "4px", fontSize: "13.5px", color: "var(--color-accent)", marginBottom: "14px" }}>
               {errorMsg}
             </div>
           )}
@@ -526,7 +526,7 @@ export function HostClient({
                             fontSize: "13.5px",
                             fontFamily: "'Cormorant Garamond', serif",
                             fontWeight: 600,
-                            color: "#7b1f2c",
+                            color: "var(--color-accent)",
                             textDecoration: "none",
                           }}
                         >

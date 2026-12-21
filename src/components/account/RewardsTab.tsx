@@ -218,7 +218,7 @@ export function RewardsTab({ lang, person, stats }: RewardsTabProps) {
               alignSelf: "flex-start",
               border: "1px solid #7b1f2c",
               backgroundColor: "transparent",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               borderRadius: "4px",
               padding: "7px 14px",
               fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -283,7 +283,7 @@ export function RewardsTab({ lang, person, stats }: RewardsTabProps) {
                 textAlign: "center",
               }}
             >
-              <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#7b1f2c", fontWeight: 600 }}>
+              <div style={{ fontSize: "11px", letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--color-accent)", fontWeight: 600 }}>
                 The Mothers · Barcelona
               </div>
               <h3 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "20px", fontWeight: 600, color: "#39292a", margin: "4px 0" }}>
@@ -319,7 +319,7 @@ export function RewardsTab({ lang, person, stats }: RewardsTabProps) {
                 style={{
                   flex: 2,
                   border: "none",
-                  backgroundColor: copied ? "#568b05" : "#7b1f2c",
+                  backgroundColor: copied ? "#568b05" : "var(--color-accent)",
                   color: "#ffffff",
                   padding: "10px",
                   borderRadius: "6px",

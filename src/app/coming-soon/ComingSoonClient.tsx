@@ -167,7 +167,7 @@ export default function ComingSoonClient() {
             fontSize: "13px",
             letterSpacing: "0.18em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "16px",
           }}
         >
@@ -206,7 +206,7 @@ export default function ComingSoonClient() {
               width: "6px",
               height: "6px",
               borderRadius: "50%",
-              background: "#7b1f2c",
+              background: "var(--color-accent)",
               opacity: 0.6,
             }}
           />
@@ -303,13 +303,12 @@ export default function ComingSoonClient() {
                     backgroundColor: "#ffffff",
                     border: "1px solid rgba(57, 41, 42, 0.25)",
                     borderRadius: "5px",
-                    outline: "none",
                     boxSizing: "border-box",
                     boxShadow: "0 1px 3px rgba(0, 0, 0, 0.03)",
                     transition: "border-color 0.2s ease, box-shadow 0.2s ease",
                   }}
                   onFocus={(e) => {
-                    e.currentTarget.style.borderColor = "#7b1f2c";
+                    e.currentTarget.style.borderColor = "var(--color-accent)";
                     e.currentTarget.style.boxShadow = "0 0 0 2px rgba(123, 31, 44, 0.12)";
                   }}
                   onBlur={(e) => {
@@ -322,7 +321,7 @@ export default function ComingSoonClient() {
                   disabled={isSubmitting}
                   style={{
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#f8efe2",
                     padding: "13px 26px",
                     borderRadius: "5px",
@@ -340,7 +339,7 @@ export default function ComingSoonClient() {
                     if (!isSubmitting) e.currentTarget.style.backgroundColor = "#621822";
                   }}
                   onMouseLeave={(e) => {
-                    if (!isSubmitting) e.currentTarget.style.backgroundColor = "#7b1f2c";
+                    if (!isSubmitting) e.currentTarget.style.backgroundColor = "var(--color-accent)";
                   }}
                 >
                   {isSubmitting ? "Joining..." : "Join the List"}

@@ -94,7 +94,7 @@ export default function JournalClient({ dynamicArticles = [] }: JournalClientPro
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "12px",
           }}
         >
@@ -134,7 +134,7 @@ export default function JournalClient({ dynamicArticles = [] }: JournalClientPro
                 style={{
                   border: isSelected ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.25)",
                   background: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
-                  color: isSelected ? "#7b1f2c" : "#39292a",
+                  color: isSelected ? "var(--color-accent)" : "#39292a",
                   borderRadius: "16px",
                   padding: "8px 16px",
                   fontFamily: "'Lora', Georgia, serif",
@@ -252,7 +252,7 @@ export default function JournalClient({ dynamicArticles = [] }: JournalClientPro
                     fontSize: "11.5px",
                     letterSpacing: "0.08em",
                     textTransform: "uppercase",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     marginBottom: "8px",
                     fontFamily: "'Lora', Georgia, serif",
                     fontWeight: 600,

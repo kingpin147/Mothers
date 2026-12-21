@@ -152,7 +152,7 @@ export function ListButton({
               style={{
                 border: "1px solid #7b1f2c",
                 background: "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 borderRadius: "4px",
                 padding: "12px 24px",
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -175,7 +175,7 @@ export function ListButton({
               onClick={handleClick}
               style={{
                 border: "1px solid #7b1f2c",
-                background: "#7b1f2c",
+                background: "var(--color-accent)",
                 color: "#fdf8f2",
                 borderRadius: "4px",
                 padding: "12px 22px",
@@ -191,8 +191,8 @@ export function ListButton({
                 e.currentTarget.style.borderColor = "#5e1621";
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.background = "#7b1f2c";
-                e.currentTarget.style.borderColor = "#7b1f2c";
+                e.currentTarget.style.background = "var(--color-accent)";
+                e.currentTarget.style.borderColor = "var(--color-accent)";
               }}
             >
               {defaultLabel}
@@ -262,7 +262,6 @@ export function ListButton({
                 fontFamily: "'Lora', Georgia, serif",
                 fontSize: "14.5px",
                 color: "#39292a",
-                outline: "none",
                 boxShadow: error ? "0 0 0 2px rgba(153,56,66,0.2)" : "none",
               }}
               onFocus={(e) => {
@@ -306,7 +305,7 @@ export function ListButton({
                 onClick={submit}
                 style={{
                   border: "1px solid #7b1f2c",
-                  backgroundColor: "#7b1f2c",
+                  backgroundColor: "var(--color-accent)",
                   color: "#fdf8f2",
                   borderRadius: "4px",
                   padding: "11px 18px",
@@ -318,7 +317,7 @@ export function ListButton({
                   transition: "background 0.15s ease",
                 }}
                 onMouseEnter={(e) => (e.currentTarget.style.background = "#5e1621")}
-                onMouseLeave={(e) => (e.currentTarget.style.background = "#7b1f2c")}
+                onMouseLeave={(e) => (e.currentTarget.style.background = "var(--color-accent)")}
               >
                 {loading ? (isEn ? "Joining…" : "Uniéndome…") : isEn ? "Join" : "Unirme"}
               </button>

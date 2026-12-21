@@ -13,7 +13,7 @@ import { JOURNAL_CATEGORIES, getCategoryLabel } from "@/lib/journalCategories";
 import JournalEditorModal, { JournalPostData } from "./JournalEditorModal";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const AMBER = "#a8752c";
 const GREEN = "#3f6604";
 const GREY = "rgba(57,41,42,0.55)";

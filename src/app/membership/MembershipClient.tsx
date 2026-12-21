@@ -106,7 +106,7 @@ export default function MembershipClient({
     },
     {
       tag: lang === "fr" ? "Crédits" : lang === "es" ? "Créditos" : "Credits",
-      tagColor: "#7b1f2c",
+      tagColor: "var(--color-accent)",
       tagBorder: "rgba(123,31,44,0.35)",
       tagBg: "transparent",
       title: "Play date",
@@ -114,7 +114,7 @@ export default function MembershipClient({
     },
     {
       tag: lang === "fr" ? "Crédits" : lang === "es" ? "Créditos" : "Credits",
-      tagColor: "#7b1f2c",
+      tagColor: "var(--color-accent)",
       tagBorder: "rgba(123,31,44,0.35)",
       tagBg: "transparent",
       title: "Mother's date",
@@ -122,7 +122,7 @@ export default function MembershipClient({
     },
     {
       tag: lang === "fr" ? "Crédits" : lang === "es" ? "Créditos" : "Credits",
-      tagColor: "#7b1f2c",
+      tagColor: "var(--color-accent)",
       tagBorder: "rgba(123,31,44,0.35)",
       tagBg: "transparent",
       title: "Learn & Grow",
@@ -130,7 +130,7 @@ export default function MembershipClient({
     },
     {
       tag: lang === "fr" ? "Crédits" : lang === "es" ? "Créditos" : "Credits",
-      tagColor: "#7b1f2c",
+      tagColor: "var(--color-accent)",
       tagBorder: "rgba(123,31,44,0.35)",
       tagBg: "transparent",
       title: "Signature moments",
@@ -150,7 +150,7 @@ export default function MembershipClient({
               fontSize: "13px",
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               marginBottom: "14px",
             }}
           >
@@ -199,7 +199,7 @@ export default function MembershipClient({
               flexDirection: "column",
               border: "1px solid #7b1f2c",
               borderRadius: "8px",
-              background: "#7b1f2c",
+              background: "var(--color-accent)",
               color: "#f8efe2",
               padding: "clamp(24px, 2.8vw, 34px)",
               boxShadow: "0 14px 34px rgba(57, 41, 42, 0.18)",
@@ -282,7 +282,7 @@ export default function MembershipClient({
                 width: "100%",
                 border: "1px solid #f8efe2",
                 background: "#f8efe2",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 borderRadius: "4px",
                 padding: "13px 16px",
                 fontFamily: "'Cormorant Garamond', serif",
@@ -355,7 +355,7 @@ export default function MembershipClient({
                 { text: lang === "fr" ? "Possibilité de pause jusqu'à 2 mois par an" : lang === "es" ? "Pausa hasta dos meses al año" : "Pause up to two months a year" },
               ].map((it, idx) => (
                 <div key={idx} style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" width="16" height="16" style={{ flex: "none", marginTop: "3px" }}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" width="16" height="16" style={{ flex: "none", marginTop: "3px" }}>
                     <circle cx="12" cy="12" r="10" />
                     <path d="m8 12 3 3 5-6" />
                   </svg>
@@ -371,7 +371,7 @@ export default function MembershipClient({
                 width: "100%",
                 border: "1px solid #7b1f2c",
                 background: "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 borderRadius: "4px",
                 padding: "13px 16px",
                 fontFamily: "'Cormorant Garamond', serif",
@@ -437,7 +437,7 @@ export default function MembershipClient({
                 { text: lang === "fr" ? "La lettre mensuelle" : lang === "es" ? "La carta mensual" : "The monthly letter" },
               ].map((it, idx) => (
                 <div key={idx} style={{ display: "flex", gap: "10px", alignItems: "flex-start" }}>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" width="16" height="16" style={{ flex: "none", marginTop: "3px" }}>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" width="16" height="16" style={{ flex: "none", marginTop: "3px" }}>
                     <circle cx="12" cy="12" r="10" />
                     <path d="m8 12 3 3 5-6" />
                   </svg>
@@ -489,7 +489,7 @@ export default function MembershipClient({
       {/* ─── SECTION 2: FIVE WAYS TO CONNECT RAIL ─── */}
       <section style={{ maxWidth: "1160px", margin: "0 auto", padding: "clamp(24px, 3vw, 36px) clamp(20px, 5vw, 64px)", borderTop: "1px solid rgba(57,41,42,0.16)" }}>
         <div style={{ maxWidth: "700px", margin: "0 0 20px" }}>
-          <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "10px" }}>
+          <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "10px" }}>
             {t.fiveWaysKicker}
           </div>
           <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "clamp(26px, 3.4vw, 38px)", lineHeight: 1.15, margin: "0 0 12px" }}>
@@ -606,7 +606,7 @@ export default function MembershipClient({
       <section style={{ maxWidth: "1160px", margin: "0 auto", padding: "clamp(30px, 4vw, 52px) clamp(20px, 5vw, 64px)", borderTop: "1px solid rgba(57,41,42,0.16)" }}>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "clamp(28px, 4vw, 52px)", alignItems: "center" }}>
           <div style={{ flex: "1 1 360px", minWidth: "280px" }}>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "10px" }}>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "10px" }}>
               {t.forumKicker}
             </div>
             <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(26px, 3.4vw, 40px)", lineHeight: 1.12, margin: "0 0 14px" }}>
@@ -620,7 +620,7 @@ export default function MembershipClient({
                 href="/forum"
                 style={{
                   border: "1px solid #7b1f2c",
-                  background: "#7b1f2c",
+                  background: "var(--color-accent)",
                   color: "#fdf8f2",
                   padding: "12px 22px",
                   borderRadius: "4px",
@@ -656,7 +656,7 @@ export default function MembershipClient({
                     : "Six months in and I still feel like a stranger to myself. Did this lift for you, and when?"}
                 </p>
                 <div style={{ fontSize: "12px", color: "rgba(57,41,42,0.66)", margin: "8px 0 0", display: "flex", alignItems: "center", gap: "6px" }}>
-                  <svg viewBox="0 0 24 24" fill="#7b1f2c" stroke="#7b1f2c" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" width="13" height="13" style={{ flex: "none" }}>
+                  <svg viewBox="0 0 24 24" fill="var(--color-accent)" stroke="var(--color-accent)" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" width="13" height="13" style={{ flex: "none" }}>
                     <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
                   </svg>
                   34 · 2 {lang === "fr" ? "réponses" : lang === "es" ? "respuestas" : "replies"}
@@ -665,7 +665,7 @@ export default function MembershipClient({
             </div>
 
             <div style={{ border: "1px solid rgba(57,41,42,0.16)", borderRadius: "8px", background: "#ffffff", padding: "18px 20px", display: "flex", gap: "13px", alignItems: "flex-start", minHeight: "128px", boxSizing: "border-box" }}>
-              <div style={{ flex: "none", width: "36px", height: "36px", borderRadius: "50%", background: "rgba(123,31,44,0.09)", border: "1px solid rgba(123,31,44,0.28)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", color: "#7b1f2c" }}>
+              <div style={{ flex: "none", width: "36px", height: "36px", borderRadius: "50%", background: "rgba(123,31,44,0.09)", border: "1px solid rgba(123,31,44,0.28)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", color: "var(--color-accent)" }}>
                 N
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>

@@ -11,7 +11,7 @@ import { sanitizeErrorMessage } from "@/lib/errors";
 import { BackArrow, ForwardArrow } from "@/components/Icons";
 import ThemeLoader from "@/components/ThemeLoader";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const AMBER = "#a8752c";
 const GREEN = "#3f6604";
 const MUTED = "rgba(57,41,42,0.55)";

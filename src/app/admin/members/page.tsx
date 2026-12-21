@@ -5,7 +5,7 @@ import Link from "next/link";
 import { getAdminMembers, adjustMemberCredits } from "@/app/actions/adminCms";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = '#7b1f2c', AMBER = '#a8752c', GREEN = '#3f6604', GREY = 'rgba(57,41,42,0.55)';
+const WINE = 'var(--color-accent)', AMBER = '#a8752c', GREEN = '#3f6604', GREY = 'rgba(57,41,42,0.55)';
 
 const STATUS_COLORS: Record<string, string> = { 
   active: GREEN, 
@@ -161,13 +161,13 @@ export default function AdminMembersPage() {
         
         {/* Pre-membership mode banner */}
         <div style={{ background: "#fff7ea", borderLeft: "3px solid #c9a227", padding: "12px 18px", marginBottom: "22px", borderRadius: "4px", fontSize: "13.5px", lineHeight: 1.6, color: "#39292a" }}>
-          <strong style={{ fontWeight: 600 }}>Pre-membership mode</strong> · Until you activate membership in <Link href="/admin/settings" style={{ color: "#7b1f2c", textDecoration: "underline" }}>Settings</Link>. Membership (Monthly €6.99 · Annual €69) is built and kept ready, but stays off until you switch it on (no date yet). Every event is open to every mother at one price, in credits; community events are paid by card.
+          <strong style={{ fontWeight: 600 }}>Pre-membership mode</strong> · Until you activate membership in <Link href="/admin/settings" style={{ color: "var(--color-accent)", textDecoration: "underline" }}>Settings</Link>. Membership (Monthly €6.99 · Annual €69) is built and kept ready, but stays off until you switch it on (no date yet). Every event is open to every mother at one price, in credits; community events are paid by card.
         </div>
 
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "20px", flexWrap: "wrap", marginBottom: "22px" }}>
           <div style={{ flex: "1 1 400px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "9px" }}>
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "9px" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
               <span>·</span>
               <span>Members</span>
             </div>
@@ -367,11 +367,11 @@ export default function AdminMembersPage() {
                       )}
                       
                       <div style={{ display: "flex", gap: "7px", flexWrap: "wrap", alignItems: "center" }}>
-                        <Link href={`/admin/members/${m.id}`} style={{ fontSize: "12.5px", color: "#7b1f2c", textDecoration: "underline" }}>Record</Link>
+                        <Link href={`/admin/members/${m.id}`} style={{ fontSize: "12.5px", color: "var(--color-accent)", textDecoration: "underline" }}>Record</Link>
                         <span style={{ color: "rgba(57,41,42,0.3)" }}>·</span>
-                        <Link href={`/admin/members/${m.id}#ledger`} style={{ fontSize: "12.5px", color: "#7b1f2c", textDecoration: "underline" }}>Ledger</Link>
+                        <Link href={`/admin/members/${m.id}#ledger`} style={{ fontSize: "12.5px", color: "var(--color-accent)", textDecoration: "underline" }}>Ledger</Link>
                       </div>
-                      <button type="button" onClick={() => setAdjustingId(isAdjustingThis ? null : m.id)} style={{ border: "none", background: "transparent", color: "#7b1f2c", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>Adjust credits</button>
+                      <button type="button" onClick={() => setAdjustingId(isAdjustingThis ? null : m.id)} style={{ border: "none", background: "transparent", color: "var(--color-accent)", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>Adjust credits</button>
 
                       {isAdjustingThis && (
                         <div style={{ border: "1px solid rgba(123,31,44,0.35)", borderRadius: "5px", background: "#fdf6f2", padding: "12px", width: "100%", boxSizing: "border-box", marginTop: "8px" }}>
@@ -395,7 +395,7 @@ export default function AdminMembersPage() {
                             Written to her ledger and the audit log with your name. New credits carry a fresh six-month life.
                           </div>
                           <div style={{ display: "flex", gap: "7px" }}>
-                            <button type="button" onClick={() => handleAdjustCredits(m.id)} disabled={isAdjusting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "7px 12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isAdjusting ? '...' : 'Apply'}</button>
+                            <button type="button" onClick={() => handleAdjustCredits(m.id)} disabled={isAdjusting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "7px 12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isAdjusting ? '...' : 'Apply'}</button>
                             <button type="button" onClick={() => setAdjustingId(null)} style={{ border: "1px solid rgba(57,41,42,0.25)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "7px 12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>Cancel</button>
                           </div>
                         </div>

@@ -430,7 +430,7 @@ export default function EventDetailPage() {
             display: "inline-flex",
             alignItems: "center",
             gap: "8px",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             textDecoration: "none",
           }}
         >
@@ -489,7 +489,7 @@ export default function EventDetailPage() {
                 style={{
                   fontSize: "11px",
                   letterSpacing: "0.04em",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   border: "1px solid rgba(123, 31, 44, 0.35)",
                   borderRadius: "10px",
                   padding: "3px 10px",
@@ -580,8 +580,8 @@ export default function EventDetailPage() {
                             transition: "color 0.15s ease",
                           }}
                           onMouseEnter={(e) => {
-                            e.currentTarget.style.color = "#7b1f2c";
-                            e.currentTarget.style.textDecorationColor = "#7b1f2c";
+                            e.currentTarget.style.color = "var(--color-accent)";
+                            e.currentTarget.style.textDecorationColor = "var(--color-accent)";
                           }}
                           onMouseLeave={(e) => {
                             e.currentTarget.style.color = "#39292a";
@@ -642,7 +642,7 @@ export default function EventDetailPage() {
                     rel="noopener noreferrer"
                     title={lang === "fr" ? "Ouvrir dans Google Maps" : lang === "es" ? "Abrir en Google Maps" : "Open in Google Maps"}
                     style={{
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       fontWeight: 600,
                       textDecoration: "underline",
                       textUnderlineOffset: "3px",
@@ -687,7 +687,7 @@ export default function EventDetailPage() {
                         alignItems: "center",
                         gap: "5px",
                         fontSize: "13.5px",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         textDecoration: "underline",
                         textUnderlineOffset: "3px",
                         fontWeight: 600,
@@ -913,7 +913,7 @@ export default function EventDetailPage() {
                       style={{
                         width: "100%",
                         border: "1px solid #7b1f2c",
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#fdf8f2",
                         borderRadius: "4px",
                         padding: "13px 16px",
@@ -961,7 +961,7 @@ export default function EventDetailPage() {
                         boxSizing: "border-box",
                         textAlign: "center",
                         border: "1px solid #7b1f2c",
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#fdf8f2",
                         borderRadius: "4px",
                         padding: "13px 16px",
@@ -1017,7 +1017,7 @@ export default function EventDetailPage() {
                         width: "100%",
                         border: "1px solid #7b1f2c",
                         background: "transparent",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         borderRadius: "4px",
                         padding: "13px 16px",
                         fontFamily: "'Cormorant Garamond', serif",
@@ -1050,7 +1050,7 @@ export default function EventDetailPage() {
                       style={{
                         width: "100%",
                         border: "1px solid #7b1f2c",
-                        background: "#7b1f2c",
+                        background: "var(--color-accent)",
                         color: "#fdf8f2",
                         borderRadius: "4px",
                         padding: "13px 16px",
@@ -1099,7 +1099,7 @@ export default function EventDetailPage() {
                   style={{
                     width: "100%",
                     border: "1px solid #7b1f2c",
-                    background: "#7b1f2c",
+                    background: "var(--color-accent)",
                     color: "#fdf8f2",
                     borderRadius: "4px",
                     padding: "13px 16px",
@@ -1367,7 +1367,7 @@ export default function EventDetailPage() {
                   onClick={() => setBookingError(null)}
                   style={{
                     border: "1px solid #7b1f2c",
-                    backgroundColor: "#7b1f2c",
+                    backgroundColor: "var(--color-accent)",
                     color: "#fdfaf5",
                     padding: "10px 24px",
                     borderRadius: "4px",

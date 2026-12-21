@@ -79,7 +79,7 @@ export function TopUpClient({
   const handleProceedToCheckout = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!currentUser) {
-      setMessage({ text: lang === "fr" ? "Veuillez vous connecter avant d’acheter des crédits." : lang === "es" ? "Inicia sesión antes de comprar créditos." : "Please log in before buying credits.", color: "#7b1f2c" });
+      setMessage({ text: lang === "fr" ? "Veuillez vous connecter avant d’acheter des crédits." : lang === "es" ? "Inicia sesión antes de comprar créditos." : "Please log in before buying credits.", color: "var(--color-accent)" });
       return;
     }
 
@@ -126,7 +126,7 @@ export function TopUpClient({
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "12px",
           }}
         >
@@ -168,7 +168,7 @@ export function TopUpClient({
             }}
           >
             <div>
-              <div style={{ fontWeight: 600, color: "#7b1f2c", fontSize: "15px" }}>
+              <div style={{ fontWeight: 600, color: "var(--color-accent)", fontSize: "15px" }}>
                 {lang === "fr" ? "Place réservée pour votre événement" : lang === "es" ? "Plaza reservada para ti" : "Spot held for your booking"}
               </div>
               <div style={{ fontSize: "14px", color: "#39292a", marginTop: "2px" }}>
@@ -182,7 +182,7 @@ export function TopUpClient({
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontWeight: 700,
                 fontSize: "22px",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 backgroundColor: "#ffffff",
                 padding: "6px 14px",
                 borderRadius: "4px",
@@ -325,7 +325,7 @@ export function TopUpClient({
               style={{
                 width: "100%",
                 border: "1px solid #7b1f2c",
-                backgroundColor: "#7b1f2c",
+                backgroundColor: "var(--color-accent)",
                 color: "#fdf8f2",
                 borderRadius: "4px",
                 padding: "13px 16px",

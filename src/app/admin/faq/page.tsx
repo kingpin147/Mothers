@@ -6,7 +6,7 @@ import { getAdminFaqs, saveFaq, toggleFaqActive, deleteFaq, reseedCanonicalFaqs 
 import { FAQ_GROUPS } from "@/lib/faqData";
 import { BackArrow, ForwardArrow } from "@/components/Icons";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const AMBER = "#a8752c";
 const GREEN = "#3f6604";
 const GREY = "rgba(57,41,42,0.55)";
@@ -298,11 +298,11 @@ export default function AdminFaqPage() {
                 fontSize: "12px",
                 letterSpacing: "0.16em",
                 textTransform: "uppercase",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 marginBottom: "9px",
               }}
             >
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
                 <BackArrow /> Dashboard
               </Link>
               <span>·</span>
@@ -377,7 +377,7 @@ export default function AdminFaqPage() {
               style={{
                 border: "1px solid #7b1f2c",
                 background: composing ? "rgba(123,31,44,0.08)" : "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 borderRadius: "4px",
                 padding: "9px 15px",
                 fontFamily: "'Cormorant Garamond', serif",
@@ -958,7 +958,7 @@ export default function AdminFaqPage() {
                 style={{
                   border: "1px solid #7b1f2c",
                   background: "transparent",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   borderRadius: "4px",
                   padding: "10px 16px",
                   fontFamily: "'Cormorant Garamond', serif",
@@ -1296,7 +1296,7 @@ export default function AdminFaqPage() {
                                 style={{
                                   border: "none",
                                   background: "transparent",
-                                  color: "#7b1f2c",
+                                  color: "var(--color-accent)",
                                   fontFamily: "'Lora', Georgia, serif",
                                   fontSize: "12.5px",
                                   cursor: "pointer",
@@ -1670,8 +1670,8 @@ export default function AdminFaqPage() {
                                 onClick={() => handleSaveEdit(f)}
                                 disabled={savingEdit}
                                 style={{
-                                  border: `1px solid ${editActive ? GREEN : "#7b1f2c"}`,
-                                  background: editActive ? GREEN : "#7b1f2c",
+                                  border: `1px solid ${editActive ? GREEN : "var(--color-accent)"}`,
+                                  background: editActive ? GREEN : "var(--color-accent)",
                                   color: "#fff",
                                   borderRadius: "4px",
                                   padding: "9px 18px",

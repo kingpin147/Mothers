@@ -8,7 +8,7 @@ import {
 } from "@/app/actions/adminSettings";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const AMBER = "#a8752c";
 const GREEN = "#3f6604";
 

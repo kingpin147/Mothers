@@ -198,7 +198,7 @@ export default function JournalSlugPage() {
             href="/journal"
             style={{
               border: "1px solid #7b1f2c",
-              backgroundColor: "#7b1f2c",
+              backgroundColor: "var(--color-accent)",
               color: "#f8efe2",
               padding: "10px 20px",
               borderRadius: "4px",
@@ -285,7 +285,7 @@ export default function JournalSlugPage() {
               fontSize: "11px",
               letterSpacing: "0.08em",
               textTransform: "uppercase",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               border: "1px solid rgba(123, 31, 44, 0.35)",
               borderRadius: "12px",
               padding: "4px 11px",
@@ -376,7 +376,7 @@ export default function JournalSlugPage() {
               fontWeight: 500,
               fontSize: "26px",
               lineHeight: 1.35,
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               textWrap: "pretty",
             }}
           >
@@ -434,7 +434,7 @@ export default function JournalSlugPage() {
               fontSize: "12.5px",
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               marginBottom: "10px",
             }}
           >
@@ -472,7 +472,7 @@ export default function JournalSlugPage() {
               display: "inline-block",
               border: "1px solid #7b1f2c",
               backgroundColor: "transparent",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               padding: "12px 22px",
               borderRadius: "4px",
               fontFamily: "'Cormorant Garamond', serif",
@@ -530,7 +530,7 @@ export default function JournalSlugPage() {
                       fontSize: "11px",
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       fontFamily: "'Cormorant Garamond', serif",
                       fontWeight: 600,
                     }}

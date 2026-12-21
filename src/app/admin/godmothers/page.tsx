@@ -48,8 +48,8 @@ export default function AdminGodmothersPage() {
         
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "16px", marginBottom: "24px" }}>
           <div>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "6px" }}>
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Back to Dashboard</Link>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "6px" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Back to Dashboard</Link>
             </div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(28px, 3.8vw, 38px)", lineHeight: 1.1, margin: "0 0 6px" }}>
               Godmother Referrals & Rewards
@@ -63,21 +63,21 @@ export default function AdminGodmothersPage() {
             <button
               type="button"
               onClick={() => setFilter("all")}
-              style={{ border: filter === "all" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "all" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "all" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: filter === "all" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "all" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "all" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               All ({referrals.length})
             </button>
             <button
               type="button"
               onClick={() => setFilter("pending")}
-              style={{ border: filter === "pending" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "pending" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "pending" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: filter === "pending" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "pending" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "pending" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               Pending Payout ({pendingCount})
             </button>
             <button
               type="button"
               onClick={() => setFilter("paid")}
-              style={{ border: filter === "paid" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "paid" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "paid" ? "#7b1f2c" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
+              style={{ border: filter === "paid" ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.2)", background: filter === "paid" ? "rgba(123,31,44,0.08)" : "#fff", color: filter === "paid" ? "var(--color-accent)" : "#39292a", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}
             >
               Paid
             </button>
@@ -106,7 +106,7 @@ export default function AdminGodmothersPage() {
                   <div style={{ fontWeight: 600, fontFamily: "'Cormorant Garamond', serif", fontSize: "15px" }}>{r.referrerName}</div>
                   <div style={{ fontSize: "12px", color: "rgba(57,41,42,0.6)" }}>{r.referrerEmail}</div>
                 </div>
-                <div style={{ fontFamily: "monospace", color: "#7b1f2c", fontWeight: 600 }}>{r.code}</div>
+                <div style={{ fontFamily: "monospace", color: "var(--color-accent)", fontWeight: 600 }}>{r.code}</div>
                 <div>{r.referredPersonName || "Pending join"}</div>
                 <div>
                   <span style={{ display: "inline-block", border: `1px solid ${r.status === "paid" ? "#3f6604" : "#a8752c"}`, color: r.status === "paid" ? "#3f6604" : "#a8752c", borderRadius: "3px", padding: "3px 8px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11.5px", textTransform: "capitalize" }}>
@@ -124,7 +124,7 @@ export default function AdminGodmothersPage() {
                       type="button"
                       onClick={() => handlePayout(r.referralId)}
                       disabled={payingId === r.referralId}
-                      style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "6px 12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", cursor: "pointer" }}
+                      style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "6px 12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", cursor: "pointer" }}
                     >
                       {payingId === r.referralId ? "..." : "Grant 5 credits"}
                     </button>

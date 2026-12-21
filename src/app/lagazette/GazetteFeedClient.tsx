@@ -272,7 +272,7 @@ export function GazetteFeedClient({
             : lang === "es"
             ? "Has usado tus 3 publicaciones y respuestas gratuitas. Hazte socia para publicar de forma ilimitada."
             : "You have used your 3 free posts and replies. Become a member for unlimited posting.",
-          color: "#7b1f2c",
+          color: "var(--color-accent)",
         });
       } else if (eligibility.reason === "booking_required") {
         setNotice({
@@ -281,7 +281,7 @@ export function GazetteFeedClient({
             : lang === "es"
             ? "Cualquiera puede leer. Abre una cuenta gratuita para publicar."
             : "Anyone can read. Open a free account to post.",
-          color: "#7b1f2c",
+          color: "var(--color-accent)",
         });
       } else {
         setNotice({
@@ -644,7 +644,7 @@ export function GazetteFeedClient({
     ? "rgba(57, 41, 42, 0.72)"
     : isAnon
       ? "rgba(57, 41, 42, 0.72)"
-      : "#7b1f2c";
+      : "var(--color-accent)";
 
   const savedCount = posts.filter((p) => p.isSaved).length;
 
@@ -673,7 +673,7 @@ export function GazetteFeedClient({
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "10px",
           }}
         >
@@ -781,7 +781,6 @@ export function GazetteFeedClient({
                     lineHeight: 1.6,
                     color: "#39292a",
                     resize: "vertical",
-                    outline: "none",
                   }}
                 />
 
@@ -836,7 +835,7 @@ export function GazetteFeedClient({
                         type="checkbox"
                         checked={photoConsent}
                         onChange={(e) => setPhotoConsent(e.target.checked)}
-                        style={{ marginTop: "3px", width: "15px", height: "15px", accentColor: "#7b1f2c", flex: "none" }}
+                        style={{ marginTop: "3px", width: "15px", height: "15px", accentColor: "var(--color-accent)", flex: "none" }}
                       />
                       <span style={{ fontSize: "12.5px", lineHeight: 1.55, color: "rgba(57,41,42,0.78)" }}>
                         {lang === "fr"
@@ -897,7 +896,7 @@ export function GazetteFeedClient({
                           style={{
                             border: isSelected ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.25)",
                             backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "transparent",
-                            color: isSelected ? "#7b1f2c" : "#39292a",
+                            color: isSelected ? "var(--color-accent)" : "#39292a",
                             borderRadius: "14px",
                             padding: "5px 11px",
                             fontFamily: "'Lora', Georgia, serif",
@@ -918,7 +917,7 @@ export function GazetteFeedClient({
                         type="checkbox"
                         checked={isAnon}
                         onChange={(e) => setIsAnon(e.target.checked)}
-                        style={{ width: "15px", height: "15px", accentColor: "#7b1f2c" }}
+                        style={{ width: "15px", height: "15px", accentColor: "var(--color-accent)" }}
                       />
                       <span>{tStr("Post anonymously", lang)}</span>
                     </label>
@@ -930,7 +929,7 @@ export function GazetteFeedClient({
                       style={{
                         border: "1px solid #7b1f2c",
                         backgroundColor: "transparent",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         borderRadius: "4px",
                         padding: "8px 16px",
                         fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -1011,7 +1010,7 @@ export function GazetteFeedClient({
                       type="button"
                       onClick={() => handleSharePost(justCreatedPost)}
                       style={{
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#ffffff",
                         border: "none",
                         borderRadius: "20px",
@@ -1048,7 +1047,7 @@ export function GazetteFeedClient({
                   onClick={() => handleFilterClick(topic.id)}
                   style={{
                     border: active ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.2)",
-                    backgroundColor: active ? "#7b1f2c" : "#ffffff",
+                    backgroundColor: active ? "var(--color-accent)" : "#ffffff",
                     color: active ? "#fdf8f2" : "#39292a",
                     borderRadius: "16px",
                     padding: "7px 15px",
@@ -1074,7 +1073,7 @@ export function GazetteFeedClient({
                 }}
                 style={{
                   border: selectedFilter === "saved" ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.2)",
-                  backgroundColor: selectedFilter === "saved" ? "#7b1f2c" : "#ffffff",
+                  backgroundColor: selectedFilter === "saved" ? "var(--color-accent)" : "#ffffff",
                   color: selectedFilter === "saved" ? "#fdf8f2" : "#39292a",
                   borderRadius: "16px",
                   padding: "7px 15px",
@@ -1152,7 +1151,7 @@ export function GazetteFeedClient({
                 style={{
                   background: "none",
                   border: "none",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   cursor: "pointer",
                   fontWeight: 600,
                   fontSize: "13.5px",
@@ -1244,7 +1243,7 @@ export function GazetteFeedClient({
                           borderRadius: "4px",
                           padding: "6px 12px",
                           fontSize: "12.5px",
-                          color: "#7b1f2c",
+                          color: "var(--color-accent)",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "space-between",
@@ -1291,7 +1290,7 @@ export function GazetteFeedClient({
                             fontFamily: "'Cormorant Garamond', Georgia, serif",
                             fontWeight: 600,
                             fontSize: "16px",
-                            color: post.isAnonymous ? "rgba(57, 41, 42, 0.75)" : "#7b1f2c",
+                            color: post.isAnonymous ? "rgba(57, 41, 42, 0.75)" : "var(--color-accent)",
                           }}
                         >
                           {post.initial}
@@ -1333,7 +1332,7 @@ export function GazetteFeedClient({
                                   fontSize: "10px",
                                   letterSpacing: "0.05em",
                                   textTransform: "uppercase",
-                                  color: "#7b1f2c",
+                                  color: "var(--color-accent)",
                                   backgroundColor: "rgba(123, 31, 44, 0.08)",
                                   border: "1px solid rgba(123, 31, 44, 0.25)",
                                   borderRadius: "10px",
@@ -1371,7 +1370,7 @@ export function GazetteFeedClient({
                                   fontSize: "11px",
                                   letterSpacing: "0.06em",
                                   textTransform: "uppercase",
-                                  color: tId === "for_sale" ? "#7b1f2c" : "rgba(57, 41, 42, 0.75)",
+                                  color: tId === "for_sale" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.75)",
                                   backgroundColor: tId === "for_sale" ? "rgba(123, 31, 44, 0.07)" : "rgba(57, 41, 42, 0.05)",
                                   padding: "2px 6px",
                                   borderRadius: "4px",
@@ -1396,7 +1395,7 @@ export function GazetteFeedClient({
                             flex: "none",
                             border: "1px solid rgba(57, 41, 42, 0.16)",
                             backgroundColor: copiedPostId === post.id ? "rgba(123, 31, 44, 0.08)" : "#fdfbf8",
-                            color: copiedPostId === post.id ? "#7b1f2c" : "rgba(57, 41, 42, 0.75)",
+                            color: copiedPostId === post.id ? "var(--color-accent)" : "rgba(57, 41, 42, 0.75)",
                             borderRadius: "20px",
                             padding: "5px 10px",
                             cursor: "pointer",
@@ -1617,7 +1616,7 @@ export function GazetteFeedClient({
                           borderRadius: "6px",
                           padding: "8px 12px",
                           fontSize: "12.5px",
-                          color: "#7b1f2c",
+                          color: "var(--color-accent)",
                           display: "flex",
                           alignItems: "center",
                           gap: "8px",
@@ -1695,12 +1694,12 @@ export function GazetteFeedClient({
                           gap: "6px",
                           fontFamily: "'Lora', Georgia, serif",
                           fontSize: "13.5px",
-                          color: post.isHearted ? "#7b1f2c" : "rgba(57, 41, 42, 0.72)",
+                          color: post.isHearted ? "var(--color-accent)" : "rgba(57, 41, 42, 0.72)",
                         }}
                       >
                         <svg
                           viewBox="0 0 24 24"
-                          fill={post.isHearted ? "#7b1f2c" : "none"}
+                          fill={post.isHearted ? "var(--color-accent)" : "none"}
                           stroke="currentColor"
                           strokeWidth="1.7"
                           width="16"
@@ -1752,13 +1751,13 @@ export function GazetteFeedClient({
                           gap: "6px",
                           fontFamily: "'Lora', Georgia, serif",
                           fontSize: "13.5px",
-                          color: post.isSaved ? "#7b1f2c" : "rgba(57, 41, 42, 0.72)",
+                          color: post.isSaved ? "var(--color-accent)" : "rgba(57, 41, 42, 0.72)",
                           transition: "color 0.15s ease",
                         }}
                       >
                         <svg
                           viewBox="0 0 24 24"
-                          fill={post.isSaved ? "#7b1f2c" : "none"}
+                          fill={post.isSaved ? "var(--color-accent)" : "none"}
                           stroke="currentColor"
                           strokeWidth="1.7"
                           width="16"
@@ -1787,16 +1786,16 @@ export function GazetteFeedClient({
                           gap: "6px",
                           fontFamily: "'Lora', Georgia, serif",
                           fontSize: "13.5px",
-                          color: copiedPostId === post.id ? "#7b1f2c" : "rgba(57, 41, 42, 0.72)",
+                          color: copiedPostId === post.id ? "var(--color-accent)" : "rgba(57, 41, 42, 0.72)",
                           transition: "color 0.15s ease",
                         }}
                       >
                         {copiedPostId === post.id ? (
                           <>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="2.2" width="16" height="16">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="2.2" width="16" height="16">
                               <polyline points="20 6 9 17 4 12" />
                             </svg>
-                            <span style={{ color: "#7b1f2c", fontWeight: 600 }}>
+                            <span style={{ color: "var(--color-accent)", fontWeight: 600 }}>
                               {lang === "fr" ? "Lien copié !" : lang === "es" ? "¡Copiado!" : "Copied!"}
                             </span>
                           </>
@@ -1861,7 +1860,7 @@ export function GazetteFeedClient({
                           justifyContent: "space-between",
                           gap: "12px",
                           fontSize: "13.5px",
-                          color: "#7b1f2c",
+                          color: "var(--color-accent)",
                         }}
                       >
                         <span style={{ fontFamily: "'Lora', Georgia, serif" }}>
@@ -1888,7 +1887,7 @@ export function GazetteFeedClient({
                               fontFamily: "'Cormorant Garamond', Georgia, serif",
                               fontWeight: 600,
                               fontSize: "15px",
-                              color: "#7b1f2c",
+                              color: "var(--color-accent)",
                               textDecoration: "underline",
                               textUnderlineOffset: "2px",
                               whiteSpace: "nowrap",
@@ -1912,7 +1911,7 @@ export function GazetteFeedClient({
                             style={{
                               background: "none",
                               border: "none",
-                              color: "#7b1f2c",
+                              color: "var(--color-accent)",
                               fontSize: "18px",
                               cursor: "pointer",
                               padding: "0 4px",
@@ -2034,7 +2033,7 @@ export function GazetteFeedClient({
                                     alignItems: "center",
                                     gap: "4px",
                                     fontSize: "12px",
-                                    color: reply.isHearted ? "#7b1f2c" : "rgba(57, 41, 42, 0.6)",
+                                    color: reply.isHearted ? "var(--color-accent)" : "rgba(57, 41, 42, 0.6)",
                                     cursor: "pointer",
                                     fontFamily: "'Lora', Georgia, serif",
                                   }}
@@ -2042,8 +2041,8 @@ export function GazetteFeedClient({
                                 >
                                   <svg
                                     viewBox="0 0 24 24"
-                                    fill={reply.isHearted ? "#7b1f2c" : "none"}
-                                    stroke={reply.isHearted ? "#7b1f2c" : "currentColor"}
+                                    fill={reply.isHearted ? "var(--color-accent)" : "none"}
+                                    stroke={reply.isHearted ? "var(--color-accent)" : "currentColor"}
                                     strokeWidth="1.7"
                                     strokeLinecap="round"
                                     strokeLinejoin="round"
@@ -2084,7 +2083,6 @@ export function GazetteFeedClient({
                               fontFamily: "'Lora', Georgia, serif",
                               fontSize: "14px",
                               color: "#39292a",
-                              outline: "none",
                             }}
                           />
                           <button
@@ -2093,7 +2091,7 @@ export function GazetteFeedClient({
                             style={{
                               border: "1px solid #7b1f2c",
                               backgroundColor: "transparent",
-                              color: "#7b1f2c",
+                              color: "var(--color-accent)",
                               borderRadius: "4px",
                               padding: "8px 16px",
                               fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -2157,7 +2155,7 @@ export function GazetteFeedClient({
                     style={{
                       border: isActive ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.22)",
                       backgroundColor: isActive ? "rgba(123, 31, 44, 0.08)" : "#ffffff",
-                      color: isActive ? "#7b1f2c" : "#39292a",
+                      color: isActive ? "var(--color-accent)" : "#39292a",
                       borderRadius: "18px",
                       padding: "6px 14px",
                       fontFamily: "'Lora', Georgia, serif",
@@ -2169,8 +2167,8 @@ export function GazetteFeedClient({
                     }}
                     onMouseEnter={(e) => {
                       if (!isActive) {
-                        e.currentTarget.style.borderColor = "#7b1f2c";
-                        e.currentTarget.style.color = "#7b1f2c";
+                        e.currentTarget.style.borderColor = "var(--color-accent)";
+                        e.currentTarget.style.color = "var(--color-accent)";
                       }
                     }}
                     onMouseLeave={(e) => {
@@ -2211,7 +2209,7 @@ export function GazetteFeedClient({
               href={isUserSignedIn ? "/events" : "/account/login?redirect=/forum&mode=register"}
               style={{
                 border: "1px solid #7b1f2c",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 borderRadius: "4px",
                 padding: "9px 16px",
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
@@ -2283,7 +2281,7 @@ export function GazetteFeedClient({
                 fontFamily: "'Cormorant Garamond', Georgia, serif",
                 fontWeight: 600,
                 fontSize: "14.5px",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 textDecoration: "none",
               }}
             >
@@ -2384,7 +2382,7 @@ export function GazetteFeedClient({
               }}
             >
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "6px" }}>
-                <span style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "15px", color: "#7b1f2c" }}>
+                <span style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "15px", color: "var(--color-accent)" }}>
                   {shareModalPost.author}
                 </span>
                 <span style={{ fontSize: "11.5px", letterSpacing: "0.06em", textTransform: "uppercase", color: "rgba(57, 41, 42, 0.6)" }}>
@@ -2450,7 +2448,6 @@ export function GazetteFeedClient({
                   border: "1px solid rgba(57, 41, 42, 0.2)",
                   backgroundColor: "#fdfbf8",
                   color: "rgba(57, 41, 42, 0.8)",
-                  outline: "none",
                   fontFamily: "monospace",
                 }}
               />
@@ -2465,7 +2462,7 @@ export function GazetteFeedClient({
                 }}
                 style={{
                   border: "none",
-                  backgroundColor: copiedPostId === shareModalPost.id ? "#3b5e04" : "#7b1f2c",
+                  backgroundColor: copiedPostId === shareModalPost.id ? "#3b5e04" : "var(--color-accent)",
                   color: "#ffffff",
                   padding: "10px 16px",
                   borderRadius: "6px",
@@ -2701,7 +2698,7 @@ export function GazetteFeedClient({
                     style={{
                       border: isSelected ? "1.5px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.2)",
                       backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "#ffffff",
-                      color: isSelected ? "#7b1f2c" : "#39292a",
+                      color: isSelected ? "var(--color-accent)" : "#39292a",
                       fontWeight: isSelected ? 600 : 400,
                       borderRadius: "20px",
                       padding: "6px 12px",
@@ -2747,7 +2744,7 @@ export function GazetteFeedClient({
                 }}
                 style={{
                   border: "none",
-                  backgroundColor: topicsSelection.length > 0 ? "#7b1f2c" : "rgba(123, 31, 44, 0.4)",
+                  backgroundColor: topicsSelection.length > 0 ? "var(--color-accent)" : "rgba(123, 31, 44, 0.4)",
                   color: "#ffffff",
                   padding: "8px 18px",
                   borderRadius: "6px",

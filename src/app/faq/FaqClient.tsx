@@ -116,7 +116,7 @@ export default function FaqClient({ dynamicFaqs = [] }: FaqClientProps) {
             fontSize: "13px",
             letterSpacing: "0.14em",
             textTransform: "uppercase",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             marginBottom: "12px",
           }}
         >
@@ -192,7 +192,7 @@ export default function FaqClient({ dynamicFaqs = [] }: FaqClientProps) {
                       }}
                     >
                       <span>{questionText}</span>
-                      <span style={{ fontFamily: "'Lora', Georgia, serif", fontSize: "18px", color: "#7b1f2c", flex: "none" }}>
+                      <span style={{ fontFamily: "'Lora', Georgia, serif", fontSize: "18px", color: "var(--color-accent)", flex: "none" }}>
                         {isOpen ? "−" : "+"}
                       </span>
                     </button>
@@ -259,7 +259,7 @@ export default function FaqClient({ dynamicFaqs = [] }: FaqClientProps) {
               href="/events"
               style={{
                 border: "1px solid #7b1f2c",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 backgroundColor: "transparent",
                 padding: "12px 22px",
                 borderRadius: "4px",
@@ -300,11 +300,11 @@ export default function FaqClient({ dynamicFaqs = [] }: FaqClientProps) {
             : lang === "es"
             ? "¿Buscas los detalles legales? "
             : "Looking for the legal details? "}
-          <Link href="/terms" style={{ color: "#7b1f2c", textDecoration: "none" }}>
+          <Link href="/terms" style={{ color: "var(--color-accent)", textDecoration: "none" }}>
             {lang === "fr" ? "Conditions Générales" : lang === "es" ? "Términos y Condiciones" : "Terms & Conditions"}
           </Link>{" "}
           {lang === "fr" ? "et " : lang === "es" ? "y " : "and "}
-          <Link href="/privacy" style={{ color: "#7b1f2c", textDecoration: "none" }}>
+          <Link href="/privacy" style={{ color: "var(--color-accent)", textDecoration: "none" }}>
             {lang === "fr" ? "Politique de Confidentialité" : lang === "es" ? "Política de Privacidad" : "Privacy Policy"}
           </Link>
           .

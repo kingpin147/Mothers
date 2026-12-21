@@ -66,7 +66,7 @@ export default function NotFound() {
           href="/events"
           style={{
             border: "1px solid #7b1f2c",
-            backgroundColor: "#7b1f2c",
+            backgroundColor: "var(--color-accent)",
             color: "#fdf8f2",
             padding: "12px 24px",
             borderRadius: "4px",
@@ -84,7 +84,7 @@ export default function NotFound() {
           style={{
             border: "1px solid #7b1f2c",
             backgroundColor: "transparent",
-            color: "#7b1f2c",
+            color: "var(--color-accent)",
             padding: "12px 24px",
             borderRadius: "4px",
             fontFamily: "'Cormorant Garamond', Georgia, serif",

@@ -231,7 +231,7 @@ export default function PartnerApplyPage() {
               fontSize: "12.5px",
               letterSpacing: "0.16em",
               textTransform: "uppercase",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               marginBottom: "10px",
             }}
           >
@@ -271,7 +271,7 @@ export default function PartnerApplyPage() {
                   borderBottom: "1px solid rgba(57, 41, 42, 0.14)",
                 }}
               >
-                <span style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "24px", lineHeight: 1, color: "#7b1f2c" }}>
+                <span style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "24px", lineHeight: 1, color: "var(--color-accent)" }}>
                   {s.n}
                 </span>
                 <div style={{ fontSize: "14px", lineHeight: 1.55 }}>
@@ -311,7 +311,7 @@ export default function PartnerApplyPage() {
                 style={{
                   display: "inline-block",
                   border: "1px solid #7b1f2c",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   padding: "8px 18px",
                   borderRadius: "4px",
                   fontFamily: "'Cormorant Garamond', serif",
@@ -335,7 +335,7 @@ export default function PartnerApplyPage() {
                     fontFamily: "'Cormorant Garamond', serif",
                     fontWeight: 600,
                     fontSize: "15px",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     textDecoration: "none",
                   }}
                 >
@@ -664,7 +664,7 @@ export default function PartnerApplyPage() {
                       type="checkbox"
                       checked={insured}
                       onChange={(e) => setInsured(e.target.checked)}
-                      style={{ width: "16px", height: "16px", accentColor: "#7b1f2c", marginTop: "2px" }}
+                      style={{ width: "16px", height: "16px", accentColor: "var(--color-accent)", marginTop: "2px" }}
                     />
                     <span>I have liability insurance for the activities I will run (if you have it).</span>
                   </label>
@@ -677,10 +677,10 @@ export default function PartnerApplyPage() {
                   type="checkbox"
                   checked={agree}
                   onChange={(e) => setAgree(e.target.checked)}
-                  style={{ width: "16px", height: "16px", accentColor: "#7b1f2c", marginTop: "2px" }}
+                  style={{ width: "16px", height: "16px", accentColor: "var(--color-accent)", marginTop: "2px" }}
                 />
                 <span>
-                  I agree to the <Link href="/terms" style={{ color: "#7b1f2c" }}>Terms</Link> and <Link href="/privacy" style={{ color: "#7b1f2c" }}>Privacy Policy</Link>.{" "}
+                  I agree to the <Link href="/terms" style={{ color: "var(--color-accent)" }}>Terms</Link> and <Link href="/privacy" style={{ color: "var(--color-accent)" }}>Privacy Policy</Link>.{" "}
                   {kind === "service" ? (
                     "You are listed on Recommended professionals as a Partner, with your offer and a code. You pay either €19 a month, or 12% of the first visit of each mother who comes through The Mothers, declared monthly. Doctors and psychologists can only be listed free."
                   ) : kind === "workshop" ? (
@@ -703,7 +703,7 @@ export default function PartnerApplyPage() {
                 disabled={isSubmitting}
                 style={{
                   border: "1px solid #7b1f2c",
-                  background: "#7b1f2c",
+                  background: "var(--color-accent)",
                   color: "#ffffff",
                   borderRadius: "4px",
                   padding: "12px",

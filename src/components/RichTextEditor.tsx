@@ -179,12 +179,11 @@ export default function RichTextEditor({
     borderRadius: "4px",
     border: active ? "1px solid #7b1f2c" : "1px solid transparent",
     backgroundColor: active ? "rgba(123, 31, 44, 0.12)" : "transparent",
-    color: active ? "#7b1f2c" : "#39292a",
+    color: active ? "var(--color-accent)" : "#39292a",
     cursor: "pointer",
     fontSize: "13px",
     transition: "background 0.15s, border-color 0.15s",
     padding: 0,
-    outline: "none",
   });
 
   return (
@@ -229,7 +228,6 @@ export default function RichTextEditor({
             backgroundColor: "#fff",
             cursor: "pointer",
             marginRight: "4px",
-            outline: "none",
           }}
         >
           <option value="p">Normal text</option>
@@ -407,7 +405,6 @@ export default function RichTextEditor({
             minHeight,
             boxSizing: "border-box",
             border: "none",
-            outline: "none",
             padding: "14px 16px",
             fontFamily: "monospace",
             fontSize: "13px",
@@ -440,7 +437,6 @@ export default function RichTextEditor({
             fontSize: "14.5px",
             lineHeight: 1.7,
             color: "#39292a",
-            outline: "none",
             cursor: "text",
           }}
         />

@@ -215,7 +215,7 @@ export default function TermsPage() {
     <div style={{ background: "#fdf8f2", color: "#39292a", fontFamily: "'Lora', Georgia, serif", minHeight: "100vh" }}>
       {/* Intro Section */}
       <section style={{ maxWidth: "860px", margin: "0 auto", padding: "clamp(36px, 5vw, 62px) clamp(20px, 5vw, 64px) clamp(16px, 2vw, 24px)" }}>
-        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "12px" }}>
+        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "12px" }}>
           Legal
         </div>
         <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(30px, 4.2vw, 48px)", lineHeight: 1.1, margin: "0 0 10px" }}>
@@ -256,7 +256,7 @@ export default function TermsPage() {
 
         <p style={{ fontSize: "13.5px", color: "rgba(57, 41, 42, 0.58)", borderTop: "1px solid rgba(57, 41, 42, 0.14)", paddingTop: "20px", margin: 0 }}>
           {lang === "fr" ? "Des questions ? Écrivez à " : lang === "es" ? "¿Preguntas? Escríbenos a " : "Questions? Write to "}
-          <a href="mailto:hello@themothers.cc" style={{ color: "#7b1f2c", textDecoration: "none" }}>
+          <a href="mailto:hello@themothers.cc" style={{ color: "var(--color-accent)", textDecoration: "none" }}>
             hello@themothers.cc
           </a>.
         </p>

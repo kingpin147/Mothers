@@ -86,7 +86,7 @@ export default function AdminCommunitiesPage() {
         {/* Header */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "24px" }}>
           <div>
-            <div style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em", color: "#7b1f2c", fontWeight: 600 }}>
+            <div style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em", color: "var(--color-accent)", fontWeight: 600 }}>
               Admin Desk
             </div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "28px", color: "#39292a", margin: "4px 0 0 0" }}>
@@ -117,7 +117,7 @@ export default function AdminCommunitiesPage() {
               fontSize: "14px",
               fontWeight: 600,
               cursor: "pointer",
-              color: activeTab === "requests" ? "#7b1f2c" : "rgba(57, 41, 42, 0.6)",
+              color: activeTab === "requests" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.6)",
               borderBottom: activeTab === "requests" ? "2px solid #7b1f2c" : "none",
             }}
           >
@@ -133,7 +133,7 @@ export default function AdminCommunitiesPage() {
               fontSize: "14px",
               fontWeight: 600,
               cursor: "pointer",
-              color: activeTab === "active" ? "#7b1f2c" : "rgba(57, 41, 42, 0.6)",
+              color: activeTab === "active" ? "var(--color-accent)" : "rgba(57, 41, 42, 0.6)",
               borderBottom: activeTab === "active" ? "2px solid #7b1f2c" : "none",
             }}
           >
@@ -179,7 +179,7 @@ export default function AdminCommunitiesPage() {
                               padding: "2px 8px",
                               borderRadius: "10px",
                               backgroundColor: c.type === "workshop" ? "rgba(180, 83, 9, 0.1)" : "rgba(123, 31, 44, 0.1)",
-                              color: c.type === "workshop" ? "#b45309" : "#7b1f2c",
+                              color: c.type === "workshop" ? "#b45309" : "var(--color-accent)",
                               fontWeight: 600,
                             }}
                           >
@@ -273,7 +273,7 @@ export default function AdminCommunitiesPage() {
                           onClick={() => handleApprove(c)}
                           style={{
                             border: "none",
-                            backgroundColor: "#7b1f2c",
+                            backgroundColor: "var(--color-accent)",
                             color: "#ffffff",
                             padding: "8px 18px",
                             borderRadius: "6px",
@@ -324,7 +324,7 @@ export default function AdminCommunitiesPage() {
                             padding: "2px 8px",
                             borderRadius: "10px",
                             backgroundColor: c.type === "workshop" ? "rgba(180, 83, 9, 0.1)" : "rgba(123, 31, 44, 0.1)",
-                            color: c.type === "workshop" ? "#b45309" : "#7b1f2c",
+                            color: c.type === "workshop" ? "#b45309" : "var(--color-accent)",
                             fontWeight: 600,
                           }}
                         >
@@ -346,7 +346,7 @@ export default function AdminCommunitiesPage() {
                         </div>
                       </div>
 
-                      <label style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "12px", cursor: "pointer", color: c.isStudioPlan ? "#7b1f2c" : "rgba(57, 41, 42, 0.7)", fontWeight: c.isStudioPlan ? 600 : 400 }}>
+                      <label style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "12px", cursor: "pointer", color: c.isStudioPlan ? "var(--color-accent)" : "rgba(57, 41, 42, 0.7)", fontWeight: c.isStudioPlan ? 600 : 400 }}>
                         <input
                           type="checkbox"
                           checked={Boolean(c.isStudioPlan)}

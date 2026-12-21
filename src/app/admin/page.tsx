@@ -211,7 +211,7 @@ export default function AdminDashboardPage() {
         {/* TITLE ROW */}
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "20px", flexWrap: "wrap", marginBottom: "28px" }}>
           <div style={{ flex: "1 1 420px" }}>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "9px" }}>The Mothers · Admin</div>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "9px" }}>The Mothers · Admin</div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(32px,4.4vw,44px)", lineHeight: 1.1, margin: "0 0 9px" }}>
               {lang === "fr" ? "Ce qui vous attend aujourd'hui" : lang === "es" ? "Lo que te espera hoy" : "What needs you today"}
             </h1>
@@ -223,7 +223,7 @@ export default function AdminDashboardPage() {
             </p>
           </div>
           <div style={{ display: "flex", gap: "9px", alignItems: "center" }}>
-            <span style={{ border: "1px solid rgba(123,31,44,0.5)", color: "#7b1f2c", borderRadius: "4px", padding: "7px 13px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11.5px", letterSpacing: "0.1em", textTransform: "uppercase", whiteSpace: "nowrap" }}>{roleLabel}</span>
+            <span style={{ border: "1px solid rgba(123,31,44,0.5)", color: "var(--color-accent)", borderRadius: "4px", padding: "7px 13px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11.5px", letterSpacing: "0.1em", textTransform: "uppercase", whiteSpace: "nowrap" }}>{roleLabel}</span>
             <button onClick={async () => { setIsLoggingOut(true); await signOut({ redirect: false }); window.location.href = "/"; }} style={{ border: "1px solid rgba(57,41,42,0.3)", color: "#39292a", background: "transparent", borderRadius: "4px", padding: "7px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", whiteSpace: "nowrap", cursor: "pointer" }}>Sign out</button>
           </div>
         </div>
@@ -245,11 +245,11 @@ export default function AdminDashboardPage() {
           <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "14px", flexWrap: "wrap", marginBottom: "5px" }}>
             <div style={{ display: "flex", alignItems: "baseline", gap: "11px" }}>
               <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", color: "rgba(57,41,42,0.4)", fontVariantNumeric: "tabular-nums" }}>01</span>
-              <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "23px", lineHeight: 1.2, margin: 0, color: "#7b1f2c" }}>
+              <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "23px", lineHeight: 1.2, margin: 0, color: "var(--color-accent)" }}>
                 {lang === "fr" ? `Décisions attendues — ${decisions.length} événements à J-7` : lang === "es" ? `Decisiones pendientes — ${decisions.length} eventos a D-7` : `Decisions due — ${decisions.length} events at T-7`}
               </h2>
             </div>
-            <Link href="/admin/events" style={{ fontSize: "13.5px", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
+            <Link href="/admin/events" style={{ fontSize: "13.5px", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>
               {lang === "fr" ? "Gérer tous les événements" : lang === "es" ? "Gestionar todos los eventos" : "Manage all events"} <ForwardArrow />
             </Link>
           </div>
@@ -303,7 +303,7 @@ export default function AdminDashboardPage() {
                   <button
                     type="button"
                     onClick={() => { setActiveDraftWarning(w); setCopiedDraft(false); }}
-                    style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "8px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer", whiteSpace: "nowrap", display: "inline-flex", alignItems: "center" }}
+                    style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "8px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer", whiteSpace: "nowrap", display: "inline-flex", alignItems: "center" }}
                   >
                     {lang === "fr" ? "Brouillon du message" : lang === "es" ? "Borrador del mensaje" : "Draft the message"} <ForwardArrow />
                   </button>
@@ -319,7 +319,7 @@ export default function AdminDashboardPage() {
             <div style={{ background: "#fffdfa", border: "1px solid rgba(57,41,42,0.2)", borderRadius: "8px", maxWidth: "560px", width: "100%", padding: "28px", boxShadow: "0 20px 40px rgba(0,0,0,0.15)" }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "16px" }}>
                 <div>
-                  <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "4px" }}>
+                  <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "4px" }}>
                     Stage thread broadcast · {activeDraftWarning.group}
                   </div>
                   <h3 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "22px", margin: 0, color: "#39292a" }}>
@@ -360,7 +360,7 @@ export default function AdminDashboardPage() {
                     setCopiedDraft(true);
                     setTimeout(() => setCopiedDraft(false), 3000);
                   }}
-                  style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "9px 18px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}
+                  style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "9px 18px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}
                 >
                   {copiedDraft ? "✓ Copied to clipboard" : "Copy message for WhatsApp"}
                 </button>
@@ -378,7 +378,7 @@ export default function AdminDashboardPage() {
                 <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", color: "rgba(57,41,42,0.4)", fontVariantNumeric: "tabular-nums" }}>03</span>
                 <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "21px", lineHeight: 1.2, margin: 0 }}>Pre-launch desk</h2>
               </div>
-              <Link href="/admin/pre-launch" style={{ fontSize: "13.5px", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open the desk <ForwardArrow /></Link>
+              <Link href="/admin/pre-launch" style={{ fontSize: "13.5px", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Open the desk <ForwardArrow /></Link>
             </div>
             <p style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.72)", margin: "0 0 15px", textWrap: "pretty" }}>Host requests, attendance records, The Forum moderation, and pre-launch accounts waiting for review.</p>
             <div style={{ display: "flex", flexDirection: "column" }}>
@@ -392,7 +392,7 @@ export default function AdminDashboardPage() {
                 <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", color: "rgba(57,41,42,0.4)", fontVariantNumeric: "tabular-nums" }}>04</span>
                 <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "21px", lineHeight: 1.2, margin: 0 }}>Money needing attention</h2>
               </div>
-              <Link href="/admin/members" style={{ fontSize: "13.5px", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Member records <ForwardArrow /></Link>
+              <Link href="/admin/members" style={{ fontSize: "13.5px", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Member records <ForwardArrow /></Link>
             </div>
             <p style={{ fontSize: "13.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.72)", margin: "0 0 15px", textWrap: "pretty" }}>Failed renewals, cards about to expire, payment holds running out, partner agreements ending within thirty days.</p>
             <div style={{ display: "flex", flexDirection: "column" }}>
@@ -404,7 +404,7 @@ export default function AdminDashboardPage() {
                   </div>
                   <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
                     <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", fontVariantNumeric: "tabular-nums", color: m.color, whiteSpace: "nowrap" }}>{m.amount}</span>
-                    <Link href="/admin/members" style={{ fontSize: "13px", whiteSpace: "nowrap", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>{m.action} <ForwardArrow /></Link>
+                    <Link href="/admin/members" style={{ fontSize: "13px", whiteSpace: "nowrap", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>{m.action} <ForwardArrow /></Link>
                   </div>
                 </div>
               ))}
@@ -420,21 +420,21 @@ export default function AdminDashboardPage() {
               <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", color: "rgba(57,41,42,0.4)", fontVariantNumeric: "tabular-nums" }}>05</span>
               <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "23px", lineHeight: 1.2, margin: 0 }}>This week</h2>
             </div>
-            <Link href="/admin/events" style={{ fontSize: "13.5px", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Events calendar <ForwardArrow /></Link>
+            <Link href="/admin/events" style={{ fontSize: "13.5px", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Events calendar <ForwardArrow /></Link>
           </div>
           <p style={{ fontSize: "14px", lineHeight: 1.6, color: "rgba(57,41,42,0.72)", margin: "0 0 16px", maxWidth: "72ch", textWrap: "pretty" }}>The next seven days, with final headcounts, the meeting point, and a list you can print or send to the host.</p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,250px),1fr))", gap: "14px" }}>
             {week.length === 0 && <div style={{ fontSize: "13px", color: "rgba(57,41,42,0.6)" }}>Nothing waiting.</div>}
             {week.map((e: any, idx: number) => (
               <div key={idx} style={{ border: "1px solid rgba(57,41,42,0.14)", borderRadius: "6px", padding: "16px 18px", background: "#fff", display: "flex", flexDirection: "column", gap: "8px" }}>
-                <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "10.5px", letterSpacing: "0.12em", textTransform: "uppercase", color: "#7b1f2c" }}>{e.when}</div>
+                <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "10.5px", letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--color-accent)" }}>{e.when}</div>
                 <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "16.5px", lineHeight: 1.25 }}>{e.title}</div>
                 <div style={{ fontSize: "12.5px", lineHeight: 1.6, color: "rgba(57,41,42,0.7)" }}>{e.place}</div>
                 <div style={{ display: "flex", alignItems: "baseline", gap: "8px" }}>
                   <span style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "18px", fontVariantNumeric: "tabular-nums" }}>{e.headcount}</span>
                   <span style={{ fontSize: "12px", color: "rgba(57,41,42,0.62)" }}>{e.headcountLabel}</span>
                 </div>
-                <Link href={`/admin/events/${e.id}/roster`} style={{ fontSize: "13px", marginTop: "auto", color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Attendee list <ForwardArrow /></Link>
+                <Link href={`/admin/events/${e.id}/roster`} style={{ fontSize: "13px", marginTop: "auto", color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}>Attendee list <ForwardArrow /></Link>
               </div>
             ))}
           </div>
@@ -449,7 +449,7 @@ export default function AdminDashboardPage() {
               <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(57,41,42,0.5)" }}>{q.kicker}</div>
               <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "19px", lineHeight: 1.25, color: "#39292a" }}>{q.title}</div>
               <p style={{ fontSize: "13.5px", lineHeight: 1.55, color: "rgba(57,41,42,0.72)", margin: "0 0 8px", textWrap: "pretty" }}>{q.body}</p>
-              <Link href={q.href} style={{ marginTop: "auto", border: "1px solid rgba(123,31,44,0.4)", color: "#7b1f2c", background: "transparent", borderRadius: "4px", padding: "10px 16px", textAlign: "center", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", textDecoration: "none", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+              <Link href={q.href} style={{ marginTop: "auto", border: "1px solid rgba(123,31,44,0.4)", color: "var(--color-accent)", background: "transparent", borderRadius: "4px", padding: "10px 16px", textAlign: "center", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", textDecoration: "none", display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
                 {q.cta}
               </Link>
             </div>

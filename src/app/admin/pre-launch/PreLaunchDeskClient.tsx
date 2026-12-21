@@ -304,7 +304,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
             position: "fixed",
             bottom: "24px",
             right: "24px",
-            backgroundColor: "#7b1f2c",
+            backgroundColor: "var(--color-accent)",
             color: "#ffffff",
             padding: "14px 22px",
             borderRadius: "6px",
@@ -323,8 +323,8 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
       <div style={{ maxWidth: "1180px", margin: "0 auto", padding: "clamp(26px, 4vw, 40px) clamp(18px, 4vw, 34px) 64px" }}>
         
         {/* Breadcrumb */}
-        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "9px" }}>
-          <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none" }}>
+        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "9px" }}>
+          <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none" }}>
             The Mothers · Admin
           </Link>{" "}
           › Pre-launch desk
@@ -335,7 +335,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
         </h1>
         <p style={{ fontSize: "15px", lineHeight: 1.6, color: "rgba(57, 41, 42, 0.72)", margin: "0 0 22px", maxWidth: "64ch" }}>
           The part of Admin that runs until you switch membership on. Membership tools stay on the{" "}
-          <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none" }}>
+          <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none" }}>
             Dashboard
           </Link>
           , ready for launch.
@@ -361,7 +361,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                 <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "30px", lineHeight: 1, fontVariantNumeric: "tabular-nums", color: s.color }}>
                   {s.value}
                 </div>
-                <div style={{ fontSize: "12.5px", color: isTabActive ? "#7b1f2c" : "rgba(57, 41, 42, 0.72)", marginTop: "6px", fontWeight: isTabActive ? 600 : 400 }}>
+                <div style={{ fontSize: "12.5px", color: isTabActive ? "var(--color-accent)" : "rgba(57, 41, 42, 0.72)", marginTop: "6px", fontWeight: isTabActive ? 600 : 400 }}>
                   {s.label}
                 </div>
               </div>
@@ -387,7 +387,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                 style={{
                   border: isActive ? "1px solid #7b1f2c" : "1px solid rgba(57, 41, 42, 0.25)",
                   background: isActive ? "rgba(123, 31, 44, 0.08)" : "transparent",
-                  color: isActive ? "#7b1f2c" : "#39292a",
+                  color: isActive ? "var(--color-accent)" : "#39292a",
                   borderRadius: "16px",
                   padding: "8px 16px",
                   fontFamily: "'Lora', Georgia, serif",
@@ -424,7 +424,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                       border: "none",
                       borderBottom: isSubActive ? "2px solid #7b1f2c" : "2px solid transparent",
                       background: "transparent",
-                      color: isSubActive ? "#7b1f2c" : "rgba(57, 41, 42, 0.72)",
+                      color: isSubActive ? "var(--color-accent)" : "rgba(57, 41, 42, 0.72)",
                       padding: "6px 4px",
                       marginRight: "10px",
                       fontFamily: "'Lora', Georgia, serif",
@@ -564,7 +564,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                           style={{
                             border: "1px solid #7b1f2c",
                             background: "transparent",
-                            color: "#7b1f2c",
+                            color: "var(--color-accent)",
                             borderRadius: "4px",
                             padding: "8px 14px",
                             fontFamily: "'Cormorant Garamond', serif",
@@ -684,7 +684,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                     style={{
                       border: "1px solid #7b1f2c",
                       background: "transparent",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       borderRadius: "4px",
                       padding: "9px 16px",
                       fontFamily: "'Cormorant Garamond', serif",
@@ -781,7 +781,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                             style={{
                               border: "1px solid #7b1f2c",
                               background: "transparent",
-                              color: "#7b1f2c",
+                              color: "var(--color-accent)",
                               borderRadius: "4px",
                               padding: "8px 14px",
                               fontFamily: "'Cormorant Garamond', serif",
@@ -1001,7 +1001,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                             style={{
                               border: "1px solid rgba(57, 41, 42, 0.28)",
                               background: adjustingPersonId === a.id ? "rgba(123, 31, 44, 0.08)" : "transparent",
-                              color: adjustingPersonId === a.id ? "#7b1f2c" : "#39292a",
+                              color: adjustingPersonId === a.id ? "var(--color-accent)" : "#39292a",
                               borderRadius: "4px",
                               padding: "4px 10px",
                               fontFamily: "'Lora', Georgia, serif",
@@ -1093,7 +1093,7 @@ export function PreLaunchDeskClient({ initialData, defaultTab }: PreLaunchDeskPr
                               onClick={() => handleApplyAdjustment(a.id)}
                               style={{
                                 border: "1px solid #7b1f2c",
-                                background: "#7b1f2c",
+                                background: "var(--color-accent)",
                                 color: "#ffffff",
                                 borderRadius: "4px",
                                 padding: "7px 18px",

@@ -14,7 +14,7 @@ import {
 } from "@/app/actions/adminCms";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = "#7b1f2c";
+const WINE = "var(--color-accent)";
 const AMBER = "#a8752c";
 const GREEN = "#3f6604";
 const GREY = "rgba(57,41,42,0.55)";
@@ -258,14 +258,14 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
         
         {/* Top Breadcrumb & Header */}
         <div style={{ marginBottom: "16px" }}>
-          <Link href="/admin/members" style={{ fontSize: "13px", color: "#7b1f2c", textDecoration: "none" }}>
+          <Link href="/admin/members" style={{ fontSize: "13px", color: "var(--color-accent)", textDecoration: "none" }}>
             ← All members &amp; accounts
           </Link>
         </div>
 
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "16px 24px", flexWrap: "wrap", marginBottom: "22px" }}>
           <div style={{ flex: "1 1 380px" }}>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "8px" }}>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "8px" }}>
               {isPaidMember ? "Member Record" : "Pre-launch account · no membership yet"}
             </div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(30px, 4vw, 40px)", lineHeight: 1.1, margin: "0 0 6px" }}>
@@ -285,7 +285,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                 {member.isSuspended ? "Suspended" : "Account"}
               </span>
             )}
-            <button type="button" onClick={() => setWriteOpen(!writeOpen)} style={{ border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", whiteSpace: "nowrap", cursor: "pointer" }}>
+            <button type="button" onClick={() => setWriteOpen(!writeOpen)} style={{ border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", whiteSpace: "nowrap", cursor: "pointer" }}>
               Write to her
             </button>
             <Link href={`/account/statement?m=${member.id}`} style={{ border: "1px solid rgba(57,41,42,0.3)", color: "#39292a", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", whiteSpace: "nowrap", textDecoration: "none" }}>
@@ -310,12 +310,12 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
         {/* At-Risk Warning Box */}
         {!!member.atRiskSince && !member.isSuspended && (
           <div style={{ border: "1px solid rgba(123,31,44,0.45)", borderRadius: "8px", background: "#fdf6f2", padding: "clamp(18px,2.4vw,22px)", marginBottom: "18px" }}>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "7px" }}>{member.firstName.toUpperCase()} NEEDS A WORD</div>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "7px" }}>{member.firstName.toUpperCase()} NEEDS A WORD</div>
             <p style={{ fontSize: "14px", lineHeight: 1.6, color: "rgba(57,41,42,0.8)", margin: "0 0 14px", maxWidth: "74ch", textWrap: "pretty" }}>
               She has been flagged as at risk. A note from you, not a dunning email.
             </p>
             <div style={{ display: "flex", gap: "9px", flexWrap: "wrap" }}>
-              <button type="button" onClick={() => setWriteOpen(!writeOpen)} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>Write to her</button>
+              <button type="button" onClick={() => setWriteOpen(!writeOpen)} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>Write to her</button>
               {isPaidMember && (
                 <>
                   <button type="button" style={{ border: "1px solid rgba(57,41,42,0.3)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>Ask for a new card</button>
@@ -336,7 +336,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
               style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "10px 12px", fontFamily: "'Lora', Georgia, serif", fontSize: "13.5px", lineHeight: 1.65, background: "#fff", resize: "vertical", marginBottom: "10px" }}
             />
             <div style={{ display: "flex", gap: "9px", flexWrap: "wrap", alignItems: "center" }}>
-              <button type="button" onClick={handleContact} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>{isSubmitting ? 'Sending...' : 'Send it'}</button>
+              <button type="button" onClick={handleContact} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>{isSubmitting ? 'Sending...' : 'Send it'}</button>
               <button type="button" onClick={() => setWriteOpen(false)} style={{ border: "1px solid rgba(57,41,42,0.28)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>Not now</button>
               <span style={{ fontSize: "12px", color: "rgba(57,41,42,0.62)" }}>Sent from hello@themothers.cc and recorded below.</span>
             </div>
@@ -437,7 +437,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                     Appears in her statement as an adjustment by the team. New credits carry a fresh six-month life.
                   </div>
                   <div style={{ display: "flex", gap: "8px" }}>
-                    <button type="button" onClick={handleAdjust} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isSubmitting ? '...' : 'Apply'}</button>
+                    <button type="button" onClick={handleAdjust} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isSubmitting ? '...' : 'Apply'}</button>
                     <button type="button" onClick={() => setAdjustOpen(false)} style={{ border: "1px solid rgba(57,41,42,0.25)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>Cancel</button>
                   </div>
                 </div>
@@ -526,7 +526,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                     <button 
                       type="button" 
                       onClick={() => setShowDeleteConfirm(true)}
-                      style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}
+                      style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}
                     >
                       Delete account (GDPR)
                     </button>
@@ -539,7 +539,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                         <button type="button" onClick={() => setShowDeleteConfirm(false)} style={{ border: "1px solid rgba(57,41,42,0.28)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
                           Keep account
                         </button>
-                        <button type="button" onClick={handleDeleteAccount} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#ffffff", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
+                        <button type="button" onClick={handleDeleteAccount} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#ffffff", borderRadius: "4px", padding: "9px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "14px", cursor: "pointer" }}>
                           Delete permanently
                         </button>
                       </div>
@@ -631,7 +631,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                     style={{ width: "100%", boxSizing: "border-box", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "4px", padding: "10px 12px", fontFamily: "'Lora', Georgia, serif", fontSize: "13.5px", background: "#fff", marginBottom: "11px" }} 
                   />
                   <div style={{ display: "flex", gap: "9px", flexWrap: "wrap" }}>
-                    <button type="button" onClick={handleStatusChange} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#f8efe2", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>
+                    <button type="button" onClick={handleStatusChange} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#f8efe2", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>
                       {isSubmitting ? "Updating..." : statusConfirm}
                     </button>
                     <button type="button" onClick={() => setStatusOpen(null)} style={{ border: "1px solid rgba(57,41,42,0.28)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", cursor: "pointer" }}>
@@ -687,7 +687,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                     Appears in her own statement as an adjustment by the team. New credits carry a fresh six-month life.
                   </div>
                   <div style={{ display: "flex", gap: "8px" }}>
-                    <button type="button" onClick={handleAdjust} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isSubmitting ? '...' : 'Apply'}</button>
+                    <button type="button" onClick={handleAdjust} disabled={isSubmitting} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>{isSubmitting ? '...' : 'Apply'}</button>
                     <button type="button" onClick={() => setAdjustOpen(false)} style={{ border: "1px solid rgba(57,41,42,0.25)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "8px 14px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12.5px", cursor: "pointer" }}>Cancel</button>
                   </div>
                 </div>
@@ -767,7 +767,7 @@ export default function MemberRecordPage({ params }: { params: Promise<{ id: str
                     style={{
                       border: "1px solid #7b1f2c",
                       background: "transparent",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       borderRadius: "4px",
                       padding: "9px 16px",
                       fontFamily: "'Cormorant Garamond', serif",

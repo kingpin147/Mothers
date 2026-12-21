@@ -120,7 +120,7 @@ export function CookieBanner() {
             <Link
               href="/privacy"
               style={{
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 textDecoration: "underline",
                 textUnderlineOffset: "2px",
               }}
@@ -134,7 +134,7 @@ export function CookieBanner() {
             <Link
               href="/privacy"
               style={{
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 textDecoration: "underline",
                 textUnderlineOffset: "2px",
               }}
@@ -200,7 +200,7 @@ export function CookieBanner() {
               style={{
                 width: "17px",
                 height: "17px",
-                accentColor: "#7b1f2c",
+                accentColor: "var(--color-accent)",
                 cursor: "pointer",
                 margin: 0,
               }}
@@ -224,7 +224,7 @@ export function CookieBanner() {
           type="button"
           onClick={handleAcceptAll}
           style={{
-            backgroundColor: "#7b1f2c",
+            backgroundColor: "var(--color-accent)",
             color: "#ffffff",
             border: "1px solid #7b1f2c",
             borderRadius: "4px",
@@ -274,7 +274,7 @@ export function CookieBanner() {
               background: "none",
               border: "none",
               padding: "4px 8px",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               textDecoration: "underline",
               textUnderlineOffset: "2px",
               fontFamily: "'Lora', Georgia, serif",
@@ -292,7 +292,7 @@ export function CookieBanner() {
               background: "none",
               border: "none",
               padding: "4px 8px",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               textDecoration: "underline",
               textUnderlineOffset: "2px",
               fontFamily: "'Lora', Georgia, serif",

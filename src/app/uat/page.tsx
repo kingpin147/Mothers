@@ -386,7 +386,7 @@ export default function UATPage() {
               style={{
                 border: filter === f.id ? "1px solid #7b1f2c" : "1px solid rgba(57,41,42,0.22)",
                 backgroundColor: filter === f.id ? "rgba(123,31,44,0.08)" : "#ffffff",
-                color: filter === f.id ? "#7b1f2c" : "#39292a",
+                color: filter === f.id ? "var(--color-accent)" : "#39292a",
                 borderRadius: "16px",
                 padding: "6px 14px",
                 fontFamily: "'Lora', Georgia, serif",

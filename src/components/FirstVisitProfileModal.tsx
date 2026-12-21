@@ -427,7 +427,7 @@ function FirstVisitProfileModalContent() {
               fontSize: "13px",
               letterSpacing: "0.16em",
               textTransform: "uppercase",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
             }}
           >
             {isEn ? `WELCOME, ${userName}` : `BIENVENIDA, ${userName}`}
@@ -456,7 +456,7 @@ function FirstVisitProfileModalContent() {
           <div
             style={{
               height: "100%",
-              backgroundColor: "#7b1f2c",
+              backgroundColor: "var(--color-accent)",
               width: `${progressPct}%`,
               transition: "width 0.3s ease",
             }}
@@ -475,7 +475,7 @@ function FirstVisitProfileModalContent() {
           }}
         >
           {isEn ? currentQ.titleEn : currentQ.titleEs}
-          {currentQ.req && <span style={{ color: "#7b1f2c" }}> *</span>}
+          {currentQ.req && <span style={{ color: "var(--color-accent)" }}> *</span>}
         </h2>
 
         {/* Question Help Text */}
@@ -512,7 +512,7 @@ function FirstVisitProfileModalContent() {
                     backgroundColor: isSelected
                       ? "rgba(123, 31, 44, 0.08)"
                       : "#ffffff",
-                    color: isSelected ? "#7b1f2c" : "#39292a",
+                    color: isSelected ? "var(--color-accent)" : "#39292a",
                     borderRadius: "20px",
                     padding: "9px 16px",
                     fontFamily: "'Lora', Georgia, serif",
@@ -546,7 +546,6 @@ function FirstVisitProfileModalContent() {
                 fontFamily: "'Lora', Georgia, serif",
                 fontSize: "15px",
                 color: "#39292a",
-                outline: "none",
               }}
             />
           </div>
@@ -571,7 +570,6 @@ function FirstVisitProfileModalContent() {
                 fontSize: "15px",
                 color: "#39292a",
                 textTransform: "uppercase",
-                outline: "none",
               }}
             />
             <div
@@ -626,7 +624,7 @@ function FirstVisitProfileModalContent() {
                       backgroundColor: isSelected
                         ? "rgba(123, 31, 44, 0.08)"
                         : "#ffffff",
-                      color: isSelected ? "#7b1f2c" : "#39292a",
+                      color: isSelected ? "var(--color-accent)" : "#39292a",
                       borderRadius: "20px",
                       padding: "9px 16px",
                       fontFamily: "'Lora', Georgia, serif",
@@ -658,7 +656,6 @@ function FirstVisitProfileModalContent() {
                 fontFamily: "'Lora', Georgia, serif",
                 fontSize: "15px",
                 color: "#39292a",
-                outline: "none",
               }}
             />
           </div>
@@ -690,7 +687,6 @@ function FirstVisitProfileModalContent() {
               lineHeight: 1.55,
               color: "#39292a",
               resize: "vertical",
-              outline: "none",
             }}
           />
         )}
@@ -769,7 +765,7 @@ function FirstVisitProfileModalContent() {
             style={{
               border: "1px solid #7b1f2c",
               backgroundColor: "transparent",
-              color: "#7b1f2c",
+              color: "var(--color-accent)",
               borderRadius: "4px",
               padding: "12px 30px",
               fontFamily: "'Cormorant Garamond', Georgia, serif",

@@ -112,7 +112,7 @@ export function CancelBookingModal({
             disabled={isCancelling}
             style={{
               border: showRedWarning ? "1px solid #7b1f2c" : "1px solid #39292a",
-              backgroundColor: showRedWarning ? "#7b1f2c" : "#39292a",
+              backgroundColor: showRedWarning ? "var(--color-accent)" : "#39292a",
               color: "#fdfaf5",
               padding: "10px 24px",
               borderRadius: "4px",

@@ -6,7 +6,7 @@ import { getEventRoster, markAttendance } from "@/app/actions/adminEvents";
 import { adminCancelMemberBooking } from "@/app/actions/adminEventsControl";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = '#7b1f2c', AMBER = '#a8752c', GREEN = '#3f6604', GREY = 'rgba(57,41,42,0.55)';
+const WINE = 'var(--color-accent)', AMBER = '#a8752c', GREEN = '#3f6604', GREY = 'rgba(57,41,42,0.55)';
 
 export default function AdminRosterPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -89,10 +89,10 @@ export default function AdminRosterPage({ params }: { params: Promise<{ id: stri
         
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "20px", flexWrap: "wrap", marginBottom: "22px" }}>
           <div style={{ flex: "1 1 400px" }}>
-            <div className="no-print" style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "9px" }}>
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
+            <div className="no-print" style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "9px" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
               <span>·</span>
-              <Link href="/admin/events" style={{ color: "#7b1f2c", textDecoration: "none" }}>Events</Link>
+              <Link href="/admin/events" style={{ color: "var(--color-accent)", textDecoration: "none" }}>Events</Link>
               <span>·</span>
               <span>Roster</span>
             </div>
@@ -134,7 +134,7 @@ export default function AdminRosterPage({ params }: { params: Promise<{ id: stri
         </div>
 
         <div className="print-border" style={{ border: "1px solid rgba(123,31,44,0.25)", borderRadius: "6px", background: "rgba(123,31,44,0.03)", padding: "16px 20px", marginBottom: "24px" }}>
-          <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.08em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "12px" }}>Read before the door opens</div>
+          <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "11px", letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "12px" }}>Read before the door opens</div>
           <div style={{ display: "flex", flexDirection: "column", gap: "10px", fontSize: "14px", lineHeight: 1.5, color: "#39292a" }}>
             <div>{placesTaken >= maxCapacity ? "Full" : `${maxCapacity - placesTaken} places open`}, with {waitlist.length} members waiting — if anyone releases, the first of them takes the place automatically.</div>
           </div>

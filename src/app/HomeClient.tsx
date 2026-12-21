@@ -245,7 +245,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
           style={{
             display: "inline-flex",
             border: "1px solid #7b1f2c",
-            background: "#7b1f2c",
+            background: "var(--color-accent)",
             color: "#fdf8f2",
             borderRadius: "24px",
             padding: "11px 28px",
@@ -376,7 +376,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
                   borderRadius: "50%",
                   border: "1px solid rgba(57, 41, 42, 0.2)",
                   background: "#ffffff",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -399,7 +399,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
                   borderRadius: "50%",
                   border: "1px solid rgba(57, 41, 42, 0.2)",
                   background: "#ffffff",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -615,7 +615,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
                     borderRadius: "50%",
                     border: "none",
                     background: "rgba(253, 248, 242, 0.9)",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     cursor: "pointer",
                     display: "flex",
                     alignItems: "center",
@@ -642,7 +642,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
                     borderRadius: "50%",
                     border: "none",
                     background: "rgba(253, 248, 242, 0.9)",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     cursor: "pointer",
                     display: "flex",
                     alignItems: "center",
@@ -708,7 +708,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
             <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "clamp(28px, 3.4vw, 40px)", margin: 0 }}>
               {lang === "fr" ? "À venir" : lang === "es" ? "Próximos eventos" : "Coming up"}
             </h2>
-            <Link href="/events" style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "16px", color: "#7b1f2c", textDecoration: "none" }}>
+            <Link href="/events" style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "16px", color: "var(--color-accent)", textDecoration: "none" }}>
               {lang === "fr" ? "Tous les événements →" : lang === "es" ? "Todos los eventos →" : "All events →"}
             </Link>
           </div>
@@ -717,7 +717,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
               <Link key={e.id} href={`/events/${e.slug || e.id}`} style={{ position: "relative", display: "block", aspectRatio: "4/3", borderRadius: "6px", overflow: "hidden", color: "#39292a", textDecoration: "none" }}>
                 <EventCardImage imageId={e.imageId} imageUrl={e.imageUrl} title={e.title} lang={lang} />
                 <div style={{ position: "absolute", left: "14px", right: "14px", bottom: "14px", background: "rgba(253, 248, 242, 0.96)", borderRadius: "4px", padding: "12px 14px", boxShadow: "0 2px 10px rgba(0,0,0,0.06)" }}>
-                  <div style={{ fontSize: "11.5px", letterSpacing: "0.08em", textTransform: "uppercase", color: "#7b1f2c" }}>
+                  <div style={{ fontSize: "11.5px", letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--color-accent)" }}>
                     {formatEventDate(e.startsAt, lang)}
                   </div>
                   <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "20px", lineHeight: 1.2, marginTop: "3px" }}>
@@ -737,7 +737,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
             <h2 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "clamp(26px, 3.2vw, 36px)", margin: 0 }}>
               {lang === "fr" ? "Rencontres entre mamans" : lang === "es" ? "Encuentros organizados por madres" : "Gatherings by mothers"}
             </h2>
-            <Link href="/account" style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", color: "#7b1f2c", textDecoration: "none" }}>
+            <Link href="/account" style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", color: "var(--color-accent)", textDecoration: "none" }}>
               {lang === "fr" ? "Créer la vôtre →" : lang === "es" ? "Crea el tuyo →" : "Create your own →"}
             </Link>
           </div>
@@ -787,7 +787,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
                 rel="sponsored noopener noreferrer"
                 style={{
                   border: "1px solid #7b1f2c",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   borderRadius: "4px",
                   padding: "11px 20px",
                   fontFamily: "'Cormorant Garamond', serif",
@@ -830,7 +830,7 @@ export default function HomeClient({ initialEvents = [] }: { initialEvents?: any
             <button
               type="submit"
               disabled={loading}
-              style={{ background: "#7b1f2c", color: "#fdf8f2", border: "none", borderRadius: "20px", padding: "10px 22px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", cursor: "pointer" }}
+              style={{ background: "var(--color-accent)", color: "#fdf8f2", border: "none", borderRadius: "20px", padding: "10px 22px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "15px", cursor: "pointer" }}
             >
               {loading ? "..." : (lang === "fr" ? "S'inscrire" : lang === "es" ? "Unirme" : "Join the list")}
             </button>

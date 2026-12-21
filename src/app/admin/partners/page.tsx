@@ -5,7 +5,7 @@ import Link from "next/link";
 import { getAdminPartners, savePartner, deletePartner } from "@/app/actions/adminCms";
 import { BackArrow } from "@/components/Icons";
 
-const WINE = "#7b1f2c",
+const WINE = "var(--color-accent)",
   AMBER = "#a8752c",
   GREEN = "#3f6604",
   GREY = "rgba(57,41,42,0.55)";
@@ -245,8 +245,8 @@ export default function AdminPartnersPage() {
         {/* HEADER */}
         <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "20px", flexWrap: "wrap", marginBottom: "22px" }}>
           <div style={{ flex: "1 1 400px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "9px" }}>
-              <Link href="/admin" style={{ color: "#7b1f2c", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.16em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "9px" }}>
+              <Link href="/admin" style={{ color: "var(--color-accent)", textDecoration: "none", display: "inline-flex", alignItems: "center" }}><BackArrow /> Dashboard</Link>
               <span>·</span>
               <span>Content</span>
               <span>·</span>
@@ -266,7 +266,7 @@ export default function AdminPartnersPage() {
             <button
               type="button"
               onClick={() => setComposing(!composing)}
-              style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer", whiteSpace: "nowrap" }}
+              style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "9px 15px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer", whiteSpace: "nowrap" }}
             >
               {composing ? "Close draft" : "+ Add a partner"}
             </button>
@@ -323,7 +323,7 @@ export default function AdminPartnersPage() {
               </div>
               <div style={{ display: "flex", alignItems: "flex-end" }}>
                 <label style={{ display: "flex", alignItems: "center", gap: "9px", fontSize: "13.5px", cursor: "pointer", paddingBottom: "11px" }}>
-                  <input type="checkbox" checked={draft.exclusive} onChange={(e) => setDraft({ ...draft, exclusive: e.target.checked })} style={{ width: "16px", height: "16px", accentColor: "#7b1f2c" }} />
+                  <input type="checkbox" checked={draft.exclusive} onChange={(e) => setDraft({ ...draft, exclusive: e.target.checked })} style={{ width: "16px", height: "16px", accentColor: "var(--color-accent)" }} />
                   <span>Exclusive to us</span>
                 </label>
               </div>
@@ -333,10 +333,10 @@ export default function AdminPartnersPage() {
             </div>
             {formError && <div style={{ color: WINE, fontSize: "13px", marginBottom: "10px" }}>{formError}</div>}
             <div style={{ display: "flex", gap: "9px", flexWrap: "wrap", alignItems: "center" }}>
-              <button type="button" onClick={() => handleSavePartner("Live")} style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "10px 18px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>
+              <button type="button" onClick={() => handleSavePartner("Live")} style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "10px 18px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>
                 Publish partner (Set Live)
               </button>
-              <button type="button" onClick={() => handleSavePartner("Draft")} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "#7b1f2c", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>
+              <button type="button" onClick={() => handleSavePartner("Draft")} style={{ border: "1px solid #7b1f2c", background: "transparent", color: "var(--color-accent)", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>
                 Save as draft
               </button>
               <button type="button" onClick={() => setComposing(false)} style={{ border: "1px solid rgba(57,41,42,0.28)", background: "transparent", color: "#39292a", borderRadius: "4px", padding: "10px 16px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13.5px", cursor: "pointer" }}>
@@ -442,7 +442,7 @@ export default function AdminPartnersPage() {
                             : "No code — members show their membership on arrival."}
                         </div>
                         <div style={{ display: "flex", gap: "6px", marginTop: "2px" }}>
-                          <button type="button" onClick={() => handleInlineSaveOffer(p)} style={{ border: "1px solid #7b1f2c", background: "#7b1f2c", color: "#fff", borderRadius: "4px", padding: "5px 12px", fontSize: "12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, cursor: "pointer" }}>Save</button>
+                          <button type="button" onClick={() => handleInlineSaveOffer(p)} style={{ border: "1px solid #7b1f2c", background: "var(--color-accent)", color: "#fff", borderRadius: "4px", padding: "5px 12px", fontSize: "12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, cursor: "pointer" }}>Save</button>
                           <button type="button" onClick={() => setEditingId(null)} style={{ border: "1px solid rgba(57,41,42,0.3)", background: "transparent", borderRadius: "4px", padding: "5px 12px", fontSize: "12px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, cursor: "pointer", color: "#39292a" }}>Cancel</button>
                         </div>
                       </div>
@@ -457,7 +457,7 @@ export default function AdminPartnersPage() {
                             <span style={{ border: "1px solid rgba(57,41,42,0.22)", borderRadius: "3px", padding: "4px 9px", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.08em", background: "#fff" }}>
                               {codeVal}
                             </span>
-                            <button type="button" onClick={() => handleCopyCode(codeVal)} style={{ border: "none", background: "transparent", color: "#7b1f2c", fontFamily: "'Lora', Georgia, serif", fontSize: "12px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>
+                            <button type="button" onClick={() => handleCopyCode(codeVal)} style={{ border: "none", background: "transparent", color: "var(--color-accent)", fontFamily: "'Lora', Georgia, serif", fontSize: "12px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>
                               {copiedCode === codeVal ? "Copied" : "Copy"}
                             </button>
                           </div>
@@ -495,7 +495,7 @@ export default function AdminPartnersPage() {
                           setEditPartnerFullDraft({ name: p.name, specialty: p.specialty || "", umbrella: p.umbrella || "Wellness & Movement", exclusive: !!p.exclusive });
                           setEditingPartnerFullId(p.id);
                         }}
-                        style={{ border: "none", background: "transparent", color: "#7b1f2c", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}
+                        style={{ border: "none", background: "transparent", color: "var(--color-accent)", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}
                       >
                         Edit partner
                       </button>
@@ -511,12 +511,12 @@ export default function AdminPartnersPage() {
                             setEditDiscountCode(codeVal || "");
                           }
                         }}
-                        style={{ border: "none", background: "transparent", color: "#7b1f2c", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}
+                        style={{ border: "none", background: "transparent", color: "var(--color-accent)", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}
                       >
                         {isEdit ? "Close" : "Edit offer"}
                       </button>
                       <span style={{ color: "rgba(57,41,42,0.3)" }}>·</span>
-                      <button type="button" onClick={() => setMenuOpenId(menuOpenId === p.id ? null : p.id)} style={{ border: "none", background: "transparent", color: "#7b1f2c", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>
+                      <button type="button" onClick={() => setMenuOpenId(menuOpenId === p.id ? null : p.id)} style={{ border: "none", background: "transparent", color: "var(--color-accent)", fontFamily: "'Lora', Georgia, serif", fontSize: "12.5px", cursor: "pointer", padding: 0, textDecoration: "underline" }}>
                         Status ▾
                       </button>
                     </div>
@@ -647,7 +647,7 @@ export default function AdminPartnersPage() {
                 <button
                   type="button"
                   onClick={handleSaveFullPartner}
-                  style={{ padding: "8px 16px", background: "#7b1f2c", color: "#fff", border: "none", borderRadius: "4px", fontSize: "13px", cursor: "pointer", fontWeight: 600 }}
+                  style={{ padding: "8px 16px", background: "var(--color-accent)", color: "#fff", border: "none", borderRadius: "4px", fontSize: "13px", cursor: "pointer", fontWeight: 600 }}
                 >
                   Save Changes
                 </button>

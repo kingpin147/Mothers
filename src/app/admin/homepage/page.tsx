@@ -99,7 +99,7 @@ export default function AdminHomepageCmsPage() {
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
           <strong style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "17px" }}>{label}</strong>
-          {isSaving && <span style={{ fontSize: "11px", color: "#7b1f2c" }}>Saving...</span>}
+          {isSaving && <span style={{ fontSize: "11px", color: "var(--color-accent)" }}>Saving...</span>}
           {isUploading && <span style={{ fontSize: "11px", color: "#3b5e04" }}>Uploading...</span>}
         </div>
         {note && <div style={{ fontSize: "12px", color: "rgba(57, 41, 42, 0.65)" }}>{note}</div>}
@@ -141,7 +141,7 @@ export default function AdminHomepageCmsPage() {
               fontSize: "12px",
               fontFamily: "'Cormorant Garamond', Georgia, serif",
               fontWeight: 600,
-              background: "#7b1f2c",
+              background: "var(--color-accent)",
               color: "#f8efe2",
               border: "none",
               borderRadius: "4px",
@@ -159,7 +159,7 @@ export default function AdminHomepageCmsPage() {
                 padding: "6px 10px",
                 fontSize: "11.5px",
                 background: "transparent",
-                color: "#7b1f2c",
+                color: "var(--color-accent)",
                 border: "1px solid rgba(123, 31, 44, 0.3)",
                 borderRadius: "4px",
                 cursor: "pointer",
@@ -185,7 +185,7 @@ export default function AdminHomepageCmsPage() {
         {/* Alt Text — Google SEO & Accessibility */}
         <div style={{ background: "rgba(123, 31, 44, 0.04)", padding: "10px", borderRadius: "5px", border: "1px solid rgba(123, 31, 44, 0.12)" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: "3px" }}>
-            <label style={{ fontSize: "11px", letterSpacing: "0.08em", textTransform: "uppercase", color: "#7b1f2c", fontWeight: 600 }}>
+            <label style={{ fontSize: "11px", letterSpacing: "0.08em", textTransform: "uppercase", color: "var(--color-accent)", fontWeight: 600 }}>
               Alt text * (Google SEO & accessibility)
             </label>
           </div>
@@ -250,12 +250,12 @@ export default function AdminHomepageCmsPage() {
       <div style={{ maxWidth: "1120px", margin: "0 auto" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: "24px", borderBottom: "1px solid rgba(57, 41, 42, 0.16)", paddingBottom: "14px" }}>
           <div>
-            <div style={{ fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "4px" }}>Admin · Content</div>
+            <div style={{ fontSize: "12px", letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "4px" }}>Admin · Content</div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: "32px", margin: 0, fontWeight: 400 }}>Homepage Photos & Quotes</h1>
           </div>
           <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
             {savedNotice && <span style={{ fontSize: "13px", color: "#3b5e04" }}>✓ {savedNotice}</span>}
-            <Link href="/" target="_blank" style={{ fontSize: "13.5px", color: "#7b1f2c", textDecoration: "underline" }}>Open Homepage ↗</Link>
+            <Link href="/" target="_blank" style={{ fontSize: "13.5px", color: "var(--color-accent)", textDecoration: "underline" }}>Open Homepage ↗</Link>
           </div>
         </div>
 

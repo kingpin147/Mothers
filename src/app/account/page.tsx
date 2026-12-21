@@ -386,7 +386,7 @@ function AccountPageContent() {
   if (!session?.user || !accountData || accountError) {
     return (
       <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: "16px", backgroundColor: "#fdf8f2", fontFamily: "'Lora', Georgia, serif" }}>
-        <p style={{ fontSize: "18px", color: "#7b1f2c", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600 }}>Unable to load your account</p>
+        <p style={{ fontSize: "18px", color: "var(--color-accent)", fontFamily: "'Cormorant Garamond', serif", fontWeight: 600 }}>Unable to load your account</p>
         {accountError && <p style={{ fontSize: "14px", color: "var(--color-accent)" }}>{accountError}</p>}
       </div>
     );
@@ -519,7 +519,7 @@ function AccountPageContent() {
         {/* Header Greeting */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: "16px", marginBottom: "28px" }}>
           <div>
-            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "4px" }}>
+            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "4px" }}>
               {lang === "fr" ? "Mon compte" : lang === "es" ? "Mi cuenta" : "My account"}
             </div>
             <h1 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(34px, 5vw, 54px)", margin: "0 0 4px 0", lineHeight: 1.1 }}>
@@ -547,7 +547,7 @@ function AccountPageContent() {
                         fontSize: "11px",
                         letterSpacing: "0.06em",
                         textTransform: "uppercase",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         backgroundColor: "rgba(123, 31, 44, 0.08)",
                         border: "1px solid rgba(123, 31, 44, 0.25)",
                         borderRadius: "12px",
@@ -642,7 +642,7 @@ function AccountPageContent() {
                   fontWeight: 600,
                   fontSize: "17px",
                   letterSpacing: "0.02em",
-                  color: isSelected ? "#7b1f2c" : "rgba(57, 41, 42, 0.75)",
+                  color: isSelected ? "var(--color-accent)" : "rgba(57, 41, 42, 0.75)",
                   borderBottom: isSelected ? "2px solid #7b1f2c" : "2px solid transparent",
                   cursor: "pointer",
                   whiteSpace: "nowrap",
@@ -682,7 +682,7 @@ function AccountPageContent() {
                             <span style={{ fontSize: "11px", letterSpacing: "0.04em", color: "rgba(57, 41, 42, 0.7)", border: "1px solid rgba(57, 41, 42, 0.28)", borderRadius: "12px", padding: "2px 9px", display: "inline-block", backgroundColor: "transparent" }}>
                               {categoryLabel}
                             </span>
-                            <span style={{ fontSize: "11px", fontWeight: 600, color: "#7b1f2c", border: "1px solid rgba(123, 31, 44, 0.28)", borderRadius: "12px", padding: "2px 9px", display: "inline-block", backgroundColor: "#fdf6f2" }}>
+                            <span style={{ fontSize: "11px", fontWeight: 600, color: "var(--color-accent)", border: "1px solid rgba(123, 31, 44, 0.28)", borderRadius: "12px", padding: "2px 9px", display: "inline-block", backgroundColor: "#fdf6f2" }}>
                               {b.creditsCharged > 0 ? `${b.creditsCharged} ${lang === "en" ? "credits" : "créditos"}` : (lang === "en" ? "0 credits" : "0 créditos")}
                             </span>
                           </div>
@@ -760,7 +760,7 @@ function AccountPageContent() {
                   <Link
                     href="/events"
                     style={{
-                      backgroundColor: "#7b1f2c",
+                      backgroundColor: "var(--color-accent)",
                       color: "#f8efe2",
                       padding: "12px 24px",
                       borderRadius: "4px",
@@ -779,7 +779,7 @@ function AccountPageContent() {
                 {[
                   {
                     icon: (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                         <circle cx="12" cy="10" r="3" />
                       </svg>
@@ -793,7 +793,7 @@ function AccountPageContent() {
                   },
                   {
                     icon: (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                         <circle cx="12" cy="12" r="10" />
                         <polyline points="12 6 12 12 16 14" />
                       </svg>
@@ -807,7 +807,7 @@ function AccountPageContent() {
                   },
                   {
                     icon: (
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7b1f2c" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
                         <path d="M3 3v5h5" />
                         <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
@@ -865,7 +865,7 @@ function AccountPageContent() {
                   gap: "6px",
                   fontSize: "14px",
                   fontFamily: "'Lora', Georgia, serif",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   textDecoration: "none",
                   fontWeight: 500,
                 }}
@@ -884,7 +884,7 @@ function AccountPageContent() {
                   gap: "6px",
                   fontSize: "14px",
                   fontFamily: "'Lora', Georgia, serif",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   textDecoration: "none",
                   fontWeight: 500,
                 }}
@@ -917,7 +917,7 @@ function AccountPageContent() {
                   gap: "6px",
                   fontSize: "14px",
                   fontFamily: "'Lora', Georgia, serif",
-                  color: "#7b1f2c",
+                  color: "var(--color-accent)",
                   textDecoration: "none",
                   fontWeight: 500,
                 }}
@@ -930,9 +930,9 @@ function AccountPageContent() {
             {/* Pre-Launch Early Access Waiver Banner */}
             {accountData?.member?.createdBeforeLaunch && (
               <div style={{ backgroundColor: "#fbf6ef", border: "1px solid #7b1f2c", borderRadius: "8px", padding: "18px 22px", display: "flex", alignItems: "flex-start", gap: "14px" }}>
-                <span style={{ fontSize: "20px", color: "#7b1f2c" }}>★</span>
+                <span style={{ fontSize: "20px", color: "var(--color-accent)" }}>★</span>
                 <div>
-                  <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: "16px", color: "#7b1f2c" }}>
+                  <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 700, fontSize: "16px", color: "var(--color-accent)" }}>
                     {lang === "en" ? "Early Mother Benefit" : "Beneficio de Madrina Pionera"}
                   </div>
                   <div style={{ fontSize: "14px", color: "#39292a", marginTop: "4px", lineHeight: "1.5" }}>
@@ -951,7 +951,7 @@ function AccountPageContent() {
                   <h3 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 500, fontSize: "22px", margin: 0 }}>
                     {lang === "en" ? "Active Waitlists" : "Listas de Espera Activas"}
                   </h3>
-                  <span style={{ fontSize: "12px", color: "#7b1f2c", fontWeight: 600, border: "1px solid rgba(123,31,44,0.3)", borderRadius: "12px", padding: "2px 8px" }}>
+                  <span style={{ fontSize: "12px", color: "var(--color-accent)", fontWeight: 600, border: "1px solid rgba(123,31,44,0.3)", borderRadius: "12px", padding: "2px 8px" }}>
                     {accountData.waitlists.length} {lang === "en" ? "queued" : "en espera"}
                   </span>
                 </div>
@@ -963,7 +963,7 @@ function AccountPageContent() {
                       <div key={w.id} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid rgba(57,41,42,0.08)", paddingBottom: "12px", gap: "12px" }}>
                         <div>
                           <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
-                            <span style={{ fontSize: "11px", fontWeight: 700, backgroundColor: isOffered ? "#e6f4ea" : "#f3efe6", color: isOffered ? "#137333" : "#7b1f2c", padding: "2px 8px", borderRadius: "4px" }}>
+                            <span style={{ fontSize: "11px", fontWeight: 700, backgroundColor: isOffered ? "#e6f4ea" : "#f3efe6", color: isOffered ? "#137333" : "var(--color-accent)", padding: "2px 8px", borderRadius: "4px" }}>
                               {isOffered ? (lang === "en" ? "SPOT AVAILABLE NOW" : "PLAZA DISPONIBLE AHORA") : (lang === "en" ? "Position #" + w.position : "Posición #" + w.position)}
                             </span>
                             <span style={{ fontSize: "13px", color: "rgba(57,41,42,0.7)" }}>{dateStr}</span>
@@ -977,7 +977,7 @@ function AccountPageContent() {
                           {isOffered && (
                             <Link
                               href={"/events/" + w.eventId}
-                              style={{ backgroundColor: "#7b1f2c", color: "#faf7f1", fontSize: "12.5px", fontWeight: 600, padding: "6px 14px", borderRadius: "4px", textDecoration: "none" }}
+                              style={{ backgroundColor: "var(--color-accent)", color: "#faf7f1", fontSize: "12.5px", fontWeight: 600, padding: "6px 14px", borderRadius: "4px", textDecoration: "none" }}
                             >
                               {lang === "en" ? "Claim spot" : "Confirmar"}
                             </Link>
@@ -1261,7 +1261,7 @@ function AccountPageContent() {
                       fontSize: "11.5px",
                       letterSpacing: "0.16em",
                       textTransform: "uppercase",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       whiteSpace: "nowrap",
                     }}
                   >
@@ -1461,7 +1461,7 @@ function AccountPageContent() {
                       }}
                       style={{
                         border: "1px solid #7b1f2c",
-                        color: "#7b1f2c",
+                        color: "var(--color-accent)",
                         backgroundColor: "transparent",
                         borderRadius: "4px",
                         padding: "12px 22px",
@@ -1478,7 +1478,7 @@ function AccountPageContent() {
                       href="/events"
                       style={{
                         border: "1px solid #7b1f2c",
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#fdf8f2",
                         borderRadius: "4px",
                         padding: "12px 22px",
@@ -1503,7 +1503,7 @@ function AccountPageContent() {
                       alignItems: "center",
                       gap: "6px",
                       fontSize: "13.5px",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       textDecoration: "underline",
                       fontWeight: 500,
                     }}
@@ -1590,7 +1590,7 @@ function AccountPageContent() {
                         fontSize: "14.5px",
                         cursor: "pointer",
                       }}
-                      onMouseEnter={(e) => (e.currentTarget.style.borderColor = "#7b1f2c")}
+                      onMouseEnter={(e) => (e.currentTarget.style.borderColor = "var(--color-accent)")}
                       onMouseLeave={(e) => (e.currentTarget.style.borderColor = "rgba(57, 41, 42, 0.28)")}
                     >
                       {lang === "en" ? "Done" : "Hecho"}
@@ -1706,7 +1706,7 @@ function AccountPageContent() {
                     onClick={handleTopUpSubmit}
                     style={{
                       border: "1px solid #7b1f2c",
-                      color: "#7b1f2c",
+                      color: "var(--color-accent)",
                       backgroundColor: "transparent",
                       padding: "13px 24px",
                       borderRadius: "5px",
@@ -1947,7 +1947,7 @@ function AccountPageContent() {
 
             {/* ─── CONDITIONS MODULE (Simple, and fair.) ─── */}
             <div style={{ border: "1px solid rgba(57, 41, 42, 0.16)", borderRadius: "8px", backgroundColor: "#fffdfa", padding: "clamp(24px, 4vw, 36px)" }}>
-              <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "8px" }}>
+              <div style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "8px" }}>
                 {lang === "en" ? "CONDITIONS" : "CONDICIONES"}
               </div>
               <h3 style={{ fontFamily: "'Cormorant Garamond', serif", fontWeight: 400, fontSize: "clamp(24px, 3.4vw, 34px)", margin: "0 0 24px", color: "#39292a" }}>
@@ -2034,7 +2034,7 @@ function AccountPageContent() {
                     fontSize: "11px",
                     letterSpacing: "0.1em",
                     textTransform: "uppercase",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     background: "rgba(123,31,44,0.07)",
                     border: "1px solid rgba(123,31,44,0.35)",
                     borderRadius: "8px",
@@ -2108,7 +2108,7 @@ function AccountPageContent() {
                     fontSize: "11px",
                     letterSpacing: "0.08em",
                     textTransform: "uppercase",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     border: "1px solid rgba(123,31,44,0.3)",
                     borderRadius: "10px",
                     padding: "3px 10px",
@@ -2231,7 +2231,7 @@ function AccountPageContent() {
                                 style={{
                                   border: "1px solid #7b1f2c",
                                   backgroundColor: "transparent",
-                                  color: "#7b1f2c",
+                                  color: "var(--color-accent)",
                                   padding: "6px 14px",
                                   borderRadius: "4px",
                                   fontFamily: "var(--font-heading)",
@@ -2257,7 +2257,7 @@ function AccountPageContent() {
                                 display: "inline-block",
                                 alignSelf: "flex-start",
                                 border: "1px solid #7b1f2c",
-                                color: "#7b1f2c",
+                                color: "var(--color-accent)",
                                 backgroundColor: "transparent",
                                 borderRadius: "4px",
                                 padding: "8px 16px",
@@ -2292,7 +2292,7 @@ function AccountPageContent() {
                       ? "Perks are for you and your household, not transferable. If a partner ever turns one down, write to us and we will sort it — and tell them."
                       : "Las ventajas son para ti y tu casa, no transferibles. Si algún partner no la aplica, escríbenos y lo resolvemos — y hablamos con ellos."}
                   </p>
-                  <Link href="/partners" style={{ fontSize: "14px", color: "#7b1f2c", textDecoration: "underline", fontWeight: 600 }}>
+                  <Link href="/partners" style={{ fontSize: "14px", color: "var(--color-accent)", textDecoration: "underline", fontWeight: 600 }}>
                     {lang === "en" ? "See all partners" : "Ver todos los partners"}
                   </Link>
                 </div>
@@ -2323,7 +2323,7 @@ function AccountPageContent() {
                     type="button"
                     onClick={handleUpdateCardClick}
                     disabled={portalLoading}
-                    style={{ border: "1px solid #7b1f2c", backgroundColor: "#7b1f2c", color: "#f8efe2", padding: "10px 20px", borderRadius: "4px", fontSize: "14px", fontWeight: 600, cursor: "pointer" }}
+                    style={{ border: "1px solid #7b1f2c", backgroundColor: "var(--color-accent)", color: "#f8efe2", padding: "10px 20px", borderRadius: "4px", fontSize: "14px", fontWeight: 600, cursor: "pointer" }}
                   >
                     {portalLoading ? (lang === "en" ? "Opening..." : "Abriendo...") : (lang === "en" ? "Manage Billing & Payment Method" : "Gestionar Facturación y Método de Pago")}
                   </button>
@@ -2334,7 +2334,7 @@ function AccountPageContent() {
             {/* When Membership is Live and User is NOT Subscribed */}
             {accountData?.settings?.membershipLive && !accountData?.member?.hasActiveSubscription && (
               <div style={{ border: "1px solid #7b1f2c", borderRadius: "8px", backgroundColor: "#fffdfa", padding: "clamp(26px, 4vw, 36px)" }}>
-                <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "#7b1f2c", marginBottom: "12px" }}>
+                <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: "12px", letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--color-accent)", marginBottom: "12px" }}>
                   {lang === "en" ? "MEMBERSHIP AVAILABLE NOW" : "MEMBRESÍA DISPONIBLE AHORA"}
                 </div>
                 <h2 style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 400, fontSize: "clamp(26px, 4vw, 36px)", margin: "0 0 14px", color: "#39292a" }}>
@@ -2365,7 +2365,7 @@ function AccountPageContent() {
                       if (data.url) window.location.href = data.url;
                       else alert(data.error || "Subscription failed");
                     }}
-                    style={{ border: "1px solid #7b1f2c", backgroundColor: "#7b1f2c", color: "#f8efe2", padding: "12px 24px", borderRadius: "4px", fontSize: "15px", fontWeight: 600, cursor: "pointer" }}
+                    style={{ border: "1px solid #7b1f2c", backgroundColor: "var(--color-accent)", color: "#f8efe2", padding: "12px 24px", borderRadius: "4px", fontSize: "15px", fontWeight: 600, cursor: "pointer" }}
                   >
                     {lang === "en" ? "Subscribe Monthly (€6.99 / mo)" : "Suscripción Mensual (6,99€ / mes)"}
                   </button>
@@ -2388,7 +2388,7 @@ function AccountPageContent() {
                       if (data.url) window.location.href = data.url;
                       else alert(data.error || "Subscription failed");
                     }}
-                    style={{ border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "#7b1f2c", padding: "12px 24px", borderRadius: "4px", fontSize: "15px", fontWeight: 600, cursor: "pointer" }}
+                    style={{ border: "1px solid #7b1f2c", backgroundColor: "transparent", color: "var(--color-accent)", padding: "12px 24px", borderRadius: "4px", fontSize: "15px", fontWeight: 600, cursor: "pointer" }}
                   >
                     {lang === "en" ? "Subscribe Annual (€69 / yr · 10 credits)" : "Suscripción Anual (69€ / año · 10 créditos)"}
                   </button>
@@ -2404,7 +2404,7 @@ function AccountPageContent() {
                     fontSize: "11.5px",
                     letterSpacing: "0.14em",
                     textTransform: "uppercase",
-                    color: "#7b1f2c",
+                    color: "var(--color-accent)",
                     marginBottom: "12px",
                     fontWeight: 600,
                   }}
@@ -2463,7 +2463,7 @@ function AccountPageContent() {
                           fontSize: "24px",
                           lineHeight: "1",
                           fontFeatureSettings: "'tnum'",
-                          color: "#7b1f2c",
+                          color: "var(--color-accent)",
                         }}
                       >
                         {unit.value}
@@ -2531,7 +2531,7 @@ function AccountPageContent() {
                       disabled={listLoading}
                       style={{
                         border: "1px solid #7b1f2c",
-                        backgroundColor: "#7b1f2c",
+                        backgroundColor: "var(--color-accent)",
                         color: "#fdf8f2",
                         borderRadius: "4px",
                         padding: "12px 24px",
@@ -2622,14 +2622,14 @@ function AccountPageContent() {
                         value={detailsForm.firstName}
                         onChange={(e) => setDetailsForm({ ...detailsForm, firstName: e.target.value })}
                         required
-                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px", outline: "none" }}
+                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px"}}
                       />
                       <input
                         type="text"
                         placeholder={lang === "en" ? "Last name" : "Apellidos"}
                         value={detailsForm.lastName}
                         onChange={(e) => setDetailsForm({ ...detailsForm, lastName: e.target.value })}
-                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px", outline: "none" }}
+                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px"}}
                       />
                     </div>
                   </div>
@@ -2672,7 +2672,7 @@ function AccountPageContent() {
                     <select
                       value={detailsForm.neighbourhood}
                       onChange={(e) => setDetailsForm({ ...detailsForm, neighbourhood: e.target.value })}
-                      style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px", outline: "none" }}
+                      style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px"}}
                     >
                       {["Ciutat Vella", "Eixample", "Sants-Montjuïc", "Les Corts", "Sarrià-Sant Gervasi", "Gràcia", "Horta-Guinardó", "Nou Barris", "Sant Andreu", "Sant Martí", "El Clot"].map((n) => (
                         <option key={n} value={n}>{n}</option>
@@ -2687,7 +2687,7 @@ function AccountPageContent() {
                         value={detailsForm.customNeighbourhood}
                         onChange={(e) => setDetailsForm({ ...detailsForm, customNeighbourhood: e.target.value })}
                         required
-                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px", outline: "none", marginTop: "10px" }}
+                        style={{ width: "100%", boxSizing: "border-box", minHeight: "46px", padding: "11px 14px", fontSize: "15px", fontFamily: "'Lora', Georgia, serif", color: "#39292a", background: "#fff", border: "1px solid rgba(57,41,42,0.25)", borderRadius: "5px", marginTop: "10px" }}
                       />
                     )}
                   </div>
@@ -2716,15 +2716,14 @@ function AccountPageContent() {
                               setSelectedStages(next);
                             }}
                             style={{
-                              border: "1px solid " + (isSelected ? "#7b1f2c" : "rgba(57,41,42,0.28)"),
-                              color: isSelected ? "#7b1f2c" : "rgba(57,41,42,0.7)",
+                              border: "1px solid " + (isSelected ? "var(--color-accent)" : "rgba(57,41,42,0.28)"),
+                              color: isSelected ? "var(--color-accent)" : "rgba(57,41,42,0.7)",
                               backgroundColor: isSelected ? "rgba(123, 31, 44, 0.08)" : "#fff",
                               padding: "9px 16px",
                               borderRadius: "20px",
                               fontSize: "14px",
                               fontFamily: "'Lora', Georgia, serif",
                               cursor: "pointer",
-                              outline: "none",
                               transition: "all 0.2s ease",
                             }}
                           >
@@ -2745,7 +2744,7 @@ function AccountPageContent() {
                     disabled={detailsLoading}
                     style={{
                       border: "1px solid #7b1f2c",
-                      background: "#7b1f2c",
+                      background: "var(--color-accent)",
                       color: "#f8efe2",
                       padding: "12px 24px",
                       borderRadius: "4px",
@@ -2926,7 +2925,7 @@ function AccountPageContent() {
                         onClick={() => setShowPauseConfirm(true)}
                         style={{
                           border: "1px solid #7b1f2c",
-                          color: "#7b1f2c",
+                          color: "var(--color-accent)",
                           backgroundColor: "transparent",
                           padding: "10px 22px",
                           borderRadius: "4px",
