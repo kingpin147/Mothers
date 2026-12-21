@@ -175,9 +175,9 @@ select:focus,
 select:focus-visible,
 textarea:focus,
 textarea:focus-visible {
-  border-color: #c9a227 !important;
+  border-color: var(--color-accent, #7b1f2c) !important;
   outline: none !important;
-  box-shadow: 0 0 0 2px rgba(201, 162, 39, 0.35) !important;
+  box-shadow: 0 0 0 2px rgba(123, 31, 44, 0.25) !important;
   background-color: #ffffff !important;
 }
 
@@ -231,9 +231,19 @@ input:-webkit-autofill:focus,
 input:autofill:focus,
 textarea:-webkit-autofill:focus,
 textarea:autofill:focus {
-  -webkit-box-shadow: 0 0 0 1000px #ffffff inset, 0 0 0 2px rgba(201, 162, 39, 0.35) !important;
-  box-shadow: 0 0 0 1000px #ffffff inset, 0 0 0 2px rgba(201, 162, 39, 0.35) !important;
-  border-color: #c9a227 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset, 0 0 0 2px rgba(123, 31, 44, 0.25) !important;
+  box-shadow: 0 0 0 1000px #ffffff inset, 0 0 0 2px rgba(123, 31, 44, 0.25) !important;
+  border-color: var(--color-accent, #7b1f2c) !important;
+}
+
+/* ─── Reduced motion preference (WCAG 2.1 SC 2.3.3) ─────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.05s !important;
+    animation-duration: 0.05s !important;
+    animation-iteration-count: 1 !important;
+  }
 }
 
 .hide-scrollbar::-webkit-scrollbar {
