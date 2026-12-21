@@ -6,7 +6,7 @@ import { eq, sql, and } from "drizzle-orm";
 import { auth } from "@/lib/auth"; 
 import { getAppUrl } from "@/lib/urls"; 
 import { getPersonWalletBalance } from "@/lib/ledger";
-import { sanitizeErrorMessage } from "@/lib/errors";
+import { sanitizeErrorMessage, withTimeout } from "@/lib/errors";
 
 export async function POST(req: Request) {
   try {
@@ -38,7 +38,8 @@ export async function POST(req: Request) {
       const clubSettings = await getPublicClubSettings();
       const topUpUnitAmount = clubSettings.topUpPriceCents ?? 200;
 
-      const stripeSession = await stripe.checkout.sessions.create({
+      const stripeSession = await withTimeout(
+        stripe.checkout.sessions.create({
         payment_method_types: ["card"],
         mode: "payment",
         customer_email: personRecord.email || session.user.email || undefined,
@@ -48,7 +49,7 @@ export async function POST(req: Request) {
               currency: "eur",
               product_data: {
                 name: `THE Mothers — ${creditAmount} Event Credits`,
-                description: `€${topUpUnitAmount / 100}/credit · 6-month validity · THE Mothers Barcelona`,
+                description: `€${topUpUnitAmount / 100}/credit · 6-month validity · THE Mothers`,
               },
               unit_amount: topUpUnitAmount, // €2.00 per credit in cents from Settings (F-19)
             },
@@ -64,7 +65,7 @@ export async function POST(req: Request) {
         },
         custom_text: {
           submit: {
-            message: "Official checkout for THE Mothers Barcelona.",
+            message: "Official checkout for THE Mothers.",
           },
         },
         success_url: eventId
@@ -77,7 +78,10 @@ export async function POST(req: Request) {
           : returnTo
           ? `${origin}${returnTo}`
           : `${origin}/topup`,
-      });
+      }),
+        15000,
+        "Stripe top-up checkout"
+      );
 
       return NextResponse.json({ url: stripeSession.url });
     }

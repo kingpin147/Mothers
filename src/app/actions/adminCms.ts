@@ -1413,17 +1413,8 @@ export async function saveJournalPost(rawData: {
 
     if (computedPublishedAt && new Date(computedPublishedAt) > now && computedStatus !== "draft" && computedStatus !== "unpublished") {
       computedStatus = "scheduled";
-      console.log("[saveJournalPost] Setting status to 'scheduled'", {
-        computedPublishedAt: new Date(computedPublishedAt).toISOString(),
-        now: now.toISOString(),
-        diff: (new Date(computedPublishedAt).getTime() - now.getTime()) / 1000 / 60,
-      });
     } else if (computedPublishedAt && new Date(computedPublishedAt) <= now && computedStatus === "scheduled") {
       computedStatus = "published";
-      console.log("[saveJournalPost] Scheduled time is in past, setting status to 'published'", {
-        computedPublishedAt: new Date(computedPublishedAt).toISOString(),
-        now: now.toISOString(),
-      });
     }
 
     const payload = {

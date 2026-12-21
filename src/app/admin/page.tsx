@@ -74,8 +74,7 @@ export default function AdminDashboardPage() {
 
       const channel = supabase
         .channel('admin-dashboard-changes')
-        .on('postgres_changes', { event: '*', schema: 'public', table: 'event' }, (payload) => {
-          console.log('Live update on event:', payload);
+        .on('postgres_changes', { event: '*', schema: 'public', table: 'event' }, () => {
           fetchMetrics(true);
         })
         .subscribe();
